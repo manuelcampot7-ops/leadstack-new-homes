@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-08T03:22:11.964Z",
+  "updatedAt": "2026-12-09T00:33:21.256Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-08T03:22:11.964Z",
+  "publicUpdatedAt": "2026-12-09T00:33:21.256Z",
   "photoCount": 234,
   "communities": [
     {
       "slug": "abbott-park-aa",
       "name": "Abbott Park",
       "address": "8029 Sail Clover Lane, Zephyrhills, FL 33540",
-      "availableCount": 3,
+      "availableCount": 4,
       "lowestPrice": 286000,
       "highestPrice": 353990,
       "beds": [
@@ -54,6 +54,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39331-abbott-park-aa/393320000-abbott-park-50s-exp/e410/0222-7602-wheat-stone-drive/fletcher_b_no_stone_8_0_no_cl.jpg?iar=1&sc=1&thn=1&w=425&rev=3c004876fece479c9a75af3b604f2169&hash=68C9526012525D5F0768D9B3546B56A7",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39331-abbott-park-aa/393320000-abbott-park-50s-exp/e410/0222-7602-wheat-stone-drive/fletcher_b_no_stone_8_0_no_cl.jpg?iar=1&sc=1&thn=1&w=425&rev=3c004876fece479c9a75af3b604f2169&hash=68C9526012525D5F0768D9B3546B56A7"
+          ]
+        },
+        {
+          "lot": "49",
+          "address": "7590 Wheat Stone Drive",
+          "plan": "",
+          "price": 314990,
+          "priceLabel": "$314,990",
+          "beds": 4,
+          "homeSlug": "7590-wheat-stone-drive",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/zephyrhills/abbott-park-aa/qmis/7590-wheat-stone-drive",
+          "baths": "2",
+          "sqft": "1,828",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39331-abbott-park-aa/393320000-abbott-park-50s-exp/4ebb/0223-7590-wheat-stone-drive/fl_tampanorth_drhorton_calic_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=1c88e4a140484e53aaee0211facf27b6&hash=6201BD664B8C28DC9E052EA02706D354",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39331-abbott-park-aa/393320000-abbott-park-50s-exp/4ebb/0223-7590-wheat-stone-drive/fl_tampanorth_drhorton_calic_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=1c88e4a140484e53aaee0211facf27b6&hash=6201BD664B8C28DC9E052EA02706D354"
           ]
         },
         {
@@ -159,7 +177,7 @@
       "address": "17430 Pleasantview Blvd, Land O Lakes, FL 34638",
       "availableCount": 7,
       "lowestPrice": 300000,
-      "highestPrice": 410000,
+      "highestPrice": 420000,
       "beds": [
         3,
         4,
@@ -190,8 +208,8 @@
           "lot": "466",
           "address": "17430 Pleasantview Blvd",
           "plan": "",
-          "price": 400000,
-          "priceLabel": "$400,000",
+          "price": 410000,
+          "priceLabel": "$410,000",
           "beds": 4,
           "homeSlug": "17430-pleasantview-boulevard",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/land-o-lakes/angeline/qmis/17430-pleasantview-boulevard",
@@ -208,8 +226,8 @@
           "lot": "467",
           "address": "17438 Pleasantview Blvd",
           "plan": "",
-          "price": 410000,
-          "priceLabel": "$410,000",
+          "price": 420000,
+          "priceLabel": "$420,000",
           "beds": 4,
           "homeSlug": "17438-pleasantview-boulevard",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/land-o-lakes/angeline/qmis/17438-pleasantview-boulevard",
@@ -3711,24 +3729,6 @@
       ],
       "lots": [
         {
-          "lot": "2",
-          "address": "12887 Linden Dr",
-          "plan": "",
-          "price": 345000,
-          "priceLabel": "$345,000",
-          "beds": 4,
-          "homeSlug": "12887-linden-dr",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/spring-hill/hernando-spot-lots/qmis/12887-linden-dr",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34773-hernando-spot-lots/347730000-hernando-spot-lots/4ebb/0402-12887-linden-dr/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=3358db167e4c404394ff1c8ab0973906&hash=4535D006C56A8B290A26E74BF9CE8FDF",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34773-hernando-spot-lots/347730000-hernando-spot-lots/4ebb/0402-12887-linden-dr/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=3358db167e4c404394ff1c8ab0973906&hash=4535D006C56A8B290A26E74BF9CE8FDF"
-          ]
-        },
-        {
           "lot": "6",
           "address": "6118 Deltona Blvd",
           "plan": "",
@@ -3744,6 +3744,26 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34773-hernando-spot-lots/347730000-hernando-spot-lots/4ebb/0404-6118-deltona-blvd/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=0b798550a60546fc95517bb6720bec21&hash=7E4F983A683A5F74DE5903193C82887B",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34773-hernando-spot-lots/347730000-hernando-spot-lots/4ebb/0404-6118-deltona-blvd/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=0b798550a60546fc95517bb6720bec21&hash=7E4F983A683A5F74DE5903193C82887B"
+          ],
+          "incentive": 5070,
+          "incentiveLabel": "(5,070)"
+        },
+        {
+          "lot": "2",
+          "address": "12887 Linden Dr",
+          "plan": "",
+          "price": 345000,
+          "priceLabel": "$345,000",
+          "beds": 4,
+          "homeSlug": "12887-linden-dr",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/spring-hill/hernando-spot-lots/qmis/12887-linden-dr",
+          "baths": "2",
+          "sqft": "1,828",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34773-hernando-spot-lots/347730000-hernando-spot-lots/4ebb/0402-12887-linden-dr/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=3358db167e4c404394ff1c8ab0973906&hash=4535D006C56A8B290A26E74BF9CE8FDF",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34773-hernando-spot-lots/347730000-hernando-spot-lots/4ebb/0402-12887-linden-dr/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=3358db167e4c404394ff1c8ab0973906&hash=4535D006C56A8B290A26E74BF9CE8FDF"
           ]
         }
       ],
@@ -4935,6 +4955,26 @@
       ],
       "lots": [
         {
+          "lot": "134",
+          "address": "1047 Spotted Egret Loop",
+          "plan": "",
+          "price": 275000,
+          "priceLabel": "$275,000",
+          "beds": 3,
+          "homeSlug": "1047-spotted-egret-loop",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/ruskin/ruskin-preserve-townhomes/qmis/1047-spotted-egret-loop",
+          "baths": "2.5",
+          "sqft": "1,463",
+          "story": "2",
+          "garage": "1",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39459-ruskin-preserve/394590000-ruskin-preserve-south-th/t20a/0090-1047-spotted-egret-loop/pearson_ele_d_all_2_car_wide_driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=a42a313867354c8daec1f609b0d367f5&hash=04A486ED952280B2C74329327F77BB2C",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39459-ruskin-preserve/394590000-ruskin-preserve-south-th/t20a/0090-1047-spotted-egret-loop/pearson_ele_d_all_2_car_wide_driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=a42a313867354c8daec1f609b0d367f5&hash=04A486ED952280B2C74329327F77BB2C"
+          ],
+          "incentive": 6990,
+          "incentiveLabel": "(6,990)"
+        },
+        {
           "lot": "129",
           "address": "1037 Spotted Egret Loop",
           "plan": "",
@@ -4968,24 +5008,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39459-ruskin-preserve/394590000-ruskin-preserve-south-th/t20b/0086-1039-spotted-egret-loop/pearson_ele_d_all_2_car_wide_driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=f146cf492566445a8c1d1628df35c7a6&hash=531A45AB513A05F1BB0ADCE1BE4E3647",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39459-ruskin-preserve/394590000-ruskin-preserve-south-th/t20b/0086-1039-spotted-egret-loop/pearson_ele_d_all_2_car_wide_driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=f146cf492566445a8c1d1628df35c7a6&hash=531A45AB513A05F1BB0ADCE1BE4E3647"
-          ]
-        },
-        {
-          "lot": "134",
-          "address": "1047 Spotted Egret Loop",
-          "plan": "",
-          "price": 275000,
-          "priceLabel": "$275,000",
-          "beds": 3,
-          "homeSlug": "1047-spotted-egret-loop",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/ruskin/ruskin-preserve-townhomes/qmis/1047-spotted-egret-loop",
-          "baths": "2.5",
-          "sqft": "1,463",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39459-ruskin-preserve/394590000-ruskin-preserve-south-th/t20a/0090-1047-spotted-egret-loop/pearson_ele_d_all_2_car_wide_driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=a42a313867354c8daec1f609b0d367f5&hash=04A486ED952280B2C74329327F77BB2C",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39459-ruskin-preserve/394590000-ruskin-preserve-south-th/t20a/0090-1047-spotted-egret-loop/pearson_ele_d_all_2_car_wide_driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=a42a313867354c8daec1f609b0d367f5&hash=04A486ED952280B2C74329327F77BB2C"
           ]
         }
       ],
@@ -5201,7 +5223,7 @@
       "slug": "sandal-key",
       "name": "Sandal Key",
       "address": "10370 Tucker Road, Weeki Wachee, FL 34613",
-      "availableCount": 13,
+      "availableCount": 12,
       "lowestPrice": 260000,
       "highestPrice": 385000,
       "beds": [
@@ -5264,24 +5286,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97453-sandal-key/974530000-sandal-key-40s-exp/3efb/0010-10590-tucker-rd/robie-h-8ft-8inch-stone-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=d07ca770096248f79897df526d7d0f92&hash=E43E4C8EAFAE3A9DE9A3652A5242E9C9",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97453-sandal-key/974530000-sandal-key-40s-exp/3efb/0010-10590-tucker-rd/robie-h-8ft-8inch-stone-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=d07ca770096248f79897df526d7d0f92&hash=E43E4C8EAFAE3A9DE9A3652A5242E9C9"
-          ]
-        },
-        {
-          "lot": "106",
-          "address": "10737 Tucker Rd",
-          "plan": "",
-          "price": 290000,
-          "priceLabel": "$290,000",
-          "beds": 5,
-          "homeSlug": "10737-tucker-rd",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/weeki-wachee/sandal-key/qmis/10737-tucker-rd",
-          "baths": "3",
-          "sqft": "2,077",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97453-sandal-key/974790000-sandal-key-50s-exp/e402/0038-10737-tucker-rd/lakeside-g-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=75e96fbb5f8e4b9c8ff606159e291e7e&hash=4A406E87B2EEF782E3153818A158EF40",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97453-sandal-key/974790000-sandal-key-50s-exp/e402/0038-10737-tucker-rd/lakeside-g-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=75e96fbb5f8e4b9c8ff606159e291e7e&hash=4A406E87B2EEF782E3153818A158EF40"
           ]
         },
         {

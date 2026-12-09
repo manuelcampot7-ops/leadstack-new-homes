@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-08T03:16:00.564Z",
+  "updatedAt": "2026-12-09T00:27:03.598Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-08T03:16:00.564Z",
-  "photoCount": 75,
+  "publicUpdatedAt": "2026-12-09T00:27:03.598Z",
+  "photoCount": 80,
   "communities": [
     {
       "slug": "autumn-glen",
@@ -472,7 +472,7 @@
       "slug": "emerson-pointe",
       "name": "Emerson Pointe",
       "address": "3428 NE 21st Court Road, Ocala, FL 34479",
-      "availableCount": 7,
+      "availableCount": 8,
       "lowestPrice": 278990,
       "highestPrice": 317990,
       "beds": [
@@ -499,6 +499,24 @@
           ],
           "incentive": 2080,
           "incentiveLabel": "(2,080)"
+        },
+        {
+          "lot": "57",
+          "address": "2070 NE 33rd Lane",
+          "plan": "",
+          "price": 309070,
+          "priceLabel": "$309,070",
+          "beds": 4,
+          "homeSlug": "2070-ne-33rd-lane",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/emerson-pointe/qmis/2070-ne-33rd-lane",
+          "baths": "2.5",
+          "sqft": "2,260",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34781-emerson-pointe/347810000-emerson-pointe-40s-exp/3eeb/0269-2070-ne-33rd-lane/elston-h-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=bbd14551844f4206ad8d7af14b52bee1&hash=8DC76CFCBC1AA0A21924D3C2EB220DE4",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34781-emerson-pointe/347810000-emerson-pointe-40s-exp/3eeb/0269-2070-ne-33rd-lane/elston-h-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=bbd14551844f4206ad8d7af14b52bee1&hash=8DC76CFCBC1AA0A21924D3C2EB220DE4"
+          ]
         },
         {
           "lot": "60",
@@ -1597,10 +1615,11 @@
       "slug": "ocala-preserve",
       "name": "Ocala Preserve",
       "address": "5204 NW 41st Loop, Ocala, FL 34482",
-      "availableCount": 8,
+      "availableCount": 12,
       "lowestPrice": 232990,
       "highestPrice": 424990,
       "beds": [
+        2,
         3,
         4
       ],
@@ -1644,6 +1663,24 @@
           ]
         },
         {
+          "lot": "21",
+          "address": "4493 NW 39th Street Rd",
+          "plan": "",
+          "price": 366275,
+          "priceLabel": "$366,275",
+          "beds": 4,
+          "homeSlug": "4493-nw-39th-street-rd",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-preserve/qmis/4493-nw-39th-street-rd",
+          "baths": "2.5",
+          "sqft": "2,045",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/975200000-ocala-preserve-50s-tradition/2045/0009-4493-nw-39th-street-rd/fl_west-florida_drhorton_lantana_f-newcolors.jpg?iar=1&sc=1&thn=1&w=425&rev=60644cbe30e84996b30e6c55c0d93114&hash=8B9C590E9040AE719EC3CE2F5340C796",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/975200000-ocala-preserve-50s-tradition/2045/0009-4493-nw-39th-street-rd/fl_west-florida_drhorton_lantana_f-newcolors.jpg?iar=1&sc=1&thn=1&w=425&rev=60644cbe30e84996b30e6c55c0d93114&hash=8B9C590E9040AE719EC3CE2F5340C796"
+          ]
+        },
+        {
           "lot": "22",
           "address": "4499 NW 39th Street Rd",
           "plan": "",
@@ -1659,6 +1696,42 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/975200000-ocala-preserve-50s-tradition/3129/0010-4499-nw-39th-street-rd/fl_-west-florida_-dr-horton-_-holden-h-new-colors.jpg?iar=1&sc=1&thn=1&w=425&rev=24bc5989a5ef4f52b16db2fb7675b574&hash=BD99A708B7CD5F7BB51DCBF0324202BD",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/975200000-ocala-preserve-50s-tradition/3129/0010-4499-nw-39th-street-rd/fl_-west-florida_-dr-horton-_-holden-h-new-colors.jpg?iar=1&sc=1&thn=1&w=425&rev=24bc5989a5ef4f52b16db2fb7675b574&hash=BD99A708B7CD5F7BB51DCBF0324202BD"
+          ]
+        },
+        {
+          "lot": "7",
+          "address": "4502 NW 39th Street Rd",
+          "plan": "",
+          "price": 321885,
+          "priceLabel": "$321,885",
+          "beds": 3,
+          "homeSlug": "4502-nw-39th-street-rd",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-preserve/qmis/4502-nw-39th-street-rd",
+          "baths": "2",
+          "sqft": "1,844",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/347060000-ocala-preserve-50-aa/1844/0166-4502-nw-39th-street-rd/wcfl_laurel_ii-f-elev.png?iar=1&sc=1&thn=1&w=425&rev=f34d7fa0ca7543939ae00dc3b3628a1f&hash=62DD328923096E8594E0916FB9B2E6C4",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/347060000-ocala-preserve-50-aa/1844/0166-4502-nw-39th-street-rd/wcfl_laurel_ii-f-elev.png?iar=1&sc=1&thn=1&w=425&rev=f34d7fa0ca7543939ae00dc3b3628a1f&hash=62DD328923096E8594E0916FB9B2E6C4"
+          ]
+        },
+        {
+          "lot": "24",
+          "address": "4513 NW 39th Street Rd",
+          "plan": "",
+          "price": 310995,
+          "priceLabel": "$310,995",
+          "beds": 2,
+          "homeSlug": "4513-nw-39th-street-rd",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-preserve/qmis/4513-nw-39th-street-rd",
+          "baths": "2",
+          "sqft": "1,816",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/347060000-ocala-preserve-50-aa/a4cb/0183-4513-nw-39th-street-rd/clifton-elevation-b-stone-cs10-alt.jpg?iar=1&sc=1&thn=1&w=425&rev=f20e6440f01a4ec88a2e21ef4bbfb96c&hash=1DCE2E147FED706C5ADAD292655F26BC",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/347060000-ocala-preserve-50-aa/a4cb/0183-4513-nw-39th-street-rd/clifton-elevation-b-stone-cs10-alt.jpg?iar=1&sc=1&thn=1&w=425&rev=f20e6440f01a4ec88a2e21ef4bbfb96c&hash=1DCE2E147FED706C5ADAD292655F26BC"
           ]
         },
         {
@@ -1695,6 +1768,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/347060000-ocala-preserve-50-aa/a4db/0184-4527-nw-39th-street-rd/3fl_west_florida_freedom_homes_delray_a_stone_siding.jpg?iar=1&sc=1&thn=1&w=425&rev=49f6fd30bb0a4c558d04da35c2d004d3&hash=D1B1C26F65CADCD516B6EC0DAFA87D41",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/347060000-ocala-preserve-50-aa/a4db/0184-4527-nw-39th-street-rd/3fl_west_florida_freedom_homes_delray_a_stone_siding.jpg?iar=1&sc=1&thn=1&w=425&rev=49f6fd30bb0a4c558d04da35c2d004d3&hash=D1B1C26F65CADCD516B6EC0DAFA87D41"
+          ]
+        },
+        {
+          "lot": "26",
+          "address": "4535 NW 39th Street Rd",
+          "plan": "",
+          "price": 311990,
+          "priceLabel": "$311,990",
+          "beds": 3,
+          "homeSlug": "4535-nw-39th-street-rd",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-preserve/qmis/4535-nw-39th-street-rd",
+          "baths": "2",
+          "sqft": "1,844",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/347060000-ocala-preserve-50-aa/1844/0185-4535-nw-39th-street-rd/wcfl_laurel_ii-e-elev.png?iar=1&sc=1&thn=1&w=425&rev=d7311561d44d4743819df10b2620c076&hash=80748F40726C6BFE651C88AC1BC21C15",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/347060000-ocala-preserve-50-aa/1844/0185-4535-nw-39th-street-rd/wcfl_laurel_ii-e-elev.png?iar=1&sc=1&thn=1&w=425&rev=d7311561d44d4743819df10b2620c076&hash=80748F40726C6BFE651C88AC1BC21C15"
           ]
         },
         {
