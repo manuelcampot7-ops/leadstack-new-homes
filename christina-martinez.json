@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-09T00:27:03.598Z",
+  "updatedAt": "2026-12-10T04:48:16.345Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-09T00:27:03.598Z",
-  "photoCount": 80,
+  "publicUpdatedAt": "2026-12-10T04:48:16.345Z",
+  "photoCount": 82,
   "communities": [
     {
       "slug": "autumn-glen",
@@ -146,7 +146,7 @@
       "name": "Citrus County Spot Lots",
       "address": "143 W Citrus Springs Blvd, Citrus Springs, FL 34434",
       "availableCount": 7,
-      "lowestPrice": 245990,
+      "lowestPrice": 244990,
       "highestPrice": 295990,
       "beds": [
         3,
@@ -157,8 +157,8 @@
           "lot": "14",
           "address": "2239 W Menores Dr",
           "plan": "",
-          "price": 245990,
-          "priceLabel": "$245,990",
+          "price": 244990,
+          "priceLabel": "$244,990",
           "beds": 3,
           "homeSlug": "2239-w-menores-dr",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/citrus-springs/citrus-county-spot-lots/qmis/2239-w-menores-dr",
@@ -170,8 +170,8 @@
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97475-citrus-springs-spot-lots/974750000-citrus-springs-spot-lots/4evb/0093-2239-w-menores-dr/fl_west-florida_drh_express-series_dakota-a.jpg?iar=1&sc=1&thn=1&w=425&rev=cedc7042d72f47cf86cf888fbed3d60e&hash=360053D93773887B5696B7915D47B48D"
           ],
-          "incentive": 13080,
-          "incentiveLabel": "(13,080)"
+          "incentive": 14080,
+          "incentiveLabel": "(14,080)"
         },
         {
           "lot": "19",
@@ -249,8 +249,8 @@
           "lot": "17",
           "address": "8719 N Gilovu Dr",
           "plan": "Dakota",
-          "price": 259990,
-          "priceLabel": "$259,990",
+          "price": 257990,
+          "priceLabel": "$257,990",
           "beds": 3,
           "homeSlug": "8719-n-gilovu-dr",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/citrus-springs/citrus-county-spot-lots/qmis/8719-n-gilovu-dr",
@@ -267,8 +267,8 @@
           "lot": "10",
           "address": "9715 N Mitchelle Dr",
           "plan": "Dakota",
-          "price": 259990,
-          "priceLabel": "$259,990",
+          "price": 257990,
+          "priceLabel": "$257,990",
           "beds": 3,
           "homeSlug": "9715-n-mitchelle-dr",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/citrus-springs/citrus-county-spot-lots/qmis/9715-n-mitchelle-dr",
@@ -319,7 +319,7 @@
       "slug": "derby-creek",
       "name": "Derby Creek",
       "address": "7665 SW 46th Court, Ocala, FL 34474",
-      "availableCount": 5,
+      "availableCount": 7,
       "lowestPrice": 255990,
       "highestPrice": 265990,
       "beds": [
@@ -331,8 +331,8 @@
           "lot": "15",
           "address": "7805 SW 46th Court",
           "plan": "",
-          "price": 259990,
-          "priceLabel": "$259,990",
+          "price": 257990,
+          "priceLabel": "$257,990",
           "beds": 4,
           "homeSlug": "7805-sw-46th-court",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/derby-creek/qmis/7805-sw-46th-court",
@@ -344,8 +344,44 @@
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97508-winding-oaks/975080000-derby-creek-40s-exp/e312/0015-7805-sw-46th-court/dc_7805_sw_46th_court.jpg?iar=1&sc=1&thn=1&w=425&rev=08c09522af67460baf449a1203f4aa7f&hash=4B32D6E67C18DDE85E15F91C4B029968"
           ],
-          "incentive": 11975,
-          "incentiveLabel": "(11,975)"
+          "incentive": 13975,
+          "incentiveLabel": "(13,975)"
+        },
+        {
+          "lot": "27",
+          "address": "4660 SW 79th Street",
+          "plan": "",
+          "price": 255990,
+          "priceLabel": "$255,990",
+          "beds": 3,
+          "homeSlug": "4460-sw-79th-street",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/derby-creek/qmis/4460-sw-79th-street",
+          "baths": "2",
+          "sqft": "1,223",
+          "story": "1",
+          "garage": "1",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97508-winding-oaks/975080000-derby-creek-40s-exp/e311/0027-4460-sw-79th-street/1223_e311_greenbriar_ele_b_cs3_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=8b6ec2e0b58d47b38867b21d8aceef12&hash=3903A84E635013F2FF1F9267392ED502",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97508-winding-oaks/975080000-derby-creek-40s-exp/e311/0027-4460-sw-79th-street/1223_e311_greenbriar_ele_b_cs3_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=8b6ec2e0b58d47b38867b21d8aceef12&hash=3903A84E635013F2FF1F9267392ED502"
+          ]
+        },
+        {
+          "lot": "28",
+          "address": "4664 SW 79th Street",
+          "plan": "",
+          "price": 265990,
+          "priceLabel": "$265,990",
+          "beds": 4,
+          "homeSlug": "4664-sw-79th-street",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/derby-creek/qmis/4664-sw-79th-street",
+          "baths": "2",
+          "sqft": "1,560",
+          "story": "1",
+          "garage": "1",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97508-winding-oaks/975080000-derby-creek-40s-exp/e312/0028-4664-sw-79th-street/1560_e312_cameron_ele_c_cs6_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=6c9c8de70538450099000837992fa974&hash=AD9F913F3365F06FB91EE50659C75F9E",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97508-winding-oaks/975080000-derby-creek-40s-exp/e312/0028-4664-sw-79th-street/1560_e312_cameron_ele_c_cs6_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=6c9c8de70538450099000837992fa974&hash=AD9F913F3365F06FB91EE50659C75F9E"
+          ]
         },
         {
           "lot": "19",
@@ -522,8 +558,8 @@
           "lot": "60",
           "address": "2106 NE 33rd Lane",
           "plan": "Robie",
-          "price": 309990,
-          "priceLabel": "$309,990",
+          "price": 308990,
+          "priceLabel": "$308,990",
           "beds": 5,
           "homeSlug": "2106-ne-33rd-lane",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/emerson-pointe/qmis/2106-ne-33rd-lane",
@@ -558,8 +594,8 @@
           "lot": "99",
           "address": "2154 NE 28th Place",
           "plan": "Lakeside",
-          "price": 307990,
-          "priceLabel": "$307,990",
+          "price": 306990,
+          "priceLabel": "$306,990",
           "beds": 5,
           "homeSlug": "2154-ne-28th-place",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/emerson-pointe/qmis/2154-ne-28th-place",
@@ -594,8 +630,8 @@
           "lot": "48",
           "address": "3388 NE 21st Court Road",
           "plan": "Lakeside",
-          "price": 317990,
-          "priceLabel": "$317,990",
+          "price": 316990,
+          "priceLabel": "$316,990",
           "beds": 5,
           "homeSlug": "3388-ne-21st-court-road",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/emerson-pointe/qmis/3388-ne-21st-court-road",
@@ -817,8 +853,8 @@
       "slug": "marion-oaks-spot-lots",
       "name": "Marion County Spot Lots",
       "address": "272 Marion Oaks Course, Ocala, FL 34473",
-      "availableCount": 7,
-      "lowestPrice": 310990,
+      "availableCount": 6,
+      "lowestPrice": 319990,
       "highestPrice": 331070,
       "beds": [
         4
@@ -929,24 +965,6 @@
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0368-6862-sw-152nd-lane-rd/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=2d1609ee6198446aa510bf874e466522&hash=5E06B852995280B0C6AD67B1A12F0F21"
           ]
-        },
-        {
-          "lot": "28",
-          "address": "7851 SW 148th St",
-          "plan": "",
-          "price": 310990,
-          "priceLabel": "$310,990",
-          "beds": 4,
-          "homeSlug": "7851-sw-148th-st",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/marion-spot-lots/qmis/7851-sw-148th-st",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974780000-marion-spot-lots---wells/4ebb/0007-7851-sw-148th-st/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=110c09a81f6c47908e9436c18cb18a89&hash=910676DEE07E8B98290E27D61B1A7A01",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974780000-marion-spot-lots---wells/4ebb/0007-7851-sw-148th-st/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=110c09a81f6c47908e9436c18cb18a89&hash=910676DEE07E8B98290E27D61B1A7A01"
-          ]
         }
       ],
       "models": [
@@ -1001,7 +1019,7 @@
       "slug": "mcginley-landing",
       "name": "McGinley Landing",
       "address": "13226 SW 56th Court Road, Ocala, FL 34473",
-      "availableCount": 6,
+      "availableCount": 5,
       "lowestPrice": 265990,
       "highestPrice": 314965,
       "beds": [
@@ -1014,8 +1032,8 @@
           "lot": "117",
           "address": "5720 SW 130th Lane",
           "plan": "Freeport II",
-          "price": 279990,
-          "priceLabel": "$279,990",
+          "price": 277990,
+          "priceLabel": "$277,990",
           "beds": 4,
           "homeSlug": "5720-sw-130th-lane",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/mcginley-landing/qmis/5720-sw-130th-lane",
@@ -1027,8 +1045,8 @@
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97484-mcginley-landing/974840000-mcginley-landing/e407/0117-5720-sw-130th-lane/1fl_west-florida_drh_express-series_freeport-a.jpg?iar=1&sc=1&thn=1&w=425&rev=e16358ece5804c6db23b410dd3a62c90&hash=2BAB6B6C4AEBF139F890649C82FE9AC9"
           ],
-          "incentive": 8975,
-          "incentiveLabel": "(8,975)"
+          "incentive": 10975,
+          "incentiveLabel": "(10,975)"
         },
         {
           "lot": "123",
@@ -1070,8 +1088,8 @@
           "lot": "120",
           "address": "5682 SW 130th Lane",
           "plan": "Freeport II",
-          "price": 279990,
-          "priceLabel": "$279,990",
+          "price": 277990,
+          "priceLabel": "$277,990",
           "beds": 4,
           "homeSlug": "5682-sw-130th-lane",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/mcginley-landing/qmis/5682-sw-130th-lane",
@@ -1100,24 +1118,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97484-mcginley-landing/974840000-mcginley-landing/e406/0125-5693-sw-130th-lane/archer-b-8ft-siding-gen3-elev_ind_2.jpg?iar=1&sc=1&thn=1&w=425&rev=2a496da5d7454e24af742b861ee776a0&hash=599597EC243B9AD0009753EDE0EF4E02",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97484-mcginley-landing/974840000-mcginley-landing/e406/0125-5693-sw-130th-lane/archer-b-8ft-siding-gen3-elev_ind_2.jpg?iar=1&sc=1&thn=1&w=425&rev=2a496da5d7454e24af742b861ee776a0&hash=599597EC243B9AD0009753EDE0EF4E02"
-          ]
-        },
-        {
-          "lot": "111",
-          "address": "5774 SW 130th Lane",
-          "plan": "",
-          "price": 269990,
-          "priceLabel": "$269,990",
-          "beds": 4,
-          "homeSlug": "5774-sw-130th-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/mcginley-landing/qmis/5774-sw-130th-lane",
-          "baths": "2",
-          "sqft": "1,498",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97484-mcginley-landing/974840000-mcginley-landing/e407/0111-5774-sw-130th-lane/2fl_west-florida_drh_express-series_freeport-b.jpg?iar=1&sc=1&thn=1&w=425&rev=8eb21965fd1443dbb39c801fcfc4466e&hash=F4EA9BEA1CAD7C6BE9E816FDACFB8D4B",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97484-mcginley-landing/974840000-mcginley-landing/e407/0111-5774-sw-130th-lane/2fl_west-florida_drh_express-series_freeport-b.jpg?iar=1&sc=1&thn=1&w=425&rev=8eb21965fd1443dbb39c801fcfc4466e&hash=F4EA9BEA1CAD7C6BE9E816FDACFB8D4B"
           ]
         }
       ],
@@ -1420,8 +1420,8 @@
       "name": "Ocala Crossings South",
       "address": "8717 SW 46th Terrace, Ocala, FL 34476",
       "availableCount": 4,
-      "lowestPrice": 293070,
-      "highestPrice": 339990,
+      "lowestPrice": 291990,
+      "highestPrice": 337990,
       "beds": [
         3,
         4,
@@ -1452,8 +1452,8 @@
           "lot": "8",
           "address": "8923 SW 46Th Avenue",
           "plan": "",
-          "price": 293070,
-          "priceLabel": "$293,070",
+          "price": 291990,
+          "priceLabel": "$291,990",
           "beds": 3,
           "homeSlug": "8923-sw-46th-avenue",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-crossings-south/qmis/8923-sw-46th-avenue",
@@ -1470,8 +1470,8 @@
           "lot": "9",
           "address": "8935 SW 46Th Avenue",
           "plan": "",
-          "price": 339990,
-          "priceLabel": "$339,990",
+          "price": 337990,
+          "priceLabel": "$337,990",
           "beds": 5,
           "homeSlug": "8935-sw-46th-avenue",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-crossings-south/qmis/8935-sw-46th-avenue",
@@ -1617,7 +1617,7 @@
       "address": "5204 NW 41st Loop, Ocala, FL 34482",
       "availableCount": 12,
       "lowestPrice": 232990,
-      "highestPrice": 424990,
+      "highestPrice": 422990,
       "beds": [
         2,
         3,
@@ -1628,8 +1628,8 @@
           "lot": "23",
           "address": "4505 NW 39th Street Rd",
           "plan": "",
-          "price": 339990,
-          "priceLabel": "$339,990",
+          "price": 337990,
+          "priceLabel": "$337,990",
           "beds": 4,
           "homeSlug": "4505-nw-39th-street-rd",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-preserve/qmis/4505-nw-39th-street-rd",
@@ -1641,8 +1641,8 @@
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/975200000-ocala-preserve-50s-tradition/2045/0011-4505-nw-39th-street-rd/fl_west-florida_drhorton_lantana_f-newcolors.jpg?iar=1&sc=1&thn=1&w=425&rev=f03d20ba3b684695aee9f648aaa30a28&hash=0EBDFE5D64FB1E907A335D5AB55793A1"
           ],
-          "incentive": 26285,
-          "incentiveLabel": "(26,285)"
+          "incentive": 28285,
+          "incentiveLabel": "(28,285)"
         },
         {
           "lot": "812",
@@ -1684,8 +1684,8 @@
           "lot": "22",
           "address": "4499 NW 39th Street Rd",
           "plan": "",
-          "price": 424990,
-          "priceLabel": "$424,990",
+          "price": 422990,
+          "priceLabel": "$422,990",
           "beds": 4,
           "homeSlug": "4499-nw-39th-street-rd",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-preserve/qmis/4499-nw-39th-street-rd",
@@ -1792,8 +1792,8 @@
           "lot": "34",
           "address": "4619 NW 39th Street Rd",
           "plan": "",
-          "price": 319990,
-          "priceLabel": "$319,990",
+          "price": 317990,
+          "priceLabel": "$317,990",
           "beds": 4,
           "homeSlug": "4619-nw-39th-street-rd",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-preserve/qmis/4619-nw-39th-street-rd",
@@ -1810,8 +1810,8 @@
           "lot": "885",
           "address": "4772 NW 39th Street Road",
           "plan": "Carrington",
-          "price": 235990,
-          "priceLabel": "$235,990",
+          "price": 233990,
+          "priceLabel": "$233,990",
           "beds": 3,
           "homeSlug": "4772-nw-39th-street-road",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-preserve/qmis/4772-nw-39th-street-road",
@@ -1828,8 +1828,8 @@
           "lot": "886",
           "address": "4778 NW 39th Street Road",
           "plan": "Carrington",
-          "price": 235990,
-          "priceLabel": "$235,990",
+          "price": 233990,
+          "priceLabel": "$233,990",
           "beds": 3,
           "homeSlug": "4778-nw-39th-street-road",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-preserve/qmis/4778-nw-39th-street-road",
@@ -2045,8 +2045,8 @@
       "slug": "ridge-at-heat-brook",
       "name": "Ridge at Heath Brook",
       "address": "5405 SW 44th Court Rd, Ocala, FL 34474",
-      "availableCount": 4,
-      "lowestPrice": 389990,
+      "availableCount": 5,
+      "lowestPrice": 355990,
       "highestPrice": 422990,
       "beds": [
         4
@@ -2074,8 +2074,8 @@
           "lot": "127",
           "address": "4217 SW 52Nd Lane Rd",
           "plan": "Coral",
-          "price": 389990,
-          "priceLabel": "$389,990",
+          "price": 387990,
+          "priceLabel": "$387,990",
           "beds": 4,
           "homeSlug": "4217-sw-52nd-lane-rd",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ridge-at-heath-brook/qmis/4217-sw-52nd-lane-rd",
@@ -2086,6 +2086,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34751-heath-brook/974870000-ridge-at-heath-brook-ph2/2767/0089-4217-sw-52nd-lane-rd/coral-h-new-colors.jpg?iar=1&sc=1&thn=1&w=425&rev=6dd0daf9fe0d447abba8ebf3faa74f3a&hash=9C803B465B32BC5406FB5B933F93F889",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34751-heath-brook/974870000-ridge-at-heath-brook-ph2/2767/0089-4217-sw-52nd-lane-rd/coral-h-new-colors.jpg?iar=1&sc=1&thn=1&w=425&rev=6dd0daf9fe0d447abba8ebf3faa74f3a&hash=9C803B465B32BC5406FB5B933F93F889"
+          ]
+        },
+        {
+          "lot": "382",
+          "address": "5239 SW 40Th Cir",
+          "plan": "",
+          "price": 355990,
+          "priceLabel": "$355,990",
+          "beds": 4,
+          "homeSlug": "5239-sw-40th-cir",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ridge-at-heath-brook/qmis/5239-sw-40th-cir",
+          "baths": "2.5",
+          "sqft": "2,045",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34751-heath-brook/974870000-ridge-at-heath-brook-ph2/2045/0137-5239-sw-40th-cir/fl_west-florida_drhorton_lantana_f-newcolors.jpg?iar=1&sc=1&thn=1&w=425&rev=0a0a7bd1e0f247a4a41b5f611a051b2e&hash=E6ABD9252430AAE946B6034B67E633A4",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34751-heath-brook/974870000-ridge-at-heath-brook-ph2/2045/0137-5239-sw-40th-cir/fl_west-florida_drhorton_lantana_f-newcolors.jpg?iar=1&sc=1&thn=1&w=425&rev=0a0a7bd1e0f247a4a41b5f611a051b2e&hash=E6ABD9252430AAE946B6034B67E633A4"
           ]
         },
         {
@@ -2238,7 +2256,7 @@
       "name": "Tartan Farms at Winding Oaks",
       "address": "4428 SW 69th Street, Ocala, FL 34474",
       "availableCount": 9,
-      "lowestPrice": 279990,
+      "lowestPrice": 277990,
       "highestPrice": 429990,
       "beds": [
         3,
@@ -2249,8 +2267,8 @@
           "lot": "105",
           "address": "6848 SW 45th Ave",
           "plan": "Harper",
-          "price": 279990,
-          "priceLabel": "$279,990",
+          "price": 277990,
+          "priceLabel": "$277,990",
           "beds": 4,
           "homeSlug": "6848-sw-45th-ave",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/tartan-farms-at-winding-oaks/qmis/6848-sw-45th-ave",
@@ -2262,8 +2280,8 @@
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34791-winding-oaks/347910000-winding-oaks-40s-exp/3emb/0033-6848-sw-45th-ave/harper-c-8ft-stone-carriage-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=f98ac21cec46499781782886fdcd043c&hash=B45928938BF1A896E8AA00D803319ACF"
           ],
-          "incentive": 7080,
-          "incentiveLabel": "(7,080)"
+          "incentive": 9080,
+          "incentiveLabel": "(9,080)"
         },
         {
           "lot": "98",
@@ -2287,8 +2305,8 @@
           "lot": "99",
           "address": "4422 SW 67th Ln",
           "plan": "Aria",
-          "price": 289990,
-          "priceLabel": "$289,990",
+          "price": 287990,
+          "priceLabel": "$287,990",
           "beds": 3,
           "homeSlug": "4422-sw-67th-ln",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/tartan-farms-at-winding-oaks/qmis/4422-sw-67th-ln",
@@ -2359,8 +2377,8 @@
           "lot": "14",
           "address": "6983 SW 44th Circle",
           "plan": "Holden",
-          "price": 418810,
-          "priceLabel": "$418,810",
+          "price": 409990,
+          "priceLabel": "$409,990",
           "beds": 4,
           "homeSlug": "6983-sw-44th-circle",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/tartan-farms-at-winding-oaks/qmis/6983-sw-44th-circle",
@@ -2395,8 +2413,8 @@
           "lot": "10",
           "address": "7007 SW 44th Circle",
           "plan": "Holden",
-          "price": 399990,
-          "priceLabel": "$399,990",
+          "price": 397990,
+          "priceLabel": "$397,990",
           "beds": 4,
           "homeSlug": "7007-sw-44th-circle",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/tartan-farms-at-winding-oaks/qmis/7007-sw-44th-circle",
@@ -2606,9 +2624,9 @@
       "slug": "the-towns-at-laurel-commons",
       "name": "The Towns at Laurel Commons",
       "address": "8256 SW 67th Avenue, Ocala, FL 34476",
-      "availableCount": 9,
+      "availableCount": 10,
       "lowestPrice": 214990,
-      "highestPrice": 238070,
+      "highestPrice": 235990,
       "beds": [
         3
       ],
@@ -2670,6 +2688,24 @@
           ]
         },
         {
+          "lot": "160",
+          "address": "6580 SW 82nd Loop",
+          "plan": "",
+          "price": 221990,
+          "priceLabel": "$221,990",
+          "beds": 3,
+          "homeSlug": "6580-sw-82nd-loop",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/the-towns-at-laurel-commons/qmis/6580-sw-82nd-loop",
+          "baths": "2.5",
+          "sqft": "1,458",
+          "story": "2",
+          "garage": "1",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34792-laurel-commons/347920000-laurel-commons/t20a/0160-6580-sw-82nd-loop/pearson_6_unit_th_sch2_with_cl_gen3_elev_day_web_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=dd08c4e8370f4c22af2232d9b59563db&hash=C73D72D02FF520CFFA5A0CA78B237871",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34792-laurel-commons/347920000-laurel-commons/t20a/0160-6580-sw-82nd-loop/pearson_6_unit_th_sch2_with_cl_gen3_elev_day_web_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=dd08c4e8370f4c22af2232d9b59563db&hash=C73D72D02FF520CFFA5A0CA78B237871"
+          ]
+        },
+        {
           "lot": "181",
           "address": "6628 SW 82nd Loop",
           "plan": "",
@@ -2691,8 +2727,8 @@
           "lot": "153",
           "address": "6566 SW 82nd Loop",
           "plan": "Pearson A",
-          "price": 224990,
-          "priceLabel": "$224,990",
+          "price": 223990,
+          "priceLabel": "$223,990",
           "beds": 3,
           "homeSlug": "6566-sw-82nd-loop",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/the-towns-at-laurel-commons/qmis/6566-sw-82nd-loop",
@@ -2703,6 +2739,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34792-laurel-commons/347920000-laurel-commons/t20a/0153-6566-sw-82nd-loop/pearson_6_unit_th_sch2_with_cl_gen3_elev_day_web_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=cd4e01c07904457eadeea60a03a2b9aa&hash=73B8A16E571B6D2CCCBBE14C9861B8F1",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34792-laurel-commons/347920000-laurel-commons/t20a/0153-6566-sw-82nd-loop/pearson_6_unit_th_sch2_with_cl_gen3_elev_day_web_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=cd4e01c07904457eadeea60a03a2b9aa&hash=73B8A16E571B6D2CCCBBE14C9861B8F1"
+          ]
+        },
+        {
+          "lot": "158",
+          "address": "6576 SW 82nd Loop",
+          "plan": "",
+          "price": 224990,
+          "priceLabel": "$224,990",
+          "beds": 3,
+          "homeSlug": "6576-sw-82nd-loop",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/the-towns-at-laurel-commons/qmis/6576-sw-82nd-loop",
+          "baths": "2.5",
+          "sqft": "1,458",
+          "story": "2",
+          "garage": "1",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34792-laurel-commons/347920000-laurel-commons/t20b/0158-6576-sw-82nd-loop/pearson_6_unit_th_sch2_with_cl_gen3_elev_day_web_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=4f6bdfe3e1f34b32966ebff06333f9d3&hash=BC6EA7F43360E0D98CD994597E8DC22F",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34792-laurel-commons/347920000-laurel-commons/t20b/0158-6576-sw-82nd-loop/pearson_6_unit_th_sch2_with_cl_gen3_elev_day_web_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=4f6bdfe3e1f34b32966ebff06333f9d3&hash=BC6EA7F43360E0D98CD994597E8DC22F"
           ]
         },
         {
@@ -2757,24 +2811,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34792-laurel-commons/347920000-laurel-commons/t20b/0183-6632-sw-82nd-loop/pearson_6_unit_th_sch2_with_cl_gen3_elev_day_web_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=c53b9aa9d35f4f6ab530033e191e3f8a&hash=4847A07267EB5E50D975F823AF3B9DFC",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34792-laurel-commons/347920000-laurel-commons/t20b/0183-6632-sw-82nd-loop/pearson_6_unit_th_sch2_with_cl_gen3_elev_day_web_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=c53b9aa9d35f4f6ab530033e191e3f8a&hash=4847A07267EB5E50D975F823AF3B9DFC"
-          ]
-        },
-        {
-          "lot": "160",
-          "address": "6580 SW 82nd Loop",
-          "plan": "",
-          "price": 238070,
-          "priceLabel": "$238,070",
-          "beds": 3,
-          "homeSlug": "6580-sw-82nd-loop",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/the-towns-at-laurel-commons/qmis/6580-sw-82nd-loop",
-          "baths": "2.5",
-          "sqft": "1,458",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34792-laurel-commons/347920000-laurel-commons/t20a/0160-6580-sw-82nd-loop/pearson_6_unit_th_sch2_with_cl_gen3_elev_day_web_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=dd08c4e8370f4c22af2232d9b59563db&hash=C73D72D02FF520CFFA5A0CA78B237871",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34792-laurel-commons/347920000-laurel-commons/t20a/0160-6580-sw-82nd-loop/pearson_6_unit_th_sch2_with_cl_gen3_elev_day_web_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=dd08c4e8370f4c22af2232d9b59563db&hash=C73D72D02FF520CFFA5A0CA78B237871"
           ]
         }
       ],
