@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-10T04:54:34.196Z",
+  "updatedAt": "2026-12-11T06:58:28.787Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-10T04:54:34.196Z",
-  "photoCount": 245,
+  "publicUpdatedAt": "2026-12-11T06:58:28.787Z",
+  "photoCount": 243,
   "communities": [
     {
       "slug": "abbott-park-aa",
@@ -175,7 +175,7 @@
       "slug": "angeline",
       "name": "Angeline",
       "address": "17430 Pleasantview Blvd, Land O Lakes, FL 34638",
-      "availableCount": 7,
+      "availableCount": 6,
       "lowestPrice": 300000,
       "highestPrice": 410000,
       "beds": [
@@ -220,24 +220,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39381-angeline/394620000-angeline-50s-exp/4ebb/0031-17430-pleasantview-boulevard/fl_drhorton_tampanorth_cali_d_stone.jpg?iar=1&sc=1&thn=1&w=425&rev=f11f8fe901784a0ba350f3107b9a8633&hash=DC4A417CB6A139BC4A5E483B0386AA5A",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39381-angeline/394620000-angeline-50s-exp/4ebb/0031-17430-pleasantview-boulevard/fl_drhorton_tampanorth_cali_d_stone.jpg?iar=1&sc=1&thn=1&w=425&rev=f11f8fe901784a0ba350f3107b9a8633&hash=DC4A417CB6A139BC4A5E483B0386AA5A"
-          ]
-        },
-        {
-          "lot": "467",
-          "address": "17438 Pleasantview Blvd",
-          "plan": "",
-          "price": 400000,
-          "priceLabel": "$400,000",
-          "beds": 4,
-          "homeSlug": "17438-pleasantview-boulevard",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/land-o-lakes/angeline/qmis/17438-pleasantview-boulevard",
-          "baths": "2.5",
-          "sqft": "2,305",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39381-angeline/393810000-angeline-40s-exp/e303/0062-17438-pleasantview-boulevard/elston_ii_g_deebrook.jpg?iar=1&sc=1&thn=1&w=425&rev=276732ec9fa244d8a140929bf527ea5b&hash=5DDA19BE02EE60B097A73B685134BE06",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39381-angeline/393810000-angeline-40s-exp/e303/0062-17438-pleasantview-boulevard/elston_ii_g_deebrook.jpg?iar=1&sc=1&thn=1&w=425&rev=276732ec9fa244d8a140929bf527ea5b&hash=5DDA19BE02EE60B097A73B685134BE06"
           ]
         },
         {
@@ -4713,9 +4695,9 @@
           "sqft": "1,866",
           "story": "2",
           "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/78414-pasadena-ridge/784140000-pasadena-ridge-40s-exp/e315/crestview_elev_e__8_8_stone_no_cl.jpg?as=1&w=425&rev=1c2190ae75b94b0b8c82f46e5796eb10&hash=DCA54B7AF27B63E924BF5B2B77DE1C69",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/78414-pasadena-ridge/784140000-pasadena-ridge-40s-exp/e315/crestview_elev_e_8_8_stone_cl_garage_hw.jpg?as=1&w=425&rev=c2d42d9d2964461f83c167ee2328dfc0&hash=F7AF805628853F64A67B306304B0BBA4",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/78414-pasadena-ridge/784140000-pasadena-ridge-40s-exp/e315/crestview_elev_e__8_8_stone_no_cl.jpg?as=1&w=425&rev=1c2190ae75b94b0b8c82f46e5796eb10&hash=DCA54B7AF27B63E924BF5B2B77DE1C69"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/78414-pasadena-ridge/784140000-pasadena-ridge-40s-exp/e315/crestview_elev_e_8_8_stone_cl_garage_hw.jpg?as=1&w=425&rev=c2d42d9d2964461f83c167ee2328dfc0&hash=F7AF805628853F64A67B306304B0BBA4"
           ]
         },
         {
@@ -4788,9 +4770,9 @@
           "sqft": "2,447",
           "story": "2",
           "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/78414-pasadena-ridge/784140000-pasadena-ridge-40s-exp/3efb/robie_ele_mc.jpg?as=1&w=425&rev=8bd603f8220a48cb86fb1a6d6ff6745e&hash=E9860362F5773FEA625D679B0B4DCA39",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/78414-pasadena-ridge/784140000-pasadena-ridge-40s-exp/3efb/robie_ele_mc.jpg?as=1&w=425&rev=0e75453653874a5c8675981343629288&hash=202E2DF198E55D90581E6B68B59C49C4",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/78414-pasadena-ridge/784140000-pasadena-ridge-40s-exp/3efb/robie_ele_mc.jpg?as=1&w=425&rev=8bd603f8220a48cb86fb1a6d6ff6745e&hash=E9860362F5773FEA625D679B0B4DCA39"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/78414-pasadena-ridge/784140000-pasadena-ridge-40s-exp/3efb/robie_ele_mc.jpg?as=1&w=425&rev=0e75453653874a5c8675981343629288&hash=202E2DF198E55D90581E6B68B59C49C4"
           ]
         }
       ]
@@ -4948,33 +4930,13 @@
       "slug": "ruskin-preserve",
       "name": "Ruskin Preserve",
       "address": "421 Warm Heron Pl, Ruskin, FL 33570",
-      "availableCount": 2,
-      "lowestPrice": 335000,
+      "availableCount": 1,
+      "lowestPrice": 400000,
       "highestPrice": 400000,
       "beds": [
         4
       ],
       "lots": [
-        {
-          "lot": "22",
-          "address": "1112 Spotted Egret Lp",
-          "plan": "",
-          "price": 335000,
-          "priceLabel": "$335,000",
-          "beds": 4,
-          "homeSlug": "1112-spotted-egret-loop",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/ruskin/ruskin-preserve/qmis/1112-spotted-egret-loop",
-          "baths": "2",
-          "sqft": "1,665",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39419-ruskin-preserve/394190000-ruskin-preserve-40s-exp/3emb/0022-1112-spotted-egret-loop/north-harper-g-stucco-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=992eb431321445f2b55e2403132638a5&hash=D1E77D5BECC81F8588F140EA417EF03E",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39419-ruskin-preserve/394190000-ruskin-preserve-40s-exp/3emb/0022-1112-spotted-egret-loop/north-harper-g-stucco-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=992eb431321445f2b55e2403132638a5&hash=D1E77D5BECC81F8588F140EA417EF03E"
-          ],
-          "incentive": 23990,
-          "incentiveLabel": "(23,990)"
-        },
         {
           "lot": "25",
           "address": "308 Warm Heron Pl",

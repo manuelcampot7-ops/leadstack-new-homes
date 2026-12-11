@@ -1,338 +1,11 @@
 {
-  "updatedAt": "2026-12-10T04:52:16.978Z",
+  "updatedAt": "2026-12-11T06:56:23.625Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-10T04:52:16.978Z",
-  "photoCount": 398,
+  "publicUpdatedAt": "2026-12-11T06:56:23.625Z",
+  "photoCount": 384,
   "communities": [
-    {
-      "slug": "annabelle-estates",
-      "name": "Annabelle Estates",
-      "address": "4206 Lester Drive, Lake Wales, FL 33859",
-      "availableCount": 4,
-      "lowestPrice": 304490,
-      "highestPrice": 346490,
-      "beds": [
-        4,
-        5
-      ],
-      "lots": [
-        {
-          "lot": "10",
-          "address": "4238 Lester Drive",
-          "plan": "",
-          "price": 346490,
-          "priceLabel": "$346,490",
-          "beds": 5,
-          "homeSlug": "4238-lester-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates/qmis/4238-lester-drive",
-          "baths": "3",
-          "sqft": "2,077",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/e402/0010-4238-lester-drive/lakeside_ele_h_op-multi-gen_cs12_without_stone_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=9eeb88a8a6ea4f8e8119d4396bcef0e9&hash=DE39AC9E5B3EF7AEAAC2E5DC22178191",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/e402/0010-4238-lester-drive/lakeside_ele_h_op-multi-gen_cs12_without_stone_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=9eeb88a8a6ea4f8e8119d4396bcef0e9&hash=DE39AC9E5B3EF7AEAAC2E5DC22178191"
-          ]
-        },
-        {
-          "lot": "13",
-          "address": "4250 Lester Drive",
-          "plan": "",
-          "price": 312990,
-          "priceLabel": "$312,990",
-          "beds": 4,
-          "homeSlug": "4250-lester-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates/qmis/4250-lester-drive",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/4ebb/0013-4250-lester-drive/cali_g_cropped_1.jpg?iar=1&sc=1&thn=1&w=425&rev=f24748d94c034bfbb9757f5e561dc159&hash=49AA31739866BB911F071C96CCF00827",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/4ebb/0013-4250-lester-drive/cali_g_cropped_1.jpg?iar=1&sc=1&thn=1&w=425&rev=f24748d94c034bfbb9757f5e561dc159&hash=49AA31739866BB911F071C96CCF00827"
-          ]
-        },
-        {
-          "lot": "15",
-          "address": "4258 Lester Drive",
-          "plan": "",
-          "price": 329490,
-          "priceLabel": "$329,490",
-          "beds": 5,
-          "homeSlug": "4258-lester-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates/qmis/4258-lester-drive",
-          "baths": "3",
-          "sqft": "2,077",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/e402/0015-4258-lester-drive/cropped_0001_lakeside_ele_g_op-multi-gen_cs4_without_stone_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=0b62d38fe1e8443391e439aa71b1f0e0&hash=62FC72D090B3742E9132FFC405DCC7DD",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/e402/0015-4258-lester-drive/cropped_0001_lakeside_ele_g_op-multi-gen_cs4_without_stone_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=0b62d38fe1e8443391e439aa71b1f0e0&hash=62FC72D090B3742E9132FFC405DCC7DD"
-          ]
-        },
-        {
-          "lot": "17",
-          "address": "4266 Lester Drive",
-          "plan": "",
-          "price": 304490,
-          "priceLabel": "$304,490",
-          "beds": 4,
-          "homeSlug": "4266-lester-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates/qmis/4266-lester-drive",
-          "baths": "2",
-          "sqft": "1,574",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/e410/0017-4266-lester-drive/fletcher_ele_c_cs_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=188b941a4f6b4cc59d1a9d524a0e6f95&hash=8C831FCC6C159BC23F43C0ED27D67F42",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/e410/0017-4266-lester-drive/fletcher_ele_c_cs_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=188b941a4f6b4cc59d1a9d524a0e6f95&hash=8C831FCC6C159BC23F43C0ED27D67F42"
-          ]
-        }
-      ],
-      "models": [
-        {
-          "slug": "e406",
-          "name": "Archer II",
-          "startingLabel": "Starting in the $265s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates/floor-plans/e406",
-          "beds": 3,
-          "baths": "2",
-          "sqft": "1,328",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/e406/_0000_archer_ii_ele_c_cs_9_without_stone.jpg?as=1&w=425&rev=c8c5d195017f4f709f6268e64bd2980d&hash=46A70747F38DF472F3C1F9E623A1C671",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/e406/_0000_archer_ii_ele_c_cs_9_without_stone.jpg?as=1&w=425&rev=c8c5d195017f4f709f6268e64bd2980d&hash=46A70747F38DF472F3C1F9E623A1C671"
-          ]
-        },
-        {
-          "slug": "4eab",
-          "name": "Aria",
-          "startingLabel": "Starting in the $293s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates/floor-plans/4eab",
-          "beds": 3,
-          "baths": "2",
-          "sqft": "1,672",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/4eab/aria_g_cropped.jpg?as=1&w=425&rev=0828bb8229844aba9e0618864a7bf3ae&hash=6FEBBD9359BE35D4F658A643AC562B9B",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/4eab/aria_g_cropped.jpg?as=1&w=425&rev=0828bb8229844aba9e0618864a7bf3ae&hash=6FEBBD9359BE35D4F658A643AC562B9B"
-          ]
-        },
-        {
-          "slug": "4ebb",
-          "name": "Cali",
-          "startingLabel": "Starting in the $305s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates/floor-plans/4ebb",
-          "beds": 4,
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/4ebb/cali_g_cropped.jpg?as=1&w=425&rev=da90b1bb2ef24198bf2011968d15e673&hash=286DEA25B0E14FF1A9A1481568F3CF2A",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/4ebb/cali_g_cropped.jpg?as=1&w=425&rev=da90b1bb2ef24198bf2011968d15e673&hash=286DEA25B0E14FF1A9A1481568F3CF2A"
-          ]
-        },
-        {
-          "slug": "e405",
-          "name": "Dundee",
-          "startingLabel": "Starting in the $289s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates/floor-plans/e405",
-          "beds": 5,
-          "baths": "2",
-          "sqft": "1,708",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/e405/_0001_dundee_ele_a_cs_-_10_revised_02.jpg?as=1&w=425&rev=ea4eac04238544b1bf5cb3990e0537c7&hash=FA1340F25F4199E0EFC8791A35B71B82",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/e405/_0001_dundee_ele_a_cs_-_10_revised_02.jpg?as=1&w=425&rev=ea4eac04238544b1bf5cb3990e0537c7&hash=FA1340F25F4199E0EFC8791A35B71B82"
-          ]
-        },
-        {
-          "slug": "e410",
-          "name": "Fletcher",
-          "startingLabel": "Starting in the $280s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates/floor-plans/e410",
-          "beds": 4,
-          "baths": "2",
-          "sqft": "1,574",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/e410/fletcher_ele_a_cs_cropped.jpg?as=1&w=425&rev=57489dee0e5c4ef4adcbbaf129543032&hash=54F091A13778D9CEE39B29F5CB5AA295",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/e410/fletcher_ele_a_cs_cropped.jpg?as=1&w=425&rev=57489dee0e5c4ef4adcbbaf129543032&hash=54F091A13778D9CEE39B29F5CB5AA295"
-          ]
-        },
-        {
-          "slug": "e407",
-          "name": "Freeport II",
-          "startingLabel": "Starting in the $269s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates/floor-plans/e407",
-          "beds": 4,
-          "baths": "2",
-          "sqft": "1,498",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/e407/freeport_ii_ele_a_cs2_without_stone_revised.jpg?as=1&w=425&rev=ec58a3142dc34e57b08073cd2b5633e1&hash=B40FB5B1B75EB93E514CD9D9EBDE1E06",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/e407/freeport_ii_ele_a_cs2_without_stone_revised.jpg?as=1&w=425&rev=ec58a3142dc34e57b08073cd2b5633e1&hash=B40FB5B1B75EB93E514CD9D9EBDE1E06"
-          ]
-        },
-        {
-          "slug": "e402",
-          "name": "Lakeside",
-          "startingLabel": "Starting in the $323s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates/floor-plans/e402",
-          "beds": 5,
-          "baths": "3",
-          "sqft": "2,077",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/e402/lakeside_h_cropped.jpg?as=1&w=425&rev=3ec9feeb2891404a88c1ca9670b530b6&hash=3D98C1BB14F9900B6AD23AE801B63C8C",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/e402/lakeside_h_cropped.jpg?as=1&w=425&rev=3ec9feeb2891404a88c1ca9670b530b6&hash=3D98C1BB14F9900B6AD23AE801B63C8C"
-          ]
-        },
-        {
-          "slug": "e409",
-          "name": "Riviera",
-          "startingLabel": "Starting in the $335s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates/floor-plans/e409",
-          "beds": 4,
-          "baths": "3",
-          "sqft": "2,215",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/e409/riviera_ele_a_ns.jpg?as=1&w=425&rev=b0ae91820b1742b1bfaf24b70a3dcf4d&hash=652AD72CE9AB8B1B884ED26D94BCB015",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/e409/riviera_ele_a_ns.jpg?as=1&w=425&rev=b0ae91820b1742b1bfaf24b70a3dcf4d&hash=652AD72CE9AB8B1B884ED26D94BCB015"
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "annabelle-estates-townhomes",
-      "name": "Annabelle Estates Townhomes",
-      "address": "4602 Linda Drive, Lake Wales, FL 33859",
-      "availableCount": 4,
-      "lowestPrice": 214990,
-      "highestPrice": 219990,
-      "beds": [
-        3
-      ],
-      "lots": [
-        {
-          "lot": "92",
-          "address": "4714 Tony Street",
-          "plan": "",
-          "price": 214990,
-          "priceLabel": "$214,990",
-          "beds": 3,
-          "homeSlug": "4714-tony-street",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates-townhomes/qmis/4714-tony-street",
-          "baths": "2.5",
-          "sqft": "1,464",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38979-annabelle-estates/389780000-annabelle-estates-th/t20b/0016-4714-tony-street/annabelle_th_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=81326230c61f466ab1f97f2dca2f0876&hash=048165BA46E94EF3AB8F1CB3F582A15B",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38979-annabelle-estates/389780000-annabelle-estates-th/t20b/0016-4714-tony-street/annabelle_th_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=81326230c61f466ab1f97f2dca2f0876&hash=048165BA46E94EF3AB8F1CB3F582A15B"
-          ],
-          "incentive": 29000,
-          "incentiveLabel": "(29,000)"
-        },
-        {
-          "lot": "89",
-          "address": "4702 Tony Street",
-          "plan": "",
-          "price": 219990,
-          "priceLabel": "$219,990",
-          "beds": 3,
-          "homeSlug": "4702-tony-street",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates-townhomes/qmis/4702-tony-street",
-          "baths": "2.5",
-          "sqft": "1,463",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38979-annabelle-estates/389780000-annabelle-estates-th/t20a/0013-4702-tony-street/annabelle_th_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=36da6ae8f5c34becb8e3800a80b3f4b6&hash=B74207604AC6600ACB11AABE6D0D8416",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38979-annabelle-estates/389780000-annabelle-estates-th/t20a/0013-4702-tony-street/annabelle_th_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=36da6ae8f5c34becb8e3800a80b3f4b6&hash=B74207604AC6600ACB11AABE6D0D8416"
-          ]
-        },
-        {
-          "lot": "91",
-          "address": "4710 Tony Street",
-          "plan": "",
-          "price": 214990,
-          "priceLabel": "$214,990",
-          "beds": 3,
-          "homeSlug": "4710-tony-street",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates-townhomes/qmis/4710-tony-street",
-          "baths": "2.5",
-          "sqft": "1,464",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38979-annabelle-estates/389780000-annabelle-estates-th/t20b/0015-4710-tony-street/annabelle_estates_th_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=8e55626dde9342f9835466fcd5d04893&hash=ACB4D24ED1D5851FEB2E87D52EAF5D46",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38979-annabelle-estates/389780000-annabelle-estates-th/t20b/0015-4710-tony-street/annabelle_estates_th_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=8e55626dde9342f9835466fcd5d04893&hash=ACB4D24ED1D5851FEB2E87D52EAF5D46"
-          ]
-        },
-        {
-          "lot": "95",
-          "address": "4715 Tony Street",
-          "plan": "",
-          "price": 214990,
-          "priceLabel": "$214,990",
-          "beds": 3,
-          "homeSlug": "4715-tony-street",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates-townhomes/qmis/4715-tony-street",
-          "baths": "2.5",
-          "sqft": "1,464",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38979-annabelle-estates/389780000-annabelle-estates-th/t20b/0019-4715-tony-street/annabelle_estates_th_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=2bd215db9f18480eb97e00026caf47aa&hash=A26ACF4E1533F13DD61945293C3F320E",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38979-annabelle-estates/389780000-annabelle-estates-th/t20b/0019-4715-tony-street/annabelle_estates_th_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=2bd215db9f18480eb97e00026caf47aa&hash=A26ACF4E1533F13DD61945293C3F320E"
-          ]
-        }
-      ],
-      "models": [
-        {
-          "slug": "t20a",
-          "name": "Pearson",
-          "startingLabel": "Starting in the $248s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates-townhomes/floor-plans/t20a",
-          "beds": 3,
-          "baths": "2.5",
-          "sqft": "1,463",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389780000-annabelle-estates-th/t20a/cropped_0007_1_mls.jpg?as=1&w=425&rev=d1603c3f1736453e972814e04e675c0b&hash=C10AF936A16D875B0D31A40890FCD528",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389780000-annabelle-estates-th/t20a/cropped_0007_1_mls.jpg?as=1&w=425&rev=d1603c3f1736453e972814e04e675c0b&hash=C10AF936A16D875B0D31A40890FCD528"
-          ]
-        },
-        {
-          "slug": "t20b",
-          "name": "Pearson",
-          "startingLabel": "Starting in the $238s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates-townhomes/floor-plans/t20b",
-          "beds": 3,
-          "baths": "2.5",
-          "sqft": "1,464",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389780000-annabelle-estates-th/t20b/cropped_0005_3045-canary-avenue---davenport--fl-33837---02.jpg?as=1&w=425&rev=b8cf378ae84946abbd99cb44daa992e2&hash=708D1646374BD452B628CD06A0E97187",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389780000-annabelle-estates-th/t20b/cropped_0005_3045-canary-avenue---davenport--fl-33837---02.jpg?as=1&w=425&rev=b8cf378ae84946abbd99cb44daa992e2&hash=708D1646374BD452B628CD06A0E97187"
-          ]
-        }
-      ]
-    },
     {
       "slug": "atria-at-ridgewood-lakes",
       "name": "Atria at Ridgewood Lakes",
@@ -3587,7 +3260,7 @@
       "slug": "deltona-new-homes",
       "name": "Deltona New Homes",
       "address": "137 Citation Ave., Deltona, FL 32738",
-      "availableCount": 8,
+      "availableCount": 9,
       "lowestPrice": 339990,
       "highestPrice": 443990,
       "beds": [
@@ -3686,6 +3359,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/34671-volusia-county-spot-lots/346710000-volusia-county-spot-lots/e406/0560-2534-scottville-ave/archer_ii_elevation_b_web.jpg?iar=1&sc=1&thn=1&w=425&rev=db9ea74bc79947269372bb6e1aa5790b&hash=B738BF86C7001D93BE42F088D671366A",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/34671-volusia-county-spot-lots/346710000-volusia-county-spot-lots/e406/0560-2534-scottville-ave/archer_ii_elevation_b_web.jpg?iar=1&sc=1&thn=1&w=425&rev=db9ea74bc79947269372bb6e1aa5790b&hash=B738BF86C7001D93BE42F088D671366A"
+          ]
+        },
+        {
+          "lot": "6",
+          "address": "3805 Pinehurst St",
+          "plan": "",
+          "price": 381990,
+          "priceLabel": "$381,990",
+          "beds": 4,
+          "homeSlug": "3805-pinehurst-st",
+          "sourceUrl": "https://www.drhorton.com/florida/volusia-county/deltona/deltona-new-homes/qmis/3805-pinehurst-st",
+          "baths": "2",
+          "sqft": "1,828",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/34671-volusia-county-spot-lots/346710000-volusia-county-spot-lots/4ebb/0602-3805-pinehurst-st/1-1-caliexterior-elevationc.jpg?iar=1&sc=1&thn=1&w=425&rev=1acb87d78d8a410fbf0a5cafe5744d90&hash=97C6959A2BF7D66E7F31AC777371A234",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/34671-volusia-county-spot-lots/346710000-volusia-county-spot-lots/4ebb/0602-3805-pinehurst-st/1-1-caliexterior-elevationc.jpg?iar=1&sc=1&thn=1&w=425&rev=1acb87d78d8a410fbf0a5cafe5744d90&hash=97C6959A2BF7D66E7F31AC777371A234"
           ]
         },
         {
@@ -6052,402 +5743,6 @@
       ]
     },
     {
-      "slug": "harmony-at-lake-eloise",
-      "name": "Harmony at Lake Eloise",
-      "address": "1651 Hummingbird Road, Winter Haven, FL 33884",
-      "availableCount": 6,
-      "lowestPrice": 283490,
-      "highestPrice": 364720,
-      "beds": [
-        3,
-        4
-      ],
-      "lots": [
-        {
-          "lot": "25",
-          "address": "1734 Hummingbird Road",
-          "plan": "",
-          "price": 364720,
-          "priceLabel": "$364,720",
-          "beds": 4,
-          "homeSlug": "1734-hummingbird-road",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/harmony-at-lake-eloise/qmis/1734-hummingbird-road",
-          "baths": "2.5",
-          "sqft": "2,308",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38967-harmony-on-lake-eloise/362170000-harmony-lake-eloise-ph4-50s-rl/3rcb/0003-1734-hummingbird-road/_0000_2282_-_campbell_ele_a.jpg?iar=1&sc=1&thn=1&w=425&rev=2198aa0c5a0143d784c8db7fde37c2eb&hash=6CC5B437B47E8A8F147314993EAD76E4",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38967-harmony-on-lake-eloise/362170000-harmony-lake-eloise-ph4-50s-rl/3rcb/0003-1734-hummingbird-road/_0000_2282_-_campbell_ele_a.jpg?iar=1&sc=1&thn=1&w=425&rev=2198aa0c5a0143d784c8db7fde37c2eb&hash=6CC5B437B47E8A8F147314993EAD76E4"
-          ],
-          "incentive": 12270,
-          "incentiveLabel": "(12,270)"
-        },
-        {
-          "lot": "26",
-          "address": "1738 Hummingbird Road",
-          "plan": "",
-          "price": 333400,
-          "priceLabel": "$333,400",
-          "beds": 4,
-          "homeSlug": "1738-hummingbird-road",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/harmony-at-lake-eloise/qmis/1738-hummingbird-road",
-          "baths": "2",
-          "sqft": "1,720",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362170000-harmony-lake-eloise-ph4-50s-rl/3rbb/0004-1738-hummingbird-road/baldwin_c_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=7da112ebc3b14dcd805ff66a3bd7b73d&hash=9FD19EE8FA9C891E44B7F7CAF3E2F3F6",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362170000-harmony-lake-eloise-ph4-50s-rl/3rbb/0004-1738-hummingbird-road/baldwin_c_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=7da112ebc3b14dcd805ff66a3bd7b73d&hash=9FD19EE8FA9C891E44B7F7CAF3E2F3F6"
-          ]
-        },
-        {
-          "lot": "48",
-          "address": "2711 Gladiola Road",
-          "plan": "",
-          "price": 283490,
-          "priceLabel": "$283,490",
-          "beds": 3,
-          "homeSlug": "2711-gladiola-road",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/harmony-at-lake-eloise/qmis/2711-gladiola-road",
-          "baths": "2.5",
-          "sqft": "1,673",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362190000-harmony-on-lake-eloise-ph4-ths/1673/0002-2711-gladiola-road/exterior_3.jpg?iar=1&sc=1&thn=1&w=425&rev=4cdcae4679ce48f5813818723c53d2a4&hash=A81A5F2DB9B332DE2A83BD4571A8A874",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362190000-harmony-on-lake-eloise-ph4-ths/1673/0002-2711-gladiola-road/exterior_3.jpg?iar=1&sc=1&thn=1&w=425&rev=4cdcae4679ce48f5813818723c53d2a4&hash=A81A5F2DB9B332DE2A83BD4571A8A874"
-          ]
-        },
-        {
-          "lot": "56",
-          "address": "2759 Gladiola Road",
-          "plan": "",
-          "price": 289490,
-          "priceLabel": "$289,490",
-          "beds": 3,
-          "homeSlug": "2759-gladiola-road",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/harmony-at-lake-eloise/qmis/2759-gladiola-road",
-          "baths": "2.5",
-          "sqft": "1,673",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362190000-harmony-on-lake-eloise-ph4-ths/1673/0010-2759-gladiola-road/exterior_3.jpg?iar=1&sc=1&thn=1&w=425&rev=1bba45171d07458e9c7ce4856af5ba71&hash=0E12CD0174C03BDB7ED7AC73F74DD6A8",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362190000-harmony-on-lake-eloise-ph4-ths/1673/0010-2759-gladiola-road/exterior_3.jpg?iar=1&sc=1&thn=1&w=425&rev=1bba45171d07458e9c7ce4856af5ba71&hash=0E12CD0174C03BDB7ED7AC73F74DD6A8"
-          ]
-        },
-        {
-          "lot": "271",
-          "address": "3310 White Indigo Road",
-          "plan": "",
-          "price": 315990,
-          "priceLabel": "$315,990",
-          "beds": 4,
-          "homeSlug": "3310-white-indigo-road",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/harmony-at-lake-eloise/qmis/3310-white-indigo-road",
-          "baths": "2",
-          "sqft": "1,665",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362150000-harmony-on-lake-eloise-ph4-40s/3emb/0022-3310-white-indigo-road/harper_c.jpg?iar=1&sc=1&thn=1&w=425&rev=7dfd4892c69741f985b3633f0290daa1&hash=3024A25854988521FCF7F8FD16AB8747",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362150000-harmony-on-lake-eloise-ph4-40s/3emb/0022-3310-white-indigo-road/harper_c.jpg?iar=1&sc=1&thn=1&w=425&rev=7dfd4892c69741f985b3633f0290daa1&hash=3024A25854988521FCF7F8FD16AB8747"
-          ]
-        },
-        {
-          "lot": "274",
-          "address": "3328 White Indigo Road",
-          "plan": "",
-          "price": 286400,
-          "priceLabel": "$286,400",
-          "beds": 3,
-          "homeSlug": "3328-white-indigo-road",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/harmony-at-lake-eloise/qmis/3328-white-indigo-road",
-          "baths": "2",
-          "sqft": "1,302",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362150000-harmony-on-lake-eloise-ph4-40s/e306/0025-3328-white-indigo-road/downing_ii_a_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=82ca7c45d97347f3af6a609f0960dc2d&hash=1EDF20C0E7DE906BA9C7451EC05B192C",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362150000-harmony-on-lake-eloise-ph4-40s/e306/0025-3328-white-indigo-road/downing_ii_a_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=82ca7c45d97347f3af6a609f0960dc2d&hash=1EDF20C0E7DE906BA9C7451EC05B192C"
-          ]
-        }
-      ],
-      "models": [
-        {
-          "slug": "3eab",
-          "name": "Allex",
-          "startingLabel": "Starting in the $275s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/harmony-at-lake-eloise/floor-plans/3eab",
-          "beds": 3,
-          "baths": "2",
-          "sqft": "1,504",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362150000-harmony-on-lake-eloise-ph4-40s/3eab/allex_c_cropped.jpg?as=1&w=425&rev=0ebbc8f4a86b4336bcdfa3d8cbdf041d&hash=682DA2980E4F4B164A0BA775893AE2CF",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362150000-harmony-on-lake-eloise-ph4-40s/3eab/allex_c_cropped.jpg?as=1&w=425&rev=0ebbc8f4a86b4336bcdfa3d8cbdf041d&hash=682DA2980E4F4B164A0BA775893AE2CF"
-          ]
-        },
-        {
-          "slug": "4eab",
-          "name": "Aria",
-          "startingLabel": "Starting in the $292s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/harmony-at-lake-eloise/floor-plans/4eab",
-          "beds": 3,
-          "baths": "2",
-          "sqft": "1,672",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38967-harmony-at-lake-eloise-ph1-40s/389700000-harmony-at-lake-eloise-ph1-50s/4eab/aria_nwg_m.jpg?as=1&w=425&rev=f0478643b1b44bf2a9deb3b73b3b8f6e&hash=260EB391C0BF8EBC0D233CAADB7F17C9",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38967-harmony-at-lake-eloise-ph1-40s/389700000-harmony-at-lake-eloise-ph1-50s/4eab/aria_nwg_m.jpg?as=1&w=425&rev=f0478643b1b44bf2a9deb3b73b3b8f6e&hash=260EB391C0BF8EBC0D233CAADB7F17C9"
-          ]
-        },
-        {
-          "slug": "3rab",
-          "name": "Astor",
-          "startingLabel": "Starting in the $302s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/harmony-at-lake-eloise/floor-plans/3rab",
-          "beds": 3,
-          "baths": "2",
-          "sqft": "1,593",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/389670000-harmony-on-lake-eloise-ph1-40s/3rab/1565_astor_ele_b_cs_3_cropped.jpg?as=1&w=425&rev=f31ebd0353294a74870c49dc2e2728a9&hash=BC6DEADBF5E018491BB1AF2A7F0E6B8A",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/389670000-harmony-on-lake-eloise-ph1-40s/3rab/1565_astor_ele_b_cs_3_cropped.jpg?as=1&w=425&rev=f31ebd0353294a74870c49dc2e2728a9&hash=BC6DEADBF5E018491BB1AF2A7F0E6B8A"
-          ]
-        },
-        {
-          "slug": "3rbb",
-          "name": "Baldwin",
-          "startingLabel": "Starting in the $312s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/harmony-at-lake-eloise/floor-plans/3rbb",
-          "beds": 4,
-          "baths": "2",
-          "sqft": "1,720",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/389670000-harmony-on-lake-eloise-ph1-40s/3rbb/cropped_0003_baldwin_elea_cs5.jpg?as=1&w=425&rev=9bcc3238e9914238bf84ce049a2500d4&hash=2363BF97284B95633CB40650DD0E2DD3",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/389670000-harmony-on-lake-eloise-ph1-40s/3rbb/cropped_0003_baldwin_elea_cs5.jpg?as=1&w=425&rev=9bcc3238e9914238bf84ce049a2500d4&hash=2363BF97284B95633CB40650DD0E2DD3"
-          ]
-        },
-        {
-          "slug": "4ebb",
-          "name": "Cali",
-          "startingLabel": "Starting in the $302s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/harmony-at-lake-eloise/floor-plans/4ebb",
-          "beds": 4,
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38967-harmony-at-lake-eloise/389700000-harmony-at-lake-eloise-ph1-50s/4ebb/cali-nwg_n.jpg?as=1&w=425&rev=1d17041688fd45d7a1e05e29b4424f8c&hash=F86A12D81291C1EDA32802E06DD4D7A1",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38967-harmony-at-lake-eloise/389700000-harmony-at-lake-eloise-ph1-50s/4ebb/cali-nwg_n.jpg?as=1&w=425&rev=1d17041688fd45d7a1e05e29b4424f8c&hash=F86A12D81291C1EDA32802E06DD4D7A1"
-          ]
-        },
-        {
-          "slug": "2795",
-          "name": "Camden",
-          "startingLabel": "Starting in the $471s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/harmony-at-lake-eloise/floor-plans/2795",
-          "beds": 4,
-          "baths": "3.5",
-          "sqft": "2,787",
-          "story": "1",
-          "garage": "3",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362180000-harmony-on-lake-eloise-ph4-60s/2795/_0000_camden_ele_b_cs_3.jpg?as=1&w=425&rev=acbeea66a8a94673887804304168c66e&hash=F8577CB2DC63B7784BBC57036DDD041A",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362180000-harmony-on-lake-eloise-ph4-60s/2795/_0000_camden_ele_b_cs_3.jpg?as=1&w=425&rev=acbeea66a8a94673887804304168c66e&hash=F8577CB2DC63B7784BBC57036DDD041A"
-          ]
-        },
-        {
-          "slug": "3rcb",
-          "name": "Campbell",
-          "startingLabel": "Starting in the $347s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/harmony-at-lake-eloise/floor-plans/3rcb",
-          "beds": 4,
-          "baths": "2.5",
-          "sqft": "2,308",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/389670000-harmony-on-lake-eloise-ph1-40s/3rcb/1_exterior_cropped.jpg?as=1&w=425&rev=3ee2248611744a3cafad20fcbe9338ce&hash=F07F492132A20443C7D74547E0A56109",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/389670000-harmony-on-lake-eloise-ph1-40s/3rcb/1_exterior_cropped.jpg?as=1&w=425&rev=3ee2248611744a3cafad20fcbe9338ce&hash=F07F492132A20443C7D74547E0A56109"
-          ]
-        },
-        {
-          "slug": "e502",
-          "name": "Covington",
-          "startingLabel": "Starting in the $441s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/harmony-at-lake-eloise/floor-plans/e502",
-          "beds": 5,
-          "baths": "3",
-          "sqft": "2,490",
-          "story": "1",
-          "garage": "3",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/388050000-lake-eloise-ph2-60s-fl/e502/_0000_covington_ele_l_cs9.jpg?as=1&w=425&rev=1b55b024a26b4f25b0c09da6c71d7ce9&hash=69A03FAB4CBDFB0CB69625FAE2CBC6B8",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/388050000-lake-eloise-ph2-60s-fl/e502/_0000_covington_ele_l_cs9.jpg?as=1&w=425&rev=1b55b024a26b4f25b0c09da6c71d7ce9&hash=69A03FAB4CBDFB0CB69625FAE2CBC6B8"
-          ]
-        },
-        {
-          "slug": "e315",
-          "name": "Crestview",
-          "startingLabel": "Starting in the $326s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/harmony-at-lake-eloise/floor-plans/e315",
-          "beds": 4,
-          "baths": "2.5",
-          "sqft": "1,866",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362150000-harmony-on-lake-eloise-ph4-40s/e315/crestview_a_stone.jpg?as=1&w=425&rev=1c0c529f90094ec7a89fc3e65bd5ed8d&hash=A7104A93BD939F05258DE6C1CA364864",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362150000-harmony-on-lake-eloise-ph4-40s/e315/crestview_a_stone.jpg?as=1&w=425&rev=1c0c529f90094ec7a89fc3e65bd5ed8d&hash=A7104A93BD939F05258DE6C1CA364864"
-          ]
-        },
-        {
-          "slug": "e501",
-          "name": "Denham",
-          "startingLabel": "Starting in the $421s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/harmony-at-lake-eloise/floor-plans/e501",
-          "beds": 4,
-          "baths": "3",
-          "sqft": "2,336",
-          "story": "1",
-          "garage": "3",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362180000-harmony-on-lake-eloise-ph4-60s/e501/denham_h_cropped_mls.jpg?as=1&w=425&rev=0bc9648bf81c4211910aea4c92c962d3&hash=B5F11BD9C96C78ADEA51D0C0187BB4E8",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362180000-harmony-on-lake-eloise-ph4-60s/e501/denham_h_cropped_mls.jpg?as=1&w=425&rev=0bc9648bf81c4211910aea4c92c962d3&hash=B5F11BD9C96C78ADEA51D0C0187BB4E8"
-          ]
-        },
-        {
-          "slug": "e306",
-          "name": "Downing II",
-          "startingLabel": "Starting in the $289s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/harmony-at-lake-eloise/floor-plans/e306",
-          "beds": 3,
-          "baths": "2",
-          "sqft": "1,302",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362150000-harmony-on-lake-eloise-ph4-40s/e306/downing_b_cropped.jpg?as=1&w=425&rev=71923a63806240fa96ee12f0a1d839b7&hash=3913CEF3372DD9CDE2DF4E71DB2FEF3E",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362150000-harmony-on-lake-eloise-ph4-40s/e306/downing_b_cropped.jpg?as=1&w=425&rev=71923a63806240fa96ee12f0a1d839b7&hash=3913CEF3372DD9CDE2DF4E71DB2FEF3E"
-          ]
-        },
-        {
-          "slug": "1673",
-          "name": "Glen",
-          "startingLabel": "Starting in the $287s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/harmony-at-lake-eloise/floor-plans/1673",
-          "beds": 3,
-          "baths": "2.5",
-          "sqft": "1,673",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362190000-harmony-on-lake-eloise-ph4-ths/1673/cropped_0000_glen_nwg_th.jpg?as=1&w=425&rev=7241f82789934e6897ee59d27f0f0404&hash=08205B476630593729A0A26C9DA11894",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362190000-harmony-on-lake-eloise-ph4-ths/1673/cropped_0000_glen_nwg_th.jpg?as=1&w=425&rev=7241f82789934e6897ee59d27f0f0404&hash=08205B476630593729A0A26C9DA11894"
-          ]
-        },
-        {
-          "slug": "3emb",
-          "name": "Harper",
-          "startingLabel": "Starting in the $287s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/harmony-at-lake-eloise/floor-plans/3emb",
-          "beds": 4,
-          "baths": "2",
-          "sqft": "1,665",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38967-harmony-at-lake-eloise/389670000-harmony-at-lake-eloise-ph1-40s/3emb/harper_c_mls.jpg?as=1&w=425&rev=40984ff777d146e9be0787867f70cbe4&hash=D9E67A45CFA234AC5CFA5B7C64AAF8CE",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38967-harmony-at-lake-eloise/389670000-harmony-at-lake-eloise-ph1-40s/3emb/harper_c_mls.jpg?as=1&w=425&rev=40984ff777d146e9be0787867f70cbe4&hash=D9E67A45CFA234AC5CFA5B7C64AAF8CE"
-          ]
-        },
-        {
-          "slug": "4ehb",
-          "name": "Hayden",
-          "startingLabel": "Starting in the $351s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/harmony-at-lake-eloise/floor-plans/4ehb",
-          "beds": 5,
-          "baths": "3",
-          "sqft": "2,601",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/389700000-harmony-on-lake-eloise-ph1-50s/4ehb/cropped_0006_hayden_exterior_g.jpg?as=1&w=425&rev=1fcd1dbef49846ff9f01628f7e2bdb7e&hash=968042D3B3B1F7E80DF33B9A673E8992",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/389700000-harmony-on-lake-eloise-ph1-50s/4ehb/cropped_0006_hayden_exterior_g.jpg?as=1&w=425&rev=1fcd1dbef49846ff9f01628f7e2bdb7e&hash=968042D3B3B1F7E80DF33B9A673E8992"
-          ]
-        },
-        {
-          "slug": "e402",
-          "name": "Lakeside",
-          "startingLabel": "Starting in the $368s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/harmony-at-lake-eloise/floor-plans/e402",
-          "beds": 5,
-          "baths": "3",
-          "sqft": "2,077",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/388050000-lake-eloise-ph2-60s-fl/e402/_0000_lakeside_ele_h_cs_12_revised.jpg?as=1&w=425&rev=f39d736489cb44a890bb653819e83dfc&hash=7C64C343BE2AF810143C9FF7C15E905A",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/388050000-lake-eloise-ph2-60s-fl/e402/_0000_lakeside_ele_h_cs_12_revised.jpg?as=1&w=425&rev=f39d736489cb44a890bb653819e83dfc&hash=7C64C343BE2AF810143C9FF7C15E905A"
-          ]
-        },
-        {
-          "slug": "e409",
-          "name": "Riviera",
-          "startingLabel": "Starting in the $372s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/harmony-at-lake-eloise/floor-plans/e409",
-          "beds": 4,
-          "baths": "3",
-          "sqft": "2,215",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362160000-harmony-on-lake-eloise-ph4-50s/e409/cropped_0000_riviera_ele_b_stone.jpg?as=1&w=425&rev=9d40580c44574c25879c8a4a32bfdc0a&hash=D10AF7C3E6C52A4AF179CCF956FBEA85",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362160000-harmony-on-lake-eloise-ph4-50s/e409/cropped_0000_riviera_ele_b_stone.jpg?as=1&w=425&rev=9d40580c44574c25879c8a4a32bfdc0a&hash=D10AF7C3E6C52A4AF179CCF956FBEA85"
-          ]
-        },
-        {
-          "slug": "3efb",
-          "name": "Robie",
-          "startingLabel": "Starting in the $347s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/harmony-at-lake-eloise/floor-plans/3efb",
-          "beds": 5,
-          "baths": "3",
-          "sqft": "2,447",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362150000-harmony-on-lake-eloise-ph4-40s/3efb/cropped_0004_robie_g.jpg?as=1&w=425&rev=aef6ab3192404df98e6b69545cc0bf6e&hash=8BD893D7BD38ECC793332B2102ADDA95",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362150000-harmony-on-lake-eloise-ph4-40s/3efb/cropped_0004_robie_g.jpg?as=1&w=425&rev=aef6ab3192404df98e6b69545cc0bf6e&hash=8BD893D7BD38ECC793332B2102ADDA95"
-          ]
-        },
-        {
-          "slug": "1758",
-          "name": "Vale",
-          "startingLabel": "Starting in the $297s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/harmony-at-lake-eloise/floor-plans/1758",
-          "beds": 3,
-          "baths": "2.5",
-          "sqft": "1,758",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362190000-harmony-on-lake-eloise-ph4-ths/1758/cropped_0000_vale_nwg_th.jpg?as=1&w=425&rev=35858af4e6d445a9a207ef96f9bdd641&hash=1B69208278D5CB63D81C9CBA5D5C4D63",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362190000-harmony-on-lake-eloise-ph4-ths/1758/cropped_0000_vale_nwg_th.jpg?as=1&w=425&rev=35858af4e6d445a9a207ef96f9bdd641&hash=1B69208278D5CB63D81C9CBA5D5C4D63"
-          ]
-        }
-      ]
-    },
-    {
       "slug": "harmony-west",
       "name": "Harmony West",
       "address": "6748 Alder Road, Saint Cloud, FL 34773",
@@ -8297,161 +7592,6 @@
       ]
     },
     {
-      "slug": "lake-deer-estates",
-      "name": "Lake Deer Estates",
-      "address": "2807 Waterlily Way, Poinciana, FL 34759",
-      "availableCount": 1,
-      "lowestPrice": 276490,
-      "highestPrice": 276490,
-      "beds": [
-        3
-      ],
-      "lots": [
-        {
-          "lot": "541",
-          "address": "2803 Waterlily Way",
-          "plan": "",
-          "price": 276490,
-          "priceLabel": "$276,490",
-          "beds": 3,
-          "homeSlug": "2803-waterlily-way",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/poinciana/lake-deer-estates/qmis/2803-waterlily-way",
-          "baths": "2",
-          "sqft": "1,504",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38939-lake-deer-estates-poinciana/389380000-lake-deer-estates-poinciana-40/3eab/0105-2803-waterlily-way/allex_c.jpg?iar=1&sc=1&thn=1&w=425&rev=4e50f22135704ddfaf81a6dc5f86bf74&hash=8B7BF29F3C06D51CDD0F67B474AEC064",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38939-lake-deer-estates-poinciana/389380000-lake-deer-estates-poinciana-40/3eab/0105-2803-waterlily-way/allex_c.jpg?iar=1&sc=1&thn=1&w=425&rev=4e50f22135704ddfaf81a6dc5f86bf74&hash=8B7BF29F3C06D51CDD0F67B474AEC064"
-          ],
-          "incentive": 4000,
-          "incentiveLabel": "(4,000)"
-        }
-      ],
-      "models": [
-        {
-          "slug": "3eab",
-          "name": "Allex",
-          "startingLabel": "Starting in the $273s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/poinciana/lake-deer-estates/floor-plans/3eab",
-          "beds": 3,
-          "baths": "2",
-          "sqft": "1,504",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38939-lake-deer-poinciana/389380000-lake-deer-poinciana-40s/3eab/allex_c_cropped.jpg?as=1&w=425&rev=14b720c4bf414791a396cb5aab5bb780&hash=7BF2458F40ECE699440EA33A68283216",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38939-lake-deer-poinciana/389380000-lake-deer-poinciana-40s/3eab/allex_c_cropped.jpg?as=1&w=425&rev=14b720c4bf414791a396cb5aab5bb780&hash=7BF2458F40ECE699440EA33A68283216"
-          ]
-        },
-        {
-          "slug": "4eab",
-          "name": "Aria",
-          "startingLabel": "Starting in the $293s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/poinciana/lake-deer-estates/floor-plans/4eab",
-          "beds": 3,
-          "baths": "2",
-          "sqft": "1,672",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38939-lake-deer-poinciana/389390000-lake-deer-poinciana-50s/4eab/aria_c_front_cropped.jpg?as=1&w=425&rev=1f99ed452ee547e383d4afd4b3f8e6e6&hash=F59E239B05895804C1A713693EA2ED4E",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38939-lake-deer-poinciana/389390000-lake-deer-poinciana-50s/4eab/aria_c_front_cropped.jpg?as=1&w=425&rev=1f99ed452ee547e383d4afd4b3f8e6e6&hash=F59E239B05895804C1A713693EA2ED4E"
-          ]
-        },
-        {
-          "slug": "4ebb",
-          "name": "Cali",
-          "startingLabel": "Starting in the $303s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/poinciana/lake-deer-estates/floor-plans/4ebb",
-          "beds": 4,
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38939-lake-deer-poinciana/389390000-lake-deer-poinciana-50s/4ebb/cropped_0001_cali_c_exterior_front_4.jpg?as=1&w=425&rev=3dfa1819606d485fb1ca09ee0f94c974&hash=99E41E7764F97F087EC09A16F1EBD5B3",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38939-lake-deer-poinciana/389390000-lake-deer-poinciana-50s/4ebb/cropped_0001_cali_c_exterior_front_4.jpg?as=1&w=425&rev=3dfa1819606d485fb1ca09ee0f94c974&hash=99E41E7764F97F087EC09A16F1EBD5B3"
-          ]
-        },
-        {
-          "slug": "e405",
-          "name": "Dundee",
-          "startingLabel": "Starting in the $296s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/poinciana/lake-deer-estates/floor-plans/e405",
-          "beds": 5,
-          "baths": "2",
-          "sqft": "1,708",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38939-lake-deer-estates-poinciana/389390000-lake-deer-estates-poinciana-50/e405/_0000_dundee_ele_b_cs_-_12_revised_02.jpg?as=1&w=425&rev=39806b85037f4be38f3d6eb44d81d5de&hash=0F71FA67449ABA0DD95C156EE4807523",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38939-lake-deer-estates-poinciana/389390000-lake-deer-estates-poinciana-50/e405/_0000_dundee_ele_b_cs_-_12_revised_02.jpg?as=1&w=425&rev=39806b85037f4be38f3d6eb44d81d5de&hash=0F71FA67449ABA0DD95C156EE4807523"
-          ]
-        },
-        {
-          "slug": "e407",
-          "name": "Freeport II",
-          "startingLabel": "Starting in the $279s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/poinciana/lake-deer-estates/floor-plans/e407",
-          "beds": 4,
-          "baths": "2",
-          "sqft": "1,498",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38939-lake-deer-estates-poinciana/389390000-lake-deer-estates-poinciana-50/e407/freeport_ii_ele_a_cs2_without_stone_revised.jpg?as=1&w=425&rev=661f1a6113c449ad89eab90a6859abb5&hash=2AB21CE949603C391DBFAABA9E7582CD",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38939-lake-deer-estates-poinciana/389390000-lake-deer-estates-poinciana-50/e407/freeport_ii_ele_a_cs2_without_stone_revised.jpg?as=1&w=425&rev=661f1a6113c449ad89eab90a6859abb5&hash=2AB21CE949603C391DBFAABA9E7582CD"
-          ]
-        },
-        {
-          "slug": "3emb",
-          "name": "Harper",
-          "startingLabel": "Starting in the $285s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/poinciana/lake-deer-estates/floor-plans/3emb",
-          "beds": 4,
-          "baths": "2",
-          "sqft": "1,665",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38939-lake-deer-poinciana/389380000-lake-deer-poinciana-40s/3emb/untitled-1_0000_harper_ele_g_cs3_revised.jpg?as=1&w=425&rev=87ec0f82a73b4dcb8ea8ee7b1f7f2437&hash=1C13BC4594819806240019555E1B7874",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38939-lake-deer-poinciana/389380000-lake-deer-poinciana-40s/3emb/untitled-1_0000_harper_ele_g_cs3_revised.jpg?as=1&w=425&rev=87ec0f82a73b4dcb8ea8ee7b1f7f2437&hash=1C13BC4594819806240019555E1B7874"
-          ]
-        },
-        {
-          "slug": "e402",
-          "name": "Lakeside",
-          "startingLabel": "Starting in the $323s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/poinciana/lake-deer-estates/floor-plans/e402",
-          "beds": 5,
-          "baths": "3",
-          "sqft": "2,077",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38939-lake-deer-estates-poinciana/389390000-lake-deer-estates-poinciana-50/e402/lakeside_h_cropped.jpg?as=1&w=425&rev=64cad8e1fc724a08949d347e275cf300&hash=AF71E229D371E4F16D337FB08920ABAF",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38939-lake-deer-estates-poinciana/389390000-lake-deer-estates-poinciana-50/e402/lakeside_h_cropped.jpg?as=1&w=425&rev=64cad8e1fc724a08949d347e275cf300&hash=AF71E229D371E4F16D337FB08920ABAF"
-          ]
-        },
-        {
-          "slug": "3efb",
-          "name": "Robie",
-          "startingLabel": "Starting in the $351s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/poinciana/lake-deer-estates/floor-plans/3efb",
-          "beds": 5,
-          "baths": "3",
-          "sqft": "2,447",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38939-lake-deer-estates-poinciana/389380000-lake-deer-estates-poinciana-40/3efb/cropped_0000_robie_h_.jpg?as=1&w=425&rev=f53f40d9004548e39f4d8b0a8e315db3&hash=B87CC583EDCB479C9DA0B68E8A52B267",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38939-lake-deer-estates-poinciana/389380000-lake-deer-estates-poinciana-40/3efb/cropped_0000_robie_h_.jpg?as=1&w=425&rev=f53f40d9004548e39f4d8b0a8e315db3&hash=B87CC583EDCB479C9DA0B68E8A52B267"
-          ]
-        }
-      ]
-    },
-    {
       "slug": "lakes-of-mount-dora",
       "name": "Lakes of Mount Dora",
       "address": "3980 Kennebunk Loop, Mount Dora, FL 32757",
@@ -9037,138 +8177,6 @@
       ]
     },
     {
-      "slug": "leomas-landing-ph2--ph3",
-      "name": "Leomas Landing",
-      "address": "713 Greenway Boulevard, Lake Wales, FL 33859",
-      "availableCount": 0,
-      "lowestPrice": null,
-      "highestPrice": null,
-      "beds": [],
-      "lots": [],
-      "models": [
-        {
-          "slug": "e313",
-          "name": "Alford",
-          "startingLabel": "Starting in the $252s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lake-wales/leomas-landing-ph2--ph3/floor-plans/e313",
-          "beds": 5,
-          "baths": "2",
-          "sqft": "1,739",
-          "story": "1",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38994-leomas-landing-ph2--ph3/389940000-leomas-landing-ph2--ph3-40s/e313/_0002_alford_ele_a_cs9.jpg?as=1&w=425&rev=94fbc99cf0924e54bd2409b25e7c078c&hash=55F155B53DEA1C13AEE36C011D3A6130",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38994-leomas-landing-ph2--ph3/389940000-leomas-landing-ph2--ph3-40s/e313/_0002_alford_ele_a_cs9.jpg?as=1&w=425&rev=94fbc99cf0924e54bd2409b25e7c078c&hash=55F155B53DEA1C13AEE36C011D3A6130"
-          ]
-        },
-        {
-          "slug": "e406",
-          "name": "Archer II",
-          "startingLabel": "Starting in the $252s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lake-wales/leomas-landing-ph2--ph3/floor-plans/e406",
-          "beds": 3,
-          "baths": "2",
-          "sqft": "1,328",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38994-leomas-landing-ph2--ph3/389950000-leomas-landing-ph2--ph3-50s/e406/archer_ele_a_without_stone_cs_1_revised.jpg?as=1&w=425&rev=205f6c707e8144869785dc949ee4c24b&hash=24F50D3A4A4E73C4862D4E235876069E",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38994-leomas-landing-ph2--ph3/389950000-leomas-landing-ph2--ph3-50s/e406/archer_ele_a_without_stone_cs_1_revised.jpg?as=1&w=425&rev=205f6c707e8144869785dc949ee4c24b&hash=24F50D3A4A4E73C4862D4E235876069E"
-          ]
-        },
-        {
-          "slug": "4eab",
-          "name": "Aria",
-          "startingLabel": "Starting in the $275s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lake-wales/leomas-landing-ph2--ph3/floor-plans/4eab",
-          "beds": 3,
-          "baths": "2",
-          "sqft": "1,672",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38994-leomas-landing-ph2--ph3/389950000-leomas-landing-ph2--ph3-50s/4eab/3_aria_front_exterior_d_cropped.jpg?as=1&w=425&rev=678d1a60a1fd44e081d7853362493c79&hash=7D275246262C4503471BC5192675838E",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38994-leomas-landing-ph2--ph3/389950000-leomas-landing-ph2--ph3-50s/4eab/3_aria_front_exterior_d_cropped.jpg?as=1&w=425&rev=678d1a60a1fd44e081d7853362493c79&hash=7D275246262C4503471BC5192675838E"
-          ]
-        },
-        {
-          "slug": "4ebb",
-          "name": "Cali",
-          "startingLabel": "Starting in the $295s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lake-wales/leomas-landing-ph2--ph3/floor-plans/4ebb",
-          "beds": 4,
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38994-leomas-landing-ph2--ph3/389950000-leomas-landing-ph2--ph3-50s/4ebb/cropped_0006_cali_h_exterior.jpg?as=1&w=425&rev=68ee27c3b003429189c6bc73706267f7&hash=FB9B42E953824E92EFEDDB8956CEE751",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38994-leomas-landing-ph2--ph3/389950000-leomas-landing-ph2--ph3-50s/4ebb/cropped_0006_cali_h_exterior.jpg?as=1&w=425&rev=68ee27c3b003429189c6bc73706267f7&hash=FB9B42E953824E92EFEDDB8956CEE751"
-          ]
-        },
-        {
-          "slug": "e312",
-          "name": "Cameron",
-          "startingLabel": "Starting in the $241s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lake-wales/leomas-landing-ph2--ph3/floor-plans/e312",
-          "beds": 4,
-          "baths": "2",
-          "sqft": "1,560",
-          "story": "1",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38994-leomas-landing-ph2--ph3/389940000-leomas-landing-ph2--ph3-40s/e312/cameron_ele_a_cs3.jpg?as=1&w=425&rev=9c633974a0ae4b9db08e6d5dc54f6dd6&hash=40B7879EDC5CE9F7E3ECBEBF66D3A409",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38994-leomas-landing-ph2--ph3/389940000-leomas-landing-ph2--ph3-40s/e312/cameron_ele_a_cs3.jpg?as=1&w=425&rev=9c633974a0ae4b9db08e6d5dc54f6dd6&hash=40B7879EDC5CE9F7E3ECBEBF66D3A409"
-          ]
-        },
-        {
-          "slug": "e405",
-          "name": "Dundee",
-          "startingLabel": "Starting in the $270s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lake-wales/leomas-landing-ph2--ph3/floor-plans/e405",
-          "beds": 5,
-          "baths": "2",
-          "sqft": "1,708",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38994-leomas-landing-ph2--ph3/389950000-leomas-landing-ph2--ph3-50s/e405/dundee_a_mls.jpg?as=1&w=425&rev=a5485a33976940abb5462a6af4dbcdd4&hash=71F318519284C46BA93B47199714E467",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38994-leomas-landing-ph2--ph3/389950000-leomas-landing-ph2--ph3-50s/e405/dundee_a_mls.jpg?as=1&w=425&rev=a5485a33976940abb5462a6af4dbcdd4&hash=71F318519284C46BA93B47199714E467"
-          ]
-        },
-        {
-          "slug": "e407",
-          "name": "Freeport II",
-          "startingLabel": "Starting in the $260s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lake-wales/leomas-landing-ph2--ph3/floor-plans/e407",
-          "beds": 4,
-          "baths": "2",
-          "sqft": "1,498",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38994-leomas-landing-ph2--ph3/389950000-leomas-landing-ph2--ph3-50s/e407/freeport_ii_ele_a_cs2_without_stone_revised.jpg?as=1&w=425&rev=da209884205146e19796b31aa8d7ae42&hash=24FF6B51D9D4C422EE9B48E14731D8E2",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38994-leomas-landing-ph2--ph3/389950000-leomas-landing-ph2--ph3-50s/e407/freeport_ii_ele_a_cs2_without_stone_revised.jpg?as=1&w=425&rev=da209884205146e19796b31aa8d7ae42&hash=24FF6B51D9D4C422EE9B48E14731D8E2"
-          ]
-        },
-        {
-          "slug": "e311",
-          "name": "Greenbriar",
-          "startingLabel": "Starting in the $232s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lake-wales/leomas-landing-ph2--ph3/floor-plans/e311",
-          "beds": 3,
-          "baths": "2",
-          "sqft": "1,223",
-          "story": "1",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38994-leomas-landing-ph2--ph3/389940000-leomas-landing-ph2--ph3-40s/e311/_0000_greenbriar_ele_c_cs2.jpg?as=1&w=425&rev=85c26952b46a4f4185acaff8f28fcf94&hash=0E382AE8B6B689C2629AAD7AAD3B8BB8",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38994-leomas-landing-ph2--ph3/389940000-leomas-landing-ph2--ph3-40s/e311/_0000_greenbriar_ele_c_cs2.jpg?as=1&w=425&rev=85c26952b46a4f4185acaff8f28fcf94&hash=0E382AE8B6B689C2629AAD7AAD3B8BB8"
-          ]
-        }
-      ]
-    },
-    {
       "slug": "magnolia-pointe",
       "name": "Magnolia Pointe",
       "address": "1372 Bear Hammock Drive, Umatilla, FL 32784",
@@ -9348,10 +8356,11 @@
       "slug": "millstone",
       "name": "Millstone",
       "address": "8324 Madrid Street, Lakeland, FL 33810",
-      "availableCount": 1,
-      "lowestPrice": 311990,
-      "highestPrice": 311990,
+      "availableCount": 6,
+      "lowestPrice": 297990,
+      "highestPrice": 330990,
       "beds": [
+        3,
         4
       ],
       "lots": [
@@ -9374,6 +8383,96 @@
           ],
           "incentive": 2000,
           "incentiveLabel": "(2,000)"
+        },
+        {
+          "lot": "141",
+          "address": "1519 Las Palmas Street",
+          "plan": "",
+          "price": 297990,
+          "priceLabel": "$297,990",
+          "beds": 3,
+          "homeSlug": "1519-las-palmas-street",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/millstone/qmis/1519-las-palmas-street",
+          "baths": "2",
+          "sqft": "1,504",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38971-millstone/389710000-millstone/3eab/0141-1519-las-palmas-street/allex_d.jpg?iar=1&sc=1&thn=1&w=425&rev=d1dde98134df43a3908feaa81382fd32&hash=CECE7DEB82433DA678B150D688DEC792",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38971-millstone/389710000-millstone/3eab/0141-1519-las-palmas-street/allex_d.jpg?iar=1&sc=1&thn=1&w=425&rev=d1dde98134df43a3908feaa81382fd32&hash=CECE7DEB82433DA678B150D688DEC792"
+          ]
+        },
+        {
+          "lot": "136",
+          "address": "1564 Cordoba Street",
+          "plan": "",
+          "price": 323990,
+          "priceLabel": "$323,990",
+          "beds": 4,
+          "homeSlug": "1564-cordoba-street",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/millstone/qmis/1564-cordoba-street",
+          "baths": "2.5",
+          "sqft": "1,866",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38971-millstone/389710000-millstone/e315/0136-1564-cordoba-street/crestview_ele_a_cs_c1_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=9f60f3dd8ee24894a57ba891ff84a60f&hash=5A73C5B55E92141D6603239D49AC6BE5",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38971-millstone/389710000-millstone/e315/0136-1564-cordoba-street/crestview_ele_a_cs_c1_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=9f60f3dd8ee24894a57ba891ff84a60f&hash=5A73C5B55E92141D6603239D49AC6BE5"
+          ]
+        },
+        {
+          "lot": "116",
+          "address": "8310 Ponce De Leon Street",
+          "plan": "",
+          "price": 304990,
+          "priceLabel": "$304,990",
+          "beds": 3,
+          "homeSlug": "8310-ponce-de-leon-street",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/millstone/qmis/8310-ponce-de-leon-street",
+          "baths": "2",
+          "sqft": "1,504",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38971-millstone/389710000-millstone/3eab/0116-8310-ponce-de-leon-street/allex_d.jpg?iar=1&sc=1&thn=1&w=425&rev=69556cd5b1d84642a4638a48a8d38ebb&hash=6C6E3FD74EDB08D2B728E14D84007284",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38971-millstone/389710000-millstone/3eab/0116-8310-ponce-de-leon-street/allex_d.jpg?iar=1&sc=1&thn=1&w=425&rev=69556cd5b1d84642a4638a48a8d38ebb&hash=6C6E3FD74EDB08D2B728E14D84007284"
+          ]
+        },
+        {
+          "lot": "118",
+          "address": "8318 Ponce De Leon Street",
+          "plan": "",
+          "price": 330990,
+          "priceLabel": "$330,990",
+          "beds": 4,
+          "homeSlug": "8318-ponce-de-leon-street",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/millstone/qmis/8318-ponce-de-leon-street",
+          "baths": "2.5",
+          "sqft": "1,866",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38971-millstone/389710000-millstone/e315/0118-8318-ponce-de-leon-street/crestview_ele_a_cs_c1_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=19541f7adfc24757ad83fca15ac42fef&hash=F8E49ACD91B889DB2C798D35830F4768",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38971-millstone/389710000-millstone/e315/0118-8318-ponce-de-leon-street/crestview_ele_a_cs_c1_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=19541f7adfc24757ad83fca15ac42fef&hash=F8E49ACD91B889DB2C798D35830F4768"
+          ]
+        },
+        {
+          "lot": "119",
+          "address": "8322 Ponce De Leon Street",
+          "plan": "",
+          "price": 304990,
+          "priceLabel": "$304,990",
+          "beds": 3,
+          "homeSlug": "8322-ponce-de-leon-street",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/millstone/qmis/8322-ponce-de-leon-street",
+          "baths": "2",
+          "sqft": "1,504",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38971-millstone/389710000-millstone/3eab/0119-8322-ponce-de-leon-street/allex_d.jpg?iar=1&sc=1&thn=1&w=425&rev=8f54a5e0bafd4f00b28bb6a9008bc142&hash=E916A491E564F372E550A9128A3EC434",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38971-millstone/389710000-millstone/3eab/0119-8322-ponce-de-leon-street/allex_d.jpg?iar=1&sc=1&thn=1&w=425&rev=8f54a5e0bafd4f00b28bb6a9008bc142&hash=E916A491E564F372E550A9128A3EC434"
+          ]
         }
       ],
       "models": [
@@ -9458,34 +8557,13 @@
       "slug": "mirror-lake-village",
       "name": "Mirror Lake Village",
       "address": "1178 Atlantic Ave, Fruitland Park, FL 34731",
-      "availableCount": 3,
-      "lowestPrice": 299990,
+      "availableCount": 2,
+      "lowestPrice": 312490,
       "highestPrice": 333990,
       "beds": [
-        3,
         4
       ],
       "lots": [
-        {
-          "lot": "138",
-          "address": "163 Duckweed Ave",
-          "plan": "",
-          "price": 299990,
-          "priceLabel": "$299,990",
-          "beds": 3,
-          "homeSlug": "163-duckweed-ave",
-          "sourceUrl": "https://www.drhorton.com/florida/lake-county/fruitland-park/mirror-lake-village/qmis/163-duckweed-ave",
-          "baths": "2",
-          "sqft": "1,504",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/78224-mirror-lake-village/782240000-mirror-lake-village/3eab/0138-163-duckweed-ave/allex_c.jpg?iar=1&sc=1&thn=1&w=425&rev=6f9a2835b3bd4fff91e4245c720ed8f9&hash=8BA285E41D0C00848A471D0264DBF326",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/78224-mirror-lake-village/782240000-mirror-lake-village/3eab/0138-163-duckweed-ave/allex_c.jpg?iar=1&sc=1&thn=1&w=425&rev=6f9a2835b3bd4fff91e4245c720ed8f9&hash=8BA285E41D0C00848A471D0264DBF326"
-          ],
-          "incentive": 2000,
-          "incentiveLabel": "(2,000)"
-        },
         {
           "lot": "137",
           "address": "159 Duckweed Ave",
@@ -11060,9 +10138,9 @@
           "sqft": "2,077",
           "story": "1",
           "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38522-sagewood/385220000-sagewood/e402/lakeside_g_withstone_web.jpg?as=1&w=425&rev=c3b0001a08c445e7896df1b26d5ae322&hash=DC0C5C2BC0350BA3D1E63165F8E14EE6",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38522-sagewood/385220000-sagewood/e402/1_1_lakeside_sagewood_h.jpg?as=1&w=425&rev=ff6cb54818cb46f28cd63e3663da53f8&hash=3AEA6B06E656BF9D1DBE7FB0FE5F5C64",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38522-sagewood/385220000-sagewood/e402/lakeside_g_withstone_web.jpg?as=1&w=425&rev=c3b0001a08c445e7896df1b26d5ae322&hash=DC0C5C2BC0350BA3D1E63165F8E14EE6"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38522-sagewood/385220000-sagewood/e402/1_1_lakeside_sagewood_h.jpg?as=1&w=425&rev=ff6cb54818cb46f28cd63e3663da53f8&hash=3AEA6B06E656BF9D1DBE7FB0FE5F5C64"
           ]
         }
       ]
@@ -11192,34 +10270,11 @@
       "slug": "tara-esmeralda",
       "name": "Tara Esmeralda",
       "address": "1889 NW 136th Blvd, Newberry, FL 32669",
-      "availableCount": 1,
-      "lowestPrice": 389990,
-      "highestPrice": 389990,
-      "beds": [
-        5
-      ],
-      "lots": [
-        {
-          "lot": "25",
-          "address": "1369 NW 142Nd Ter",
-          "plan": "",
-          "price": 389990,
-          "priceLabel": "$389,990",
-          "beds": 5,
-          "homeSlug": "1369-nw-142nd-ter",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/newberry/tara-esmeralda/qmis/1369-nw-142nd-ter",
-          "baths": "3",
-          "sqft": "2,516",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34789-tara-esmeralda/347890000-tara-esmeralda/4ehb/0025-1369-nw-142nd-ter/1fl_west-florida_dr-horton_express_hayden-js.jpg?iar=1&sc=1&thn=1&w=425&rev=9457f371e9d842abae7277d974548cce&hash=90846EC49072DA4AACB86425A14AC043",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34789-tara-esmeralda/347890000-tara-esmeralda/4ehb/0025-1369-nw-142nd-ter/1fl_west-florida_dr-horton_express_hayden-js.jpg?iar=1&sc=1&thn=1&w=425&rev=9457f371e9d842abae7277d974548cce&hash=90846EC49072DA4AACB86425A14AC043"
-          ],
-          "incentive": 9080,
-          "incentiveLabel": "(9,080)"
-        }
-      ],
+      "availableCount": 0,
+      "lowestPrice": null,
+      "highestPrice": null,
+      "beds": [],
+      "lots": [],
       "models": [
         {
           "slug": "4eab",
@@ -12985,220 +12040,10 @@
       ]
     },
     {
-      "slug": "villamar",
-      "name": "Villamar",
-      "address": "5515 Taverna Loop, Winter Haven, FL 33884",
-      "availableCount": 4,
-      "lowestPrice": 278990,
-      "highestPrice": 335490,
-      "beds": [
-        3,
-        4
-      ],
-      "lots": [
-        {
-          "lot": "18",
-          "address": "4129 Giorgio Drive",
-          "plan": "",
-          "price": 278990,
-          "priceLabel": "$278,990",
-          "beds": 3,
-          "homeSlug": "4129-giorgio-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/villamar/qmis/4129-giorgio-drive",
-          "baths": "2",
-          "sqft": "1,504",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38888-villamar/389290000-villamar-40s-ph3-3-6/e302/0139-4129-giorgio-drive/allex_d_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=57450d14193f41328c6fdbf9dadcd5cd&hash=F703DBB24BF5E2EFBAA047FDC17C2241",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38888-villamar/389290000-villamar-40s-ph3-3-6/e302/0139-4129-giorgio-drive/allex_d_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=57450d14193f41328c6fdbf9dadcd5cd&hash=F703DBB24BF5E2EFBAA047FDC17C2241"
-          ],
-          "incentive": 10000,
-          "incentiveLabel": "(10,000)"
-        },
-        {
-          "lot": "284",
-          "address": "5565 Taverna Loop",
-          "plan": "",
-          "price": 335490,
-          "priceLabel": "$335,490",
-          "beds": 4,
-          "homeSlug": "5565-taverna-loop",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/villamar/qmis/5565-taverna-loop",
-          "baths": "2.5",
-          "sqft": "2,305",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38888-villamar/389730000-villamar-40s---ph7--8/e303/0164-5565-taverna-loop/elston_ii_g_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=73e671b82aa84b13a61e59ac867e4b3e&hash=E75EFF0E8CDDBA8E9F5C09EF8C721115",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38888-villamar/389730000-villamar-40s---ph7--8/e303/0164-5565-taverna-loop/elston_ii_g_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=73e671b82aa84b13a61e59ac867e4b3e&hash=E75EFF0E8CDDBA8E9F5C09EF8C721115"
-          ]
-        },
-        {
-          "lot": "344",
-          "address": "6059 Navona Way",
-          "plan": "",
-          "price": 317990,
-          "priceLabel": "$317,990",
-          "beds": 4,
-          "homeSlug": "6059-navona-way",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/villamar/qmis/6059-navona-way",
-          "baths": "2.5",
-          "sqft": "1,866",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38888-villamar/389730000-villamar-40s---ph7--8/e315/0090-6059-navona-way/crestview_c.jpg?iar=1&sc=1&thn=1&w=425&rev=b49d733c0dab4b9c8a3e63f901cad9e2&hash=371670DC7370603DB36413ECDAA9F093",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38888-villamar/389730000-villamar-40s---ph7--8/e315/0090-6059-navona-way/crestview_c.jpg?iar=1&sc=1&thn=1&w=425&rev=b49d733c0dab4b9c8a3e63f901cad9e2&hash=371670DC7370603DB36413ECDAA9F093"
-          ]
-        },
-        {
-          "lot": "315",
-          "address": "6060 Navona Way",
-          "plan": "",
-          "price": 318990,
-          "priceLabel": "$318,990",
-          "beds": 4,
-          "homeSlug": "6060-navona-way",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/villamar/qmis/6060-navona-way",
-          "baths": "2.5",
-          "sqft": "1,866",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38888-villamar/389730000-villamar-40s---ph7--8/e315/0075-6060-navona-way/crestview_ele_a_cs_c1_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=d8bdaecabefe41149b865f69f2df972d&hash=06E3470B86AFB1F5DAACD9AD25C239D6",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38888-villamar/389730000-villamar-40s---ph7--8/e315/0075-6060-navona-way/crestview_ele_a_cs_c1_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=d8bdaecabefe41149b865f69f2df972d&hash=06E3470B86AFB1F5DAACD9AD25C239D6"
-          ]
-        }
-      ],
-      "models": [
-        {
-          "slug": "e302",
-          "name": "Allex 2",
-          "startingLabel": "Starting in the $275s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/villamar/floor-plans/e302",
-          "beds": 3,
-          "baths": "2",
-          "sqft": "1,504",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38888-villamar/389290000-villamar-40s-ph3-3-6/e302/_0000_allex_ii_ele_d_cs_7_revised.jpg?as=1&w=425&rev=06718c2599e5487c944c1bcd7cb6e352&hash=BC07AE353477AC1CE20ADC8CD49443B2",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38888-villamar/389290000-villamar-40s-ph3-3-6/e302/_0000_allex_ii_ele_d_cs_7_revised.jpg?as=1&w=425&rev=06718c2599e5487c944c1bcd7cb6e352&hash=BC07AE353477AC1CE20ADC8CD49443B2"
-          ]
-        },
-        {
-          "slug": "4eab",
-          "name": "Aria",
-          "startingLabel": "Starting in the $298s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/villamar/floor-plans/4eab",
-          "beds": 3,
-          "baths": "2",
-          "sqft": "1,672",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38888-villamar/389300000-villamar-50s---ph3/4eab/aria_front_exterior_g.jpg?as=1&w=425&rev=c867de0b2cb74b9b9ca8c5038d57642f&hash=3A417E1C904CA957D4FD0C139D54BBCC",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38888-villamar/389300000-villamar-50s---ph3/4eab/aria_front_exterior_g.jpg?as=1&w=425&rev=c867de0b2cb74b9b9ca8c5038d57642f&hash=3A417E1C904CA957D4FD0C139D54BBCC"
-          ]
-        },
-        {
-          "slug": "4ebb",
-          "name": "Cali",
-          "startingLabel": "Starting in the $311s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/villamar/floor-plans/4ebb",
-          "beds": 4,
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38930-villamar/389300000-villamar-50s---ph3/4ebb/1_front.jpg?as=1&w=425&rev=99f47aff6ac04bb792eb38c6d8240ee0&hash=FC21AC844008111A2BADC33D26D04FFC",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38930-villamar/389300000-villamar-50s---ph3/4ebb/1_front.jpg?as=1&w=425&rev=99f47aff6ac04bb792eb38c6d8240ee0&hash=FC21AC844008111A2BADC33D26D04FFC"
-          ]
-        },
-        {
-          "slug": "e315",
-          "name": "Crestview",
-          "startingLabel": "Starting in the $313s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/villamar/floor-plans/e315",
-          "beds": 4,
-          "baths": "2.5",
-          "sqft": "1,866",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38888-villamar/389730000-villamar-40s---ph7--8/e315/crestview_a_stone.jpg?as=1&w=425&rev=74be08bff2fe430983e55bd34f38e6f5&hash=3AA62419A59F3E933D38F788BAFC9AEF",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38888-villamar/389730000-villamar-40s---ph7--8/e315/crestview_a_stone.jpg?as=1&w=425&rev=74be08bff2fe430983e55bd34f38e6f5&hash=3AA62419A59F3E933D38F788BAFC9AEF"
-          ]
-        },
-        {
-          "slug": "e306",
-          "name": "Downing II",
-          "startingLabel": "Starting in the $265s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/villamar/floor-plans/e306",
-          "beds": 3,
-          "baths": "2",
-          "sqft": "1,302",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38888-villamar/389730000-villamar-40s---ph7--8/e306/downing_b_cropped.jpg?as=1&w=425&rev=4eba2389b0544a72890c7efa12aaa69e&hash=5E4CF254651696083C9A341F00388FD7",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38888-villamar/389730000-villamar-40s---ph7--8/e306/downing_b_cropped.jpg?as=1&w=425&rev=4eba2389b0544a72890c7efa12aaa69e&hash=5E4CF254651696083C9A341F00388FD7"
-          ]
-        },
-        {
-          "slug": "e303",
-          "name": "Elston II",
-          "startingLabel": "Starting in the $330s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/villamar/floor-plans/e303",
-          "beds": 4,
-          "baths": "2.5",
-          "sqft": "2,305",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38888-villamar/389290000-villamar-40s-ph3-3-6/e303/elston_ii_ele_g_without_stone.jpg?as=1&w=425&rev=04808ded779440dbb2bf7df13abe2c63&hash=E9618D9E983E23715821C835B61FF37D",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38888-villamar/389290000-villamar-40s-ph3-3-6/e303/elston_ii_ele_g_without_stone.jpg?as=1&w=425&rev=04808ded779440dbb2bf7df13abe2c63&hash=E9618D9E983E23715821C835B61FF37D"
-          ]
-        },
-        {
-          "slug": "3emb",
-          "name": "Harper",
-          "startingLabel": "Starting in the $290s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/villamar/floor-plans/3emb",
-          "beds": 4,
-          "baths": "2",
-          "sqft": "1,665",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38888-villamar/389290000-villamar-40s-ph3-3-6/3emb/untitled-1_0000_harper_ele_g_cs3_revised.jpg?as=1&w=425&rev=1d7aced48ae5484ebbaf41a34a5295bf&hash=289DD473D17EF608837F37D0C15E8315",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38888-villamar/389290000-villamar-40s-ph3-3-6/3emb/untitled-1_0000_harper_ele_g_cs3_revised.jpg?as=1&w=425&rev=1d7aced48ae5484ebbaf41a34a5295bf&hash=289DD473D17EF608837F37D0C15E8315"
-          ]
-        },
-        {
-          "slug": "3efb",
-          "name": "Robie",
-          "startingLabel": "Starting in the $342s",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/villamar/floor-plans/3efb",
-          "beds": 5,
-          "baths": "3",
-          "sqft": "2,447",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38888-villamar/389290000-villamar-40s---ph3/3efb/1_front.jpg?as=1&w=425&rev=6b85a7f6f08e4c8cab59afd0470c100b&hash=7F1E3984EB6AC49C638095C9AA350F33",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38888-villamar/389290000-villamar-40s---ph3/3efb/1_front.jpg?as=1&w=425&rev=6b85a7f6f08e4c8cab59afd0470c100b&hash=7F1E3984EB6AC49C638095C9AA350F33"
-          ]
-        }
-      ]
-    },
-    {
       "slug": "vineland-reserve",
       "name": "Vineland Reserve",
       "address": "583 Remick Street, Osteen, FL 32764",
-      "availableCount": 4,
+      "availableCount": 6,
       "lowestPrice": 299990,
       "highestPrice": 318990,
       "beds": [
@@ -13244,6 +12089,24 @@
           ]
         },
         {
+          "lot": "351",
+          "address": "487 Remick St",
+          "plan": "",
+          "price": 313070,
+          "priceLabel": "$313,070",
+          "beds": 4,
+          "homeSlug": "487-remick-st",
+          "sourceUrl": "https://www.drhorton.com/florida/volusia-county/osteen/vineland-reserve/qmis/487-remick-st",
+          "baths": "2.5",
+          "sqft": "1,758",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/34564-vineland-reserve/345640000-vineland-reserve/t25d/0072-487-remick-st/1_1_exterior.jpg?iar=1&sc=1&thn=1&w=425&rev=057c890c2b7b4c46bb09a6961d0fbc53&hash=5C1919542E47894AA29A7D52C419BE59",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/34564-vineland-reserve/345640000-vineland-reserve/t25d/0072-487-remick-st/1_1_exterior.jpg?iar=1&sc=1&thn=1&w=425&rev=057c890c2b7b4c46bb09a6961d0fbc53&hash=5C1919542E47894AA29A7D52C419BE59"
+          ]
+        },
+        {
           "lot": "383",
           "address": "490 Remick St",
           "plan": "",
@@ -13262,6 +12125,24 @@
           ]
         },
         {
+          "lot": "384",
+          "address": "494 Remick St",
+          "plan": "",
+          "price": 299990,
+          "priceLabel": "$299,990",
+          "beds": 4,
+          "homeSlug": "494-remick-st",
+          "sourceUrl": "https://www.drhorton.com/florida/volusia-county/osteen/vineland-reserve/qmis/494-remick-st",
+          "baths": "2.5",
+          "sqft": "1,758",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/34564-vineland-reserve/345640000-vineland-reserve/t25d/0105-494-remick-st/1_2_exterior.jpg?iar=1&sc=1&thn=1&w=425&rev=362234ed668345709e9c189784d4c1f2&hash=194C489C92F9D8671EEBF5567CDA89CC",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/34564-vineland-reserve/345640000-vineland-reserve/t25d/0105-494-remick-st/1_2_exterior.jpg?iar=1&sc=1&thn=1&w=425&rev=362234ed668345709e9c189784d4c1f2&hash=194C489C92F9D8671EEBF5567CDA89CC"
+          ]
+        },
+        {
           "lot": "386",
           "address": "502 Remick St",
           "plan": "",
@@ -13274,9 +12155,9 @@
           "sqft": "1,758",
           "story": "2",
           "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/34564-vineland-reserve/345640000-vineland-reserve/t25d/0107-502-remick-st/1_1_exterior.jpg?iar=1&sc=1&thn=1&w=425&rev=739b6361df5d43c0928984d5a32b3ec1&hash=180522958B03C5365D098EEB466F008B",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/34564-vineland-reserve/345640000-vineland-reserve/t25d/0107-502-remick-st/1_1_exterior.jpg?iar=1&sc=1&thn=1&w=425&rev=fd1ca574ce204861a1862bf041604be6&hash=7F0F56883A4747E73045F98F7558FD46",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/34564-vineland-reserve/345640000-vineland-reserve/t25d/0107-502-remick-st/1_1_exterior.jpg?iar=1&sc=1&thn=1&w=425&rev=739b6361df5d43c0928984d5a32b3ec1&hash=180522958B03C5365D098EEB466F008B"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/34564-vineland-reserve/345640000-vineland-reserve/t25d/0107-502-remick-st/1_1_exterior.jpg?iar=1&sc=1&thn=1&w=425&rev=fd1ca574ce204861a1862bf041604be6&hash=7F0F56883A4747E73045F98F7558FD46"
           ]
         }
       ],
@@ -13867,13 +12748,12 @@
       "slug": "willowbrook-south",
       "name": "Willowbrook South",
       "address": "2815 Adeline Ave, Winter Haven, FL 33881",
-      "availableCount": 8,
+      "availableCount": 7,
       "lowestPrice": 277490,
       "highestPrice": 320990,
       "beds": [
         3,
-        4,
-        5
+        4
       ],
       "lots": [
         {
@@ -13910,24 +12790,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36223-willowbrook-south/362230000-willowbrook-south/4ebb/0069-2754-adeline-ave/cropped_0006_cali_h_exterior.jpg?iar=1&sc=1&thn=1&w=425&rev=08729466b1f743feb7edf989cc6d64fd&hash=16D0DD699D26DE8A95F8BBF237C9E3BE",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36223-willowbrook-south/362230000-willowbrook-south/4ebb/0069-2754-adeline-ave/cropped_0006_cali_h_exterior.jpg?iar=1&sc=1&thn=1&w=425&rev=08729466b1f743feb7edf989cc6d64fd&hash=16D0DD699D26DE8A95F8BBF237C9E3BE"
-          ]
-        },
-        {
-          "lot": "70",
-          "address": "2758 Adeline Ave",
-          "plan": "",
-          "price": 292490,
-          "priceLabel": "$292,490",
-          "beds": 5,
-          "homeSlug": "2758-adeline-ave",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/willowbrook-south/qmis/2758-adeline-ave",
-          "baths": "2",
-          "sqft": "1,708",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36223-willowbrook-south/362230000-willowbrook-south/e405/0070-2758-adeline-ave/dundee_c_mls.jpg?iar=1&sc=1&thn=1&w=425&rev=b2c57f4e04e34257ad347743b4607587&hash=E28E804D69592F0A65941542F4796F4C",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36223-willowbrook-south/362230000-willowbrook-south/e405/0070-2758-adeline-ave/dundee_c_mls.jpg?iar=1&sc=1&thn=1&w=425&rev=b2c57f4e04e34257ad347743b4607587&hash=E28E804D69592F0A65941542F4796F4C"
           ]
         },
         {
@@ -14120,7 +12982,7 @@
       "address": "5787 Mountain Road, Davenport, FL 33837",
       "availableCount": 4,
       "lowestPrice": 341990,
-      "highestPrice": 442490,
+      "highestPrice": 446490,
       "beds": [
         3,
         4,
@@ -14185,8 +13047,8 @@
           "lot": "19",
           "address": "5811 Mountain Road",
           "plan": "",
-          "price": 442490,
-          "priceLabel": "$442,490",
+          "price": 446490,
+          "priceLabel": "$446,490",
           "beds": 5,
           "homeSlug": "5811-mountain-road",
           "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/wynnstone/qmis/5811-mountain-road",
