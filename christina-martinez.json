@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-11T06:52:59.414Z",
+  "updatedAt": "2026-12-12T06:50:48.119Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-11T06:52:59.414Z",
-  "photoCount": 88,
+  "publicUpdatedAt": "2026-12-12T06:50:48.119Z",
+  "photoCount": 86,
   "communities": [
     {
       "slug": "autumn-glen",
@@ -384,6 +384,24 @@
           ]
         },
         {
+          "lot": "54",
+          "address": "7796 SW 46th Court",
+          "plan": "",
+          "price": 262990,
+          "priceLabel": "$262,990",
+          "beds": 4,
+          "homeSlug": "7796-sw-46th-court",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/derby-creek/qmis/7796-sw-46th-court",
+          "baths": "2",
+          "sqft": "1,560",
+          "story": "1",
+          "garage": "1",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97508-winding-oaks/975080000-derby-creek-40s-exp/e312/0054-7796-sw-46th-court/1560_e312_cameron_ele_c_cs6_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=8e428cd4ca504a1fbf371abd70bea239&hash=9D2F166EA966E847829B691B8EB5AE22",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97508-winding-oaks/975080000-derby-creek-40s-exp/e312/0054-7796-sw-46th-court/1560_e312_cameron_ele_c_cs6_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=8e428cd4ca504a1fbf371abd70bea239&hash=9D2F166EA966E847829B691B8EB5AE22"
+          ]
+        },
+        {
           "lot": "19",
           "address": "7837 SW 46th Court",
           "plan": "",
@@ -435,24 +453,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97508-winding-oaks/975080000-derby-creek-40s-exp/e311/0025-7885-sw-46th-court/1223_e311_greenbriar_ele_c_cs7.jpg?iar=1&sc=1&thn=1&w=425&rev=1d1f8291176a45de81a9f438960b9024&hash=DC4E8597092EEDA05EF77E4C5A4393DD",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97508-winding-oaks/975080000-derby-creek-40s-exp/e311/0025-7885-sw-46th-court/1223_e311_greenbriar_ele_c_cs7.jpg?iar=1&sc=1&thn=1&w=425&rev=1d1f8291176a45de81a9f438960b9024&hash=DC4E8597092EEDA05EF77E4C5A4393DD"
-          ]
-        },
-        {
-          "lot": "26",
-          "address": "7893 SW 46th Court",
-          "plan": "",
-          "price": 265990,
-          "priceLabel": "$265,990",
-          "beds": 4,
-          "homeSlug": "7893-sw-46th-court",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/derby-creek/qmis/7893-sw-46th-court",
-          "baths": "2",
-          "sqft": "1,560",
-          "story": "1",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97508-winding-oaks/975080000-derby-creek-40s-exp/e312/0026-7893-sw-46th-court/1560_e312_cameron_ele_b_cs4_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=f70210e689ed4a9381968b168acf511c&hash=B10CF69481C8B064525346EE9E13C08C",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97508-winding-oaks/975080000-derby-creek-40s-exp/e312/0026-7893-sw-46th-court/1560_e312_cameron_ele_b_cs4_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=f70210e689ed4a9381968b168acf511c&hash=B10CF69481C8B064525346EE9E13C08C"
           ]
         }
       ],
@@ -853,7 +853,7 @@
       "slug": "marion-oaks-spot-lots",
       "name": "Marion County Spot Lots",
       "address": "272 Marion Oaks Course, Ocala, FL 34473",
-      "availableCount": 7,
+      "availableCount": 6,
       "lowestPrice": 295990,
       "highestPrice": 331070,
       "beds": [
@@ -862,24 +862,24 @@
       ],
       "lots": [
         {
-          "lot": "4",
-          "address": "4770 SW 134th Loop",
+          "lot": "5",
+          "address": "2469 SW 168th Pl",
           "plan": "",
           "price": 319990,
           "priceLabel": "$319,990",
           "beds": 4,
-          "homeSlug": "4770-sw-134th-loop",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/marion-spot-lots/qmis/4770-sw-134th-loop",
+          "homeSlug": "2469-sw-168th-pl",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/marion-spot-lots/qmis/2469-sw-168th-pl",
           "baths": "2",
           "sqft": "1,828",
           "story": "1",
           "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0358-4770-sw-134th-loop/cali-c-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=456326392e1142e68b5c3a2bc9f29090&hash=2CC0A3FEC8EC3BDD6A98AC8C2AEB5A62",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0371-2469-sw-168th-pl/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=253bea11c9fd477cbe867fae085b16d7&hash=BADEDA9F4844816EA6D0799CD25FF1B3",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0358-4770-sw-134th-loop/cali-c-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=456326392e1142e68b5c3a2bc9f29090&hash=2CC0A3FEC8EC3BDD6A98AC8C2AEB5A62"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0371-2469-sw-168th-pl/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=253bea11c9fd477cbe867fae085b16d7&hash=BADEDA9F4844816EA6D0799CD25FF1B3"
           ],
-          "incentive": 8080,
-          "incentiveLabel": "(8,080)"
+          "incentive": 11080,
+          "incentiveLabel": "(11,080)"
         },
         {
           "lot": "24",
@@ -911,24 +911,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0378-16859-sw-25th-terr-rd/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=f2378d7c2ee1497abed7e4a766f86ade&hash=3D4BD4A1F492A1E1EB454FD5E05D5824",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0378-16859-sw-25th-terr-rd/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=f2378d7c2ee1497abed7e4a766f86ade&hash=3D4BD4A1F492A1E1EB454FD5E05D5824"
-          ]
-        },
-        {
-          "lot": "5",
-          "address": "2469 SW 168th Pl",
-          "plan": "",
-          "price": 319990,
-          "priceLabel": "$319,990",
-          "beds": 4,
-          "homeSlug": "2469-sw-168th-pl",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/marion-spot-lots/qmis/2469-sw-168th-pl",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0371-2469-sw-168th-pl/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=253bea11c9fd477cbe867fae085b16d7&hash=BADEDA9F4844816EA6D0799CD25FF1B3",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0371-2469-sw-168th-pl/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=253bea11c9fd477cbe867fae085b16d7&hash=BADEDA9F4844816EA6D0799CD25FF1B3"
           ]
         },
         {
@@ -1207,7 +1189,7 @@
       "slug": "mockingbird-reserve-at-winding-oaks",
       "name": "Mockingbird Reserve at Winding Oaks",
       "address": "4542 SW 71st Lane Road, Ocala, FL 34474",
-      "availableCount": 10,
+      "availableCount": 11,
       "lowestPrice": 235990,
       "highestPrice": 330990,
       "beds": [
@@ -1269,6 +1251,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97500-winding-oaks/975000000-winding-oaks-villas-fre/v30a/0027-7318-sw-45th-court/carrington_ele_b_cs_3_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=a9b19eaa903e42b3844774f0b2956857&hash=03DB850C996547178D787A937197210C",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97500-winding-oaks/975000000-winding-oaks-villas-fre/v30a/0027-7318-sw-45th-court/carrington_ele_b_cs_3_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=a9b19eaa903e42b3844774f0b2956857&hash=03DB850C996547178D787A937197210C"
+          ]
+        },
+        {
+          "lot": "67",
+          "address": "7325 SW 45th Court",
+          "plan": "",
+          "price": 284990,
+          "priceLabel": "$284,990",
+          "beds": 3,
+          "homeSlug": "7325-sw-45th-court",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/mockingbird-reserve-at-winding-oaks/qmis/7325-sw-45th-court",
+          "baths": "2",
+          "sqft": "1,641",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97500-winding-oaks/975040000-winding-oaks-50s-fre/a4ab/0025-7325-sw-45th-court/avon_ele_b_cs_3_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=b2e4747dd17f4751b85cf69e5ea73a28&hash=E6217CEF74260DF60FC1BFFADBEE4A40",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97500-winding-oaks/975040000-winding-oaks-50s-fre/a4ab/0025-7325-sw-45th-court/avon_ele_b_cs_3_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=b2e4747dd17f4751b85cf69e5ea73a28&hash=E6217CEF74260DF60FC1BFFADBEE4A40"
           ]
         },
         {
@@ -1721,7 +1721,7 @@
       "slug": "ocala-preserve",
       "name": "Ocala Preserve",
       "address": "5204 NW 41st Loop, Ocala, FL 34482",
-      "availableCount": 12,
+      "availableCount": 11,
       "lowestPrice": 232990,
       "highestPrice": 422990,
       "beds": [
@@ -1928,24 +1928,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/347940000-ocala-preserve-villas/v30a/0115-4772-nw-39th-street-road/carrington_ele_d_cs_6_without_coach_lights_1.jpg?iar=1&sc=1&thn=1&w=425&rev=2df0999ab196480887ac225a80002db1&hash=3FB45EBD2842062043F59658CA209CFF",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/347940000-ocala-preserve-villas/v30a/0115-4772-nw-39th-street-road/carrington_ele_d_cs_6_without_coach_lights_1.jpg?iar=1&sc=1&thn=1&w=425&rev=2df0999ab196480887ac225a80002db1&hash=3FB45EBD2842062043F59658CA209CFF"
-          ]
-        },
-        {
-          "lot": "886",
-          "address": "4778 NW 39th Street Road",
-          "plan": "Carrington",
-          "price": 233990,
-          "priceLabel": "$233,990",
-          "beds": 3,
-          "homeSlug": "4778-nw-39th-street-road",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-preserve/qmis/4778-nw-39th-street-road",
-          "baths": "2",
-          "sqft": "1,564",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/347940000-ocala-preserve-villas/v30a/0116-4778-nw-39th-street-road/carrington_ele_d_cs_6_without_coach_lights_1.jpg?iar=1&sc=1&thn=1&w=425&rev=ef26c0d8bc894a4ab04799a213b32c47&hash=6BE02093342E46E1C3E6DD113CFBFC40",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/347940000-ocala-preserve-villas/v30a/0116-4778-nw-39th-street-road/carrington_ele_d_cs_6_without_coach_lights_1.jpg?iar=1&sc=1&thn=1&w=425&rev=ef26c0d8bc894a4ab04799a213b32c47&hash=6BE02093342E46E1C3E6DD113CFBFC40"
           ]
         }
       ],
@@ -2361,9 +2343,9 @@
       "slug": "tartan-farms-at-winding-oaks",
       "name": "Tartan Farms at Winding Oaks",
       "address": "4428 SW 69th Street, Ocala, FL 34474",
-      "availableCount": 10,
+      "availableCount": 9,
       "lowestPrice": 277990,
-      "highestPrice": 429990,
+      "highestPrice": 409990,
       "beds": [
         3,
         4
@@ -2513,24 +2495,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34791-winding-oaks/975060000-winding-oaks-50s-drh/3129/0014-6983-sw-44th-circle/holden_ele_g_with_stone_cs_6_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=37934cda65e44a57b5cc5f1be991a4ea&hash=E56B3ABEAD9B90C117857AA3B13B9998",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34791-winding-oaks/975060000-winding-oaks-50s-drh/3129/0014-6983-sw-44th-circle/holden_ele_g_with_stone_cs_6_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=37934cda65e44a57b5cc5f1be991a4ea&hash=E56B3ABEAD9B90C117857AA3B13B9998"
-          ]
-        },
-        {
-          "lot": "44",
-          "address": "6986 SW 44th Circle",
-          "plan": "Camden",
-          "price": 429990,
-          "priceLabel": "$429,990",
-          "beds": 4,
-          "homeSlug": "6986-sw-44th-circle",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/tartan-farms-at-winding-oaks/qmis/6986-sw-44th-circle",
-          "baths": "3.5",
-          "sqft": "2,836",
-          "story": "1",
-          "garage": "3",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34791-winding-oaks/974990000-winding-oaks-60s-drh/2795/0007-6986-sw-44th-circle/camden__3-car_garage_ele_b_cs_3_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=bd607f85e30e47bfa9e2b67dc44b9015&hash=F3D7F79AE548C976A1C64D5A47B25B5C",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34791-winding-oaks/974990000-winding-oaks-60s-drh/2795/0007-6986-sw-44th-circle/camden__3-car_garage_ele_b_cs_3_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=bd607f85e30e47bfa9e2b67dc44b9015&hash=F3D7F79AE548C976A1C64D5A47B25B5C"
           ]
         },
         {

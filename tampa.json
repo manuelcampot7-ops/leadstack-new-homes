@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-11T06:58:28.787Z",
+  "updatedAt": "2026-12-12T06:57:03.371Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-11T06:58:28.787Z",
-  "photoCount": 243,
+  "publicUpdatedAt": "2026-12-12T06:57:03.371Z",
+  "photoCount": 239,
   "communities": [
     {
       "slug": "abbott-park-aa",
@@ -802,6 +802,26 @@
       ],
       "lots": [
         {
+          "lot": "22",
+          "address": "2383 Hayrick Pass",
+          "plan": "",
+          "price": 470000,
+          "priceLabel": "$470,000",
+          "beds": 5,
+          "homeSlug": "2383-hayrick-pass",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/zephyrhills/two-rivers---archer/qmis/2383-hayrick-pass",
+          "baths": "3",
+          "sqft": "2,490",
+          "story": "1",
+          "garage": "3",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39437-archer-at-two-rivers/394390000-archer-at-two-rivers-60s-drh/e502/0073-2383-hayrick-pass/covington_ele_n.jpg?iar=1&sc=1&thn=1&w=425&rev=421dd0d16a4142459191cc598fc907ba&hash=04EAFD255F06BB18AAFDCE40CBBD8157",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39437-archer-at-two-rivers/394390000-archer-at-two-rivers-60s-drh/e502/0073-2383-hayrick-pass/covington_ele_n.jpg?iar=1&sc=1&thn=1&w=425&rev=421dd0d16a4142459191cc598fc907ba&hash=04EAFD255F06BB18AAFDCE40CBBD8157"
+          ],
+          "incentive": 41990,
+          "incentiveLabel": "(41,990)"
+        },
+        {
           "lot": "20",
           "address": "2431 Bender Drive",
           "plan": "",
@@ -837,24 +857,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39437-archer-at-two-rivers/394390000-archer-at-two-rivers-60s-drh/2795/0074-2375-hayrick-pass/camden_d_stone_cl_garage_hw.jpg?iar=1&sc=1&thn=1&w=425&rev=70d04eb69c8247c4b43183ee23fb81b9&hash=C7B3FDDB95D0C4226C79C0E0440A0A56",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39437-archer-at-two-rivers/394390000-archer-at-two-rivers-60s-drh/2795/0074-2375-hayrick-pass/camden_d_stone_cl_garage_hw.jpg?iar=1&sc=1&thn=1&w=425&rev=70d04eb69c8247c4b43183ee23fb81b9&hash=C7B3FDDB95D0C4226C79C0E0440A0A56"
-          ]
-        },
-        {
-          "lot": "22",
-          "address": "2383 Hayrick Pass",
-          "plan": "",
-          "price": 470000,
-          "priceLabel": "$470,000",
-          "beds": 5,
-          "homeSlug": "2383-hayrick-pass",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/zephyrhills/two-rivers---archer/qmis/2383-hayrick-pass",
-          "baths": "3",
-          "sqft": "2,490",
-          "story": "1",
-          "garage": "3",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39437-archer-at-two-rivers/394390000-archer-at-two-rivers-60s-drh/e502/0073-2383-hayrick-pass/covington_ele_n.jpg?iar=1&sc=1&thn=1&w=425&rev=421dd0d16a4142459191cc598fc907ba&hash=04EAFD255F06BB18AAFDCE40CBBD8157",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39437-archer-at-two-rivers/394390000-archer-at-two-rivers-60s-drh/e502/0073-2383-hayrick-pass/covington_ele_n.jpg?iar=1&sc=1&thn=1&w=425&rev=421dd0d16a4142459191cc598fc907ba&hash=04EAFD255F06BB18AAFDCE40CBBD8157"
           ]
         },
         {
@@ -969,8 +971,8 @@
           "lot": "2",
           "address": "2504 Stratten Drive",
           "plan": "",
-          "price": 500260,
-          "priceLabel": "$500,260",
+          "price": 510000,
+          "priceLabel": "$510,000",
           "beds": 4,
           "homeSlug": "2504-stratten-drive",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/zephyrhills/two-rivers---archer/qmis/2504-stratten-drive",
@@ -3485,9 +3487,9 @@
           "sqft": "1,512",
           "story": "2",
           "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39355-farm-at-varrea/393550000-farm-at-varrea-th/1512/parker_preston_elevation_renderings_fav_1.jpg?as=1&w=425&rev=930bc2af0c3545ce841dbc7cbb0a48ca&hash=980D64546563BA385DDA66CD9D1F5819",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39355-farm-at-varrea/393550000-farm-at-varrea-th/1512/parker_preston_fav_1.jpg?as=1&w=425&rev=e439e23de7bb4ddf9b8008d142b61e0c&hash=87A7155EA000820A2CFD2F51AF8A46FB",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39355-farm-at-varrea/393550000-farm-at-varrea-th/1512/parker_preston_elevation_renderings_fav_1.jpg?as=1&w=425&rev=930bc2af0c3545ce841dbc7cbb0a48ca&hash=980D64546563BA385DDA66CD9D1F5819"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39355-farm-at-varrea/393550000-farm-at-varrea-th/1512/parker_preston_fav_1.jpg?as=1&w=425&rev=e439e23de7bb4ddf9b8008d142b61e0c&hash=87A7155EA000820A2CFD2F51AF8A46FB"
           ]
         },
         {
@@ -3500,9 +3502,9 @@
           "sqft": "1,463",
           "story": "2",
           "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39355-farm-at-varrea/393550000-farm-at-varrea-th/1464/parker_preston_elevation_renderings_fav_1.jpg?as=1&w=425&rev=9ddf58d6a7004e12ac6a63a89613c1d6&hash=CBE526E73DCE7C5DF8CEE490ECE953A8",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39355-farm-at-varrea/393550000-farm-at-varrea-th/1464/parker_preston_fav_1.jpg?as=1&w=425&rev=7acb6a2470e8420da988d166f24c0a4a&hash=382739B22BBF802984A63EE0B82984B1",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39355-farm-at-varrea/393550000-farm-at-varrea-th/1464/parker_preston_elevation_renderings_fav_1.jpg?as=1&w=425&rev=9ddf58d6a7004e12ac6a63a89613c1d6&hash=CBE526E73DCE7C5DF8CEE490ECE953A8"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39355-farm-at-varrea/393550000-farm-at-varrea-th/1464/parker_preston_fav_1.jpg?as=1&w=425&rev=7acb6a2470e8420da988d166f24c0a4a&hash=382739B22BBF802984A63EE0B82984B1"
           ]
         }
       ]
@@ -4953,7 +4955,9 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39419-ruskin-preserve/394190000-ruskin-preserve-40s-exp/e303/0025-308-warm-heron-pl/fl_tampanorth_drhorton_elstonii_g_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=36e46d15fe9841e5ba51a70d0760b123&hash=3056C04ACFA1E454804D456E32687AEC",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39419-ruskin-preserve/394190000-ruskin-preserve-40s-exp/e303/0025-308-warm-heron-pl/fl_tampanorth_drhorton_elstonii_g_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=36e46d15fe9841e5ba51a70d0760b123&hash=3056C04ACFA1E454804D456E32687AEC"
-          ]
+          ],
+          "incentive": 4990,
+          "incentiveLabel": "(4,990)"
         }
       ],
       "models": [
@@ -5118,33 +5122,13 @@
       "slug": "sanctuary-at-citrus-park",
       "name": "Sanctuary at Citrus Park Townhomes",
       "address": "12617 Citrus Park Lane, Tampa, FL 33625",
-      "availableCount": 7,
-      "lowestPrice": 375000,
+      "availableCount": 6,
+      "lowestPrice": 390000,
       "highestPrice": 410000,
       "beds": [
         3
       ],
       "lots": [
-        {
-          "lot": "6",
-          "address": "12607 Citrus Park Lane",
-          "plan": "",
-          "price": 375000,
-          "priceLabel": "$375,000",
-          "beds": 3,
-          "homeSlug": "12607-citrus-park-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/tampa/sanctuary-at-citrus-park/qmis/12607-citrus-park-lane",
-          "baths": "2.5",
-          "sqft": "1,673",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39425-sanctuary-at-citrus-park/394250000-sanctuary-at-citrus-park/1673/0222-12607-citrus-park-lane/6_unit_th-addington-ballantyne-front-e1-gen3-elev.jpg?iar=1&sc=1&thn=1&w=425&rev=fd4109993afe42c6b71e5ea93de3b137&hash=C2AF28503D70B18B5465A5A03F9C3318",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39425-sanctuary-at-citrus-park/394250000-sanctuary-at-citrus-park/1673/0222-12607-citrus-park-lane/6_unit_th-addington-ballantyne-front-e1-gen3-elev.jpg?iar=1&sc=1&thn=1&w=425&rev=fd4109993afe42c6b71e5ea93de3b137&hash=C2AF28503D70B18B5465A5A03F9C3318"
-          ],
-          "incentive": 37990,
-          "incentiveLabel": "(37,990)"
-        },
         {
           "lot": "3",
           "address": "12613 Citrus Park Lane",
@@ -5747,8 +5731,8 @@
       "slug": "sandhill",
       "name": "Sandhill",
       "address": "11770 Fallow Down Dr, Dade City, FL 33525",
-      "availableCount": 11,
-      "lowestPrice": 260000,
+      "availableCount": 10,
+      "lowestPrice": 280000,
       "highestPrice": 365000,
       "beds": [
         3,
@@ -5756,26 +5740,6 @@
         5
       ],
       "lots": [
-        {
-          "lot": "15",
-          "address": "11920 Noble Chase Path",
-          "plan": "",
-          "price": 260000,
-          "priceLabel": "$260,000",
-          "beds": 3,
-          "homeSlug": "11920-noble-chase-path",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/dade-city/sandhill/qmis/11920-noble-chase-path",
-          "baths": "2",
-          "sqft": "1,560",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39403-sandhill/394030000-sandhill-40s-exp/e302/0015-11920-noble-chase-path/fl_tampanorth_drhorton_allexii_c_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=cdb859d77c8e464dafdd3b683f897f40&hash=C37B65A9403D9A439286767A27D06330",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39403-sandhill/394030000-sandhill-40s-exp/e302/0015-11920-noble-chase-path/fl_tampanorth_drhorton_allexii_c_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=cdb859d77c8e464dafdd3b683f897f40&hash=C37B65A9403D9A439286767A27D06330"
-          ],
-          "incentive": 26340,
-          "incentiveLabel": "(26,340)"
-        },
         {
           "lot": "24",
           "address": "11955 Fallow Down Dr",
@@ -6220,9 +6184,9 @@
       "slug": "somerset-bay",
       "name": "Somerset Bay",
       "address": "9841 Coconut Court, Spring Hill, FL 34608",
-      "availableCount": 6,
+      "availableCount": 4,
       "lowestPrice": 240000,
-      "highestPrice": 277000,
+      "highestPrice": 270000,
       "beds": [
         3,
         4,
@@ -6286,24 +6250,6 @@
           ]
         },
         {
-          "lot": "385",
-          "address": "4144 Kona Cir",
-          "plan": "",
-          "price": 277000,
-          "priceLabel": "$277,000",
-          "beds": 5,
-          "homeSlug": "4144-kona-cir",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/spring-hill/somerset-bay/qmis/4144-kona-cir",
-          "baths": "2",
-          "sqft": "1,739",
-          "story": "1",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/34777-somerset-bay/347770000-somerset-bay-exp-40s-bfs/e313/0210-4144-kona-cir/alford_ele_b.jpg?iar=1&sc=1&thn=1&w=425&rev=dfc680ef7ceb491c8b8b484eb72daf79&hash=828B2A79405EB3B9397346969F1425E7",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/34777-somerset-bay/347770000-somerset-bay-exp-40s-bfs/e313/0210-4144-kona-cir/alford_ele_b.jpg?iar=1&sc=1&thn=1&w=425&rev=dfc680ef7ceb491c8b8b484eb72daf79&hash=828B2A79405EB3B9397346969F1425E7"
-          ]
-        },
-        {
           "lot": "384",
           "address": "4148 Kona Cir",
           "plan": "",
@@ -6319,24 +6265,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34777-somerset-bay/347770000-somerset-bay-exp-40s-bfs/e312/0209-4148-kona-cir/cameron_ele_c.jpg?iar=1&sc=1&thn=1&w=425&rev=6b87ba3d8cc84be6884ead9401fe03ef&hash=E9D77DDE58EF7CCF05C407454653B94F",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34777-somerset-bay/347770000-somerset-bay-exp-40s-bfs/e312/0209-4148-kona-cir/cameron_ele_c.jpg?iar=1&sc=1&thn=1&w=425&rev=6b87ba3d8cc84be6884ead9401fe03ef&hash=E9D77DDE58EF7CCF05C407454653B94F"
-          ]
-        },
-        {
-          "lot": "381",
-          "address": "4172 Kona Cir",
-          "plan": "",
-          "price": 267000,
-          "priceLabel": "$267,000",
-          "beds": 4,
-          "homeSlug": "4172-kona-cir",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/spring-hill/somerset-bay/qmis/4172-kona-cir",
-          "baths": "2",
-          "sqft": "1,560",
-          "story": "1",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/34777-somerset-bay/347770000-somerset-bay-exp-40s-bfs/e312/0206-4172-kona-cir/1560_e312_cameron_ele_b_cs4_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=d7391898dad84c99848a7295f047ed04&hash=62159612A4393848C95618D8BD7A8CD6",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/34777-somerset-bay/347770000-somerset-bay-exp-40s-bfs/e312/0206-4172-kona-cir/1560_e312_cameron_ele_b_cs4_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=d7391898dad84c99848a7295f047ed04&hash=62159612A4393848C95618D8BD7A8CD6"
           ]
         }
       ],
