@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-12T06:50:48.119Z",
+  "updatedAt": "2026-12-13T05:26:39.706Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-12T06:50:48.119Z",
+  "publicUpdatedAt": "2026-12-13T05:26:39.706Z",
   "photoCount": 86,
   "communities": [
     {
@@ -766,7 +766,13 @@
         {
           "slug": "e410",
           "name": "Fletcher",
+          "startingLabel": "Starting in the $283s",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/emerson-pointe/floor-plans/e410",
+          "beds": 4,
+          "baths": "2",
+          "sqft": "1,574",
+          "story": "1",
+          "garage": "2",
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34781-emerson-pointe/974660000-emerson-pointe-50s-exp/e410/fletcher_ele_a.jpg?as=1&w=425&rev=68a6f10aa8bb48a5884fbe2bcdfd388d&hash=BC611D429DD6AA0021D98395002AAE78",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34781-emerson-pointe/974660000-emerson-pointe-50s-exp/e410/fletcher_ele_a.jpg?as=1&w=425&rev=68a6f10aa8bb48a5884fbe2bcdfd388d&hash=BC611D429DD6AA0021D98395002AAE78"
