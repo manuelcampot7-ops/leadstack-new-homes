@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-14T04:43:18.520Z",
+  "updatedAt": "2026-12-15T11:05:07.696Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-14T04:43:18.520Z",
-  "photoCount": 86,
+  "publicUpdatedAt": "2026-12-15T11:05:07.696Z",
+  "photoCount": 75,
   "communities": [
     {
       "slug": "autumn-glen",
@@ -145,7 +145,7 @@
       "slug": "citrus-springs",
       "name": "Citrus County Spot Lots",
       "address": "143 W Citrus Springs Blvd, Citrus Springs, FL 34434",
-      "availableCount": 7,
+      "availableCount": 5,
       "lowestPrice": 244990,
       "highestPrice": 295990,
       "beds": [
@@ -174,24 +174,6 @@
           "incentiveLabel": "(14,080)"
         },
         {
-          "lot": "19",
-          "address": "1174 W Galgano St",
-          "plan": "",
-          "price": 287990,
-          "priceLabel": "$287,990",
-          "beds": 4,
-          "homeSlug": "1174-w-galgano-st",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/citrus-springs/citrus-county-spot-lots/qmis/1174-w-galgano-st",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97475-citrus-springs-spot-lots/974750000-citrus-springs-spot-lots/4ebb/0081-1174-w-galgano-st/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=1a1247642207441491e37020a137c64b&hash=4DBAC58CDB303044A6D8E719D12FF2DD",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97475-citrus-springs-spot-lots/974750000-citrus-springs-spot-lots/4ebb/0081-1174-w-galgano-st/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=1a1247642207441491e37020a137c64b&hash=4DBAC58CDB303044A6D8E719D12FF2DD"
-          ]
-        },
-        {
           "lot": "24",
           "address": "2044 W Riley Dr",
           "plan": "",
@@ -207,24 +189,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97475-citrus-springs-spot-lots/974750000-citrus-springs-spot-lots/4ebb/0092-2044-w-riley-dr/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=f27c0676468d4fbc97ffe481dbb395ef&hash=9EA23EE81C1C1969DA88B62750B12581",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97475-citrus-springs-spot-lots/974750000-citrus-springs-spot-lots/4ebb/0092-2044-w-riley-dr/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=f27c0676468d4fbc97ffe481dbb395ef&hash=9EA23EE81C1C1969DA88B62750B12581"
-          ]
-        },
-        {
-          "lot": "11",
-          "address": "8108 N Vince Dr",
-          "plan": "",
-          "price": 295990,
-          "priceLabel": "$295,990",
-          "beds": 4,
-          "homeSlug": "8108-n-vince-dr",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/citrus-springs/citrus-county-spot-lots/qmis/8108-n-vince-dr",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97475-citrus-springs-spot-lots/974750000-citrus-springs-spot-lots/4ebb/0106-8108-n-vince-dr/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=c7e29c1001f14919aadf825e52c83bc3&hash=F3DD64A7EEAFE8B339F65F0C1ED3FCF2",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97475-citrus-springs-spot-lots/974750000-citrus-springs-spot-lots/4ebb/0106-8108-n-vince-dr/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=c7e29c1001f14919aadf825e52c83bc3&hash=F3DD64A7EEAFE8B339F65F0C1ED3FCF2"
           ]
         },
         {
@@ -319,7 +283,7 @@
       "slug": "derby-creek",
       "name": "Derby Creek",
       "address": "7665 SW 46th Court, Ocala, FL 34474",
-      "availableCount": 7,
+      "availableCount": 6,
       "lowestPrice": 255990,
       "highestPrice": 265990,
       "beds": [
@@ -327,26 +291,6 @@
         4
       ],
       "lots": [
-        {
-          "lot": "15",
-          "address": "7805 SW 46th Court",
-          "plan": "",
-          "price": 257990,
-          "priceLabel": "$257,990",
-          "beds": 4,
-          "homeSlug": "7805-sw-46th-court",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/derby-creek/qmis/7805-sw-46th-court",
-          "baths": "2",
-          "sqft": "1,560",
-          "story": "1",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97508-winding-oaks/975080000-derby-creek-40s-exp/e312/0015-7805-sw-46th-court/dc_7805_sw_46th_court.jpg?iar=1&sc=1&thn=1&w=425&rev=08c09522af67460baf449a1203f4aa7f&hash=4B32D6E67C18DDE85E15F91C4B029968",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97508-winding-oaks/975080000-derby-creek-40s-exp/e312/0015-7805-sw-46th-court/dc_7805_sw_46th_court.jpg?iar=1&sc=1&thn=1&w=425&rev=08c09522af67460baf449a1203f4aa7f&hash=4B32D6E67C18DDE85E15F91C4B029968"
-          ],
-          "incentive": 13975,
-          "incentiveLabel": "(13,975)"
-        },
         {
           "lot": "27",
           "address": "4660 SW 79th Street",
@@ -508,8 +452,8 @@
       "slug": "emerson-pointe",
       "name": "Emerson Pointe",
       "address": "3428 NE 21st Court Road, Ocala, FL 34479",
-      "availableCount": 8,
-      "lowestPrice": 278990,
+      "availableCount": 6,
+      "lowestPrice": 305990,
       "highestPrice": 317990,
       "beds": [
         4,
@@ -552,24 +496,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34781-emerson-pointe/347810000-emerson-pointe-40s-exp/3eeb/0269-2070-ne-33rd-lane/elston-h-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=bbd14551844f4206ad8d7af14b52bee1&hash=8DC76CFCBC1AA0A21924D3C2EB220DE4",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34781-emerson-pointe/347810000-emerson-pointe-40s-exp/3eeb/0269-2070-ne-33rd-lane/elston-h-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=bbd14551844f4206ad8d7af14b52bee1&hash=8DC76CFCBC1AA0A21924D3C2EB220DE4"
-          ]
-        },
-        {
-          "lot": "60",
-          "address": "2106 NE 33rd Lane",
-          "plan": "Robie",
-          "price": 308990,
-          "priceLabel": "$308,990",
-          "beds": 5,
-          "homeSlug": "2106-ne-33rd-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/emerson-pointe/qmis/2106-ne-33rd-lane",
-          "baths": "3",
-          "sqft": "2,447",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34781-emerson-pointe/347810000-emerson-pointe-40s-exp/3efb/0272-2106-ne-33rd-lane/robie-g-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=820813ff686b48eb9b0d2d194f76f322&hash=6E8D464650F52969628F96F4B0936859",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34781-emerson-pointe/347810000-emerson-pointe-40s-exp/3efb/0272-2106-ne-33rd-lane/robie-g-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=820813ff686b48eb9b0d2d194f76f322&hash=6E8D464650F52969628F96F4B0936859"
           ]
         },
         {
@@ -642,24 +568,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34781-emerson-pointe/974660000-emerson-pointe-50s-exp/e402/0090-3388-ne-21st-court-road/lakeside-g-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=564be5ab4d184091ae9b6daee1fe695d&hash=EBE5BB1633A52BB0ABB52883393885AA",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34781-emerson-pointe/974660000-emerson-pointe-50s-exp/e402/0090-3388-ne-21st-court-road/lakeside-g-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=564be5ab4d184091ae9b6daee1fe695d&hash=EBE5BB1633A52BB0ABB52883393885AA"
-          ]
-        },
-        {
-          "lot": "47",
-          "address": "3394 NE 21st Court Road",
-          "plan": "Freeport II",
-          "price": 278990,
-          "priceLabel": "$278,990",
-          "beds": 4,
-          "homeSlug": "3394-ne-21st-court-road",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/emerson-pointe/qmis/3394-ne-21st-court-road",
-          "baths": "2",
-          "sqft": "1,498",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34781-emerson-pointe/974660000-emerson-pointe-50s-exp/e407/0089-3394-ne-21st-court-road/2fl_west-florida_drh_express-series_freeport-b.jpg?iar=1&sc=1&thn=1&w=425&rev=5b376d193b2d4db1acfc0bee258a04d4&hash=BDC56FFBCC498EC16CCF2D1BF5F54CAD",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34781-emerson-pointe/974660000-emerson-pointe-50s-exp/e407/0089-3394-ne-21st-court-road/2fl_west-florida_drh_express-series_freeport-b.jpg?iar=1&sc=1&thn=1&w=425&rev=5b376d193b2d4db1acfc0bee258a04d4&hash=BDC56FFBCC498EC16CCF2D1BF5F54CAD"
           ]
         }
       ],
@@ -1041,13 +949,12 @@
       "slug": "mcginley-landing",
       "name": "McGinley Landing",
       "address": "13226 SW 56th Court Road, Ocala, FL 34473",
-      "availableCount": 5,
+      "availableCount": 4,
       "lowestPrice": 265990,
-      "highestPrice": 314965,
+      "highestPrice": 277990,
       "beds": [
         3,
-        4,
-        5
+        4
       ],
       "lots": [
         {
@@ -1086,24 +993,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97484-mcginley-landing/974840000-mcginley-landing/e406/0123-5667-sw-130th-lane/archer-a-8ft-siding-gen3-elev_ind_2.jpg?iar=1&sc=1&thn=1&w=425&rev=4e567630fb674cbf925b640be17d7d5a&hash=B7C2D9B4764BA4198FFC716CB584A6F4",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97484-mcginley-landing/974840000-mcginley-landing/e406/0123-5667-sw-130th-lane/archer-a-8ft-siding-gen3-elev_ind_2.jpg?iar=1&sc=1&thn=1&w=425&rev=4e567630fb674cbf925b640be17d7d5a&hash=B7C2D9B4764BA4198FFC716CB584A6F4"
-          ]
-        },
-        {
-          "lot": "124",
-          "address": "5681 SW 130th Lane",
-          "plan": "",
-          "price": 314965,
-          "priceLabel": "$314,965",
-          "beds": 5,
-          "homeSlug": "5681-sw-130th-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/mcginley-landing/qmis/5681-sw-130th-lane",
-          "baths": "3",
-          "sqft": "2,077",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97484-mcginley-landing/974840000-mcginley-landing/e402/0124-5681-sw-130th-lane/lakeside-g-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=297323f5b59e488f9c12525585a172c4&hash=57A0E2ACF83B65FE16E5D8C9630A1571",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97484-mcginley-landing/974840000-mcginley-landing/e402/0124-5681-sw-130th-lane/lakeside-g-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=297323f5b59e488f9c12525585a172c4&hash=57A0E2ACF83B65FE16E5D8C9630A1571"
           ]
         },
         {
@@ -2349,7 +2238,7 @@
       "slug": "tartan-farms-at-winding-oaks",
       "name": "Tartan Farms at Winding Oaks",
       "address": "4428 SW 69th Street, Ocala, FL 34474",
-      "availableCount": 9,
+      "availableCount": 6,
       "lowestPrice": 277990,
       "highestPrice": 409990,
       "beds": [
@@ -2378,24 +2267,6 @@
           "incentiveLabel": "(9,080)"
         },
         {
-          "lot": "98",
-          "address": "4400 SW 67th Ln",
-          "plan": "Cali",
-          "price": 302990,
-          "priceLabel": "$302,990",
-          "beds": 4,
-          "homeSlug": "4400-sw-67th-ln",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/tartan-farms-at-winding-oaks/qmis/4400-sw-67th-ln",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34791-winding-oaks/975010000-winding-oaks-ph4a-50s-exp/4ebb/0025-4400-sw-67th-ln/cali-c-stone-siding-carriage-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=5303885fdbca4e68805ccd7f5c0a3cee&hash=DE86CC1FCD5E66F4BF4223B4B8FBA32B",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34791-winding-oaks/975010000-winding-oaks-ph4a-50s-exp/4ebb/0025-4400-sw-67th-ln/cali-c-stone-siding-carriage-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=5303885fdbca4e68805ccd7f5c0a3cee&hash=DE86CC1FCD5E66F4BF4223B4B8FBA32B"
-          ]
-        },
-        {
           "lot": "99",
           "address": "4422 SW 67th Ln",
           "plan": "Aria",
@@ -2411,42 +2282,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34791-winding-oaks/975010000-winding-oaks-50s-exp/4eab/0026-4422-sw-67th-ln/aria-c-8ft-stone-siding-carriage-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=644ebdbe3e0040599795d22699039204&hash=B151539EA7AFADA0B928EADF094D33DC",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34791-winding-oaks/975010000-winding-oaks-50s-exp/4eab/0026-4422-sw-67th-ln/aria-c-8ft-stone-siding-carriage-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=644ebdbe3e0040599795d22699039204&hash=B151539EA7AFADA0B928EADF094D33DC"
-          ]
-        },
-        {
-          "lot": "100",
-          "address": "4444 SW 67th Ln",
-          "plan": "Cali",
-          "price": 299990,
-          "priceLabel": "$299,990",
-          "beds": 4,
-          "homeSlug": "4444-sw-67th-ln",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/tartan-farms-at-winding-oaks/qmis/4444-sw-67th-ln",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34791-winding-oaks/975010000-winding-oaks-50s-exp/4ebb/0027-4444-sw-67th-ln/cali-d-stone-carriage-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=81c3c4d4fcbe41f28ce1abc5dc11b269&hash=91A6D8BFF41251EE592FF70805B1826C",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34791-winding-oaks/975010000-winding-oaks-50s-exp/4ebb/0027-4444-sw-67th-ln/cali-d-stone-carriage-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=81c3c4d4fcbe41f28ce1abc5dc11b269&hash=91A6D8BFF41251EE592FF70805B1826C"
-          ]
-        },
-        {
-          "lot": "101",
-          "address": "4466 SW 67th Ln",
-          "plan": "Cali",
-          "price": 305990,
-          "priceLabel": "$305,990",
-          "beds": 4,
-          "homeSlug": "4466-sw-67th-ln",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/tartan-farms-at-winding-oaks/qmis/4466-sw-67th-ln",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34791-winding-oaks/975010000-winding-oaks-50s-exp/4ebb/0028-4466-sw-67th-ln/cali-d-stone-carriage-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=4e2a601737e44234b1280a87e1d3644a&hash=9E264736ABBC96EBD15FFDF963349D41",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34791-winding-oaks/975010000-winding-oaks-50s-exp/4ebb/0028-4466-sw-67th-ln/cali-d-stone-carriage-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=4e2a601737e44234b1280a87e1d3644a&hash=9E264736ABBC96EBD15FFDF963349D41"
           ]
         },
         {
@@ -2718,7 +2553,7 @@
       "slug": "the-towns-at-laurel-commons",
       "name": "The Towns at Laurel Commons",
       "address": "8256 SW 67th Avenue, Ocala, FL 34476",
-      "availableCount": 10,
+      "availableCount": 8,
       "lowestPrice": 214990,
       "highestPrice": 235990,
       "beds": [
@@ -2800,24 +2635,6 @@
           ]
         },
         {
-          "lot": "160",
-          "address": "6580 SW 82nd Loop",
-          "plan": "",
-          "price": 221990,
-          "priceLabel": "$221,990",
-          "beds": 3,
-          "homeSlug": "6580-sw-82nd-loop",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/the-towns-at-laurel-commons/qmis/6580-sw-82nd-loop",
-          "baths": "2.5",
-          "sqft": "1,458",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34792-laurel-commons/347920000-laurel-commons/t20a/0160-6580-sw-82nd-loop/pearson_6_unit_th_sch2_with_cl_gen3_elev_day_web_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=dd08c4e8370f4c22af2232d9b59563db&hash=C73D72D02FF520CFFA5A0CA78B237871",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34792-laurel-commons/347920000-laurel-commons/t20a/0160-6580-sw-82nd-loop/pearson_6_unit_th_sch2_with_cl_gen3_elev_day_web_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=dd08c4e8370f4c22af2232d9b59563db&hash=C73D72D02FF520CFFA5A0CA78B237871"
-          ]
-        },
-        {
           "lot": "181",
           "address": "6628 SW 82nd Loop",
           "plan": "",
@@ -2833,24 +2650,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34792-laurel-commons/347920000-laurel-commons/t20b/0181-6628-sw-82nd-loop/pearson_6_unit_th_sch2_with_cl_gen3_elev_day_web_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=0cecac5b89a84bff8a360ed2c8e65f04&hash=7DE47C73087F498518DC2547B7A91D44",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34792-laurel-commons/347920000-laurel-commons/t20b/0181-6628-sw-82nd-loop/pearson_6_unit_th_sch2_with_cl_gen3_elev_day_web_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=0cecac5b89a84bff8a360ed2c8e65f04&hash=7DE47C73087F498518DC2547B7A91D44"
-          ]
-        },
-        {
-          "lot": "153",
-          "address": "6566 SW 82nd Loop",
-          "plan": "Pearson A",
-          "price": 223990,
-          "priceLabel": "$223,990",
-          "beds": 3,
-          "homeSlug": "6566-sw-82nd-loop",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/the-towns-at-laurel-commons/qmis/6566-sw-82nd-loop",
-          "baths": "2.5",
-          "sqft": "1,458",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34792-laurel-commons/347920000-laurel-commons/t20a/0153-6566-sw-82nd-loop/pearson_6_unit_th_sch2_with_cl_gen3_elev_day_web_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=cd4e01c07904457eadeea60a03a2b9aa&hash=73B8A16E571B6D2CCCBBE14C9861B8F1",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34792-laurel-commons/347920000-laurel-commons/t20a/0153-6566-sw-82nd-loop/pearson_6_unit_th_sch2_with_cl_gen3_elev_day_web_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=cd4e01c07904457eadeea60a03a2b9aa&hash=73B8A16E571B6D2CCCBBE14C9861B8F1"
           ]
         },
         {

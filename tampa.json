@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-14T04:49:31.692Z",
+  "updatedAt": "2026-12-15T11:11:24.538Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-14T04:49:31.692Z",
-  "photoCount": 239,
+  "publicUpdatedAt": "2026-12-15T11:11:24.538Z",
+  "photoCount": 232,
   "communities": [
     {
       "slug": "abbott-park-aa",
       "name": "Abbott Park",
       "address": "8029 Sail Clover Lane, Zephyrhills, FL 33540",
-      "availableCount": 4,
+      "availableCount": 3,
       "lowestPrice": 285000,
       "highestPrice": 353990,
       "beds": [
@@ -54,24 +54,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39331-abbott-park-aa/393320000-abbott-park-50s-exp/e410/0222-7602-wheat-stone-drive/fletcher_b_no_stone_8_0_no_cl.jpg?iar=1&sc=1&thn=1&w=425&rev=3c004876fece479c9a75af3b604f2169&hash=68C9526012525D5F0768D9B3546B56A7",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39331-abbott-park-aa/393320000-abbott-park-50s-exp/e410/0222-7602-wheat-stone-drive/fletcher_b_no_stone_8_0_no_cl.jpg?iar=1&sc=1&thn=1&w=425&rev=3c004876fece479c9a75af3b604f2169&hash=68C9526012525D5F0768D9B3546B56A7"
-          ]
-        },
-        {
-          "lot": "49",
-          "address": "7590 Wheat Stone Dr",
-          "plan": "",
-          "price": 314990,
-          "priceLabel": "$314,990",
-          "beds": 4,
-          "homeSlug": "7590-wheat-stone-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/zephyrhills/abbott-park-aa/qmis/7590-wheat-stone-drive",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39331-abbott-park-aa/393320000-abbott-park-50s-exp/4ebb/0223-7590-wheat-stone-drive/fl_tampanorth_drhorton_calic_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=1c88e4a140484e53aaee0211facf27b6&hash=6201BD664B8C28DC9E052EA02706D354",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39331-abbott-park-aa/393320000-abbott-park-50s-exp/4ebb/0223-7590-wheat-stone-drive/fl_tampanorth_drhorton_calic_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=1c88e4a140484e53aaee0211facf27b6&hash=6201BD664B8C28DC9E052EA02706D354"
           ]
         },
         {
@@ -3845,7 +3827,7 @@
       "slug": "holloway-landing",
       "name": "Holloway Landing",
       "address": "1151 Wild Clover Way, Plant City, FL 33566",
-      "availableCount": 6,
+      "availableCount": 5,
       "lowestPrice": 310000,
       "highestPrice": 350000,
       "beds": [
@@ -3907,24 +3889,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39388-holloway-landing/393880000-holloway-landing-60s-exp/e406/0037-1119-arrowhead-vine-ct/archer_ele_a_c8_without_stone_8-0.jpg?iar=1&sc=1&thn=1&w=425&rev=7dcefb0134ed4928856566ed24d419f6&hash=93CF1FFC6021515E23A16EA5426FF444",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39388-holloway-landing/393880000-holloway-landing-60s-exp/e406/0037-1119-arrowhead-vine-ct/archer_ele_a_c8_without_stone_8-0.jpg?iar=1&sc=1&thn=1&w=425&rev=7dcefb0134ed4928856566ed24d419f6&hash=93CF1FFC6021515E23A16EA5426FF444"
-          ]
-        },
-        {
-          "lot": "44",
-          "address": "1144 Wild Clover Way",
-          "plan": "",
-          "price": 340000,
-          "priceLabel": "$340,000",
-          "beds": 4,
-          "homeSlug": "1144-wild-clover-way",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/holloway-landing/qmis/1144-wild-clover-way",
-          "baths": "2",
-          "sqft": "1,498",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39388-holloway-landing/393880000-holloway-landing-60s-exp/e407/0044-1144-wild-clover-way/freepoart_b_no_stone_8_0_no_cl.jpg?iar=1&sc=1&thn=1&w=425&rev=62dbe7dad17d47889367708e90373073&hash=13912C56F85E852DC4B1B0357358C31A",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39388-holloway-landing/393880000-holloway-landing-60s-exp/e407/0044-1144-wild-clover-way/freepoart_b_no_stone_8_0_no_cl.jpg?iar=1&sc=1&thn=1&w=425&rev=62dbe7dad17d47889367708e90373073&hash=13912C56F85E852DC4B1B0357358C31A"
           ]
         },
         {
@@ -4031,8 +3995,8 @@
       "slug": "northridge",
       "name": "Northridge",
       "address": "18941 Brimstone Knoll Street, Spring Hill, FL 34610",
-      "availableCount": 7,
-      "lowestPrice": 255000,
+      "availableCount": 5,
+      "lowestPrice": 280000,
       "highestPrice": 340000,
       "beds": [
         3,
@@ -4112,42 +4076,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39397-northridge/393970000-northridge-40s-exp/e303/0184-17783-silver-shadows-loop/fl_tampanorth_drhorton_elstonii_g_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=5d1328ea6cc44884bc5883afb9514ebd&hash=4612ED5D602B4D00A7BA9741CC28070C",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39397-northridge/393970000-northridge-40s-exp/e303/0184-17783-silver-shadows-loop/fl_tampanorth_drhorton_elstonii_g_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=5d1328ea6cc44884bc5883afb9514ebd&hash=4612ED5D602B4D00A7BA9741CC28070C"
-          ]
-        },
-        {
-          "lot": "227",
-          "address": "17857 Mount Blackburn Lane",
-          "plan": "",
-          "price": 280000,
-          "priceLabel": "$280,000",
-          "beds": 4,
-          "homeSlug": "17857-mount-blackburn-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/spring-hill/northridge/qmis/17857-mount-blackburn-lane",
-          "baths": "2",
-          "sqft": "1,665",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39397-northridge/393970000-northridge-40s-exp/3emb/0111-17857-mount-blackburn-lane/north-harper-c-stucco-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=8dd11d464ae74360a423d3ff53ee4bc9&hash=ACBC919460C5C32526F18BF681CD7E6C",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39397-northridge/393970000-northridge-40s-exp/3emb/0111-17857-mount-blackburn-lane/north-harper-c-stucco-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=8dd11d464ae74360a423d3ff53ee4bc9&hash=ACBC919460C5C32526F18BF681CD7E6C"
-          ]
-        },
-        {
-          "lot": "228",
-          "address": "17865 Mount Blackburn Ln",
-          "plan": "",
-          "price": 255000,
-          "priceLabel": "$255,000",
-          "beds": 3,
-          "homeSlug": "17865-mount-blackburn-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/spring-hill/northridge/qmis/17865-mount-blackburn-lane",
-          "baths": "2",
-          "sqft": "1,560",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39397-northridge/393970000-northridge-40s-exp/e302/0112-17865-mount-blackburn-lane/fl_tampanorth_drhorton_allexii_c_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=7edd3f235df544d69704bc15c753cfbc&hash=4869C6C71E3F4217B6275545963C70DE",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39397-northridge/393970000-northridge-40s-exp/e302/0112-17865-mount-blackburn-lane/fl_tampanorth_drhorton_allexii_c_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=7edd3f235df544d69704bc15c753cfbc&hash=4869C6C71E3F4217B6275545963C70DE"
           ]
         },
         {
@@ -5122,7 +5050,7 @@
       "slug": "sanctuary-at-citrus-park",
       "name": "Sanctuary at Citrus Park Townhomes",
       "address": "12617 Citrus Park Lane, Tampa, FL 33625",
-      "availableCount": 6,
+      "availableCount": 5,
       "lowestPrice": 390000,
       "highestPrice": 410000,
       "beds": [
@@ -5148,24 +5076,6 @@
           ],
           "incentive": 20990,
           "incentiveLabel": "(20,990)"
-        },
-        {
-          "lot": "7",
-          "address": "12605 Citrus Park Lane",
-          "plan": "",
-          "price": 400000,
-          "priceLabel": "$400,000",
-          "beds": 3,
-          "homeSlug": "12605-citrus-park-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/tampa/sanctuary-at-citrus-park/qmis/12605-citrus-park-lane",
-          "baths": "2.5",
-          "sqft": "1,673",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39425-sanctuary-at-citrus-park/394250000-sanctuary-at-citrus-park/1673/0223-12605-citrus-park-lane/6_unit_th-addington-ballantyne-front-e1-gen3-elev.jpg?iar=1&sc=1&thn=1&w=425&rev=5dff4a3631494f07b0b3395fc2703ce6&hash=19695F636A6E5E1DC483301B1247B45A",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39425-sanctuary-at-citrus-park/394250000-sanctuary-at-citrus-park/1673/0223-12605-citrus-park-lane/6_unit_th-addington-ballantyne-front-e1-gen3-elev.jpg?iar=1&sc=1&thn=1&w=425&rev=5dff4a3631494f07b0b3395fc2703ce6&hash=19695F636A6E5E1DC483301B1247B45A"
-          ]
         },
         {
           "lot": "5",
@@ -5731,7 +5641,7 @@
       "slug": "sandhill",
       "name": "Sandhill",
       "address": "11770 Fallow Down Dr, Dade City, FL 33525",
-      "availableCount": 10,
+      "availableCount": 7,
       "lowestPrice": 280000,
       "highestPrice": 365000,
       "beds": [
@@ -5759,24 +5669,6 @@
           ],
           "incentive": 26990,
           "incentiveLabel": "(26,990)"
-        },
-        {
-          "lot": "11",
-          "address": "11888 Noble Chase Path",
-          "plan": "",
-          "price": 280000,
-          "priceLabel": "$280,000",
-          "beds": 3,
-          "homeSlug": "11888-noble-chase-path",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/dade-city/sandhill/qmis/11888-noble-chase-path",
-          "baths": "2",
-          "sqft": "1,560",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39403-sandhill/394030000-sandhill-40s-exp/e302/0011-11888-noble-chase-path/fl_tampanorth_drhorton_allexii_c_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=81abd87692c84b7a9ef43c9707351309&hash=2CFF5B58410964566AA859FE5799E160",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39403-sandhill/394030000-sandhill-40s-exp/e302/0011-11888-noble-chase-path/fl_tampanorth_drhorton_allexii_c_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=81abd87692c84b7a9ef43c9707351309&hash=2CFF5B58410964566AA859FE5799E160"
-          ]
         },
         {
           "lot": "12",
@@ -5812,24 +5704,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39403-sandhill/394030000-sandhill-40s-exp/3emb/0013-11904-noble-chase-path/north-harper-c-stucco-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=5a35ba7c48ab4a6694a9b832f1341a4d&hash=9D80ADE092B321979E1F748D0F95A545",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39403-sandhill/394030000-sandhill-40s-exp/3emb/0013-11904-noble-chase-path/north-harper-c-stucco-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=5a35ba7c48ab4a6694a9b832f1341a4d&hash=9D80ADE092B321979E1F748D0F95A545"
-          ]
-        },
-        {
-          "lot": "14",
-          "address": "11912 Noble Chase Path",
-          "plan": "",
-          "price": 325000,
-          "priceLabel": "$325,000",
-          "beds": 4,
-          "homeSlug": "11912-noble-chase-path",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/dade-city/sandhill/qmis/11912-noble-chase-path",
-          "baths": "2.5",
-          "sqft": "2,305",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39403-sandhill/394030000-sandhill-40s-exp/e303/0014-11912-noble-chase-path/fl_tampanorth_drhorton_elstonii_h_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=781adf46eaf14001a291926b48a72102&hash=C6B9DE0014A94B3E85409B54561BA53E",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39403-sandhill/394030000-sandhill-40s-exp/e303/0014-11912-noble-chase-path/fl_tampanorth_drhorton_elstonii_h_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=781adf46eaf14001a291926b48a72102&hash=C6B9DE0014A94B3E85409B54561BA53E"
           ]
         },
         {
@@ -5902,24 +5776,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39403-sandhill/394040000-sandhill-50s-exp/4eab/0024-11952-fallow-down-drive/fl_tampanorth_drhorton_allexii_d_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=7206782324e4406995beb0bb72059478&hash=21C78BF8AA260C689D813EB25609BE84",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39403-sandhill/394040000-sandhill-50s-exp/4eab/0024-11952-fallow-down-drive/fl_tampanorth_drhorton_allexii_d_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=7206782324e4406995beb0bb72059478&hash=21C78BF8AA260C689D813EB25609BE84"
-          ]
-        },
-        {
-          "lot": "25",
-          "address": "11964 Fallow Down Dr",
-          "plan": "",
-          "price": 325000,
-          "priceLabel": "$325,000",
-          "beds": 5,
-          "homeSlug": "11964-fallow-down-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/dade-city/sandhill/qmis/11964-fallow-down-drive",
-          "baths": "3",
-          "sqft": "2,605",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39403-sandhill/394040000-sandhill-50s-exp/4ehb/0025-11964-fallow-down-drive/fl_tampanorth_drhorton_haydenh_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=0c07058972bf4d7ea9f1c08c679f5a21&hash=F22B5329A181D175B87B625C11CBA211",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39403-sandhill/394040000-sandhill-50s-exp/4ehb/0025-11964-fallow-down-drive/fl_tampanorth_drhorton_haydenh_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=0c07058972bf4d7ea9f1c08c679f5a21&hash=F22B5329A181D175B87B625C11CBA211"
           ]
         }
       ],
@@ -7202,7 +7058,7 @@
       "slug": "waterford",
       "name": "Waterford",
       "address": "7590 Gardner Street, Brooksville, FL 34613",
-      "availableCount": 5,
+      "availableCount": 6,
       "lowestPrice": 275795,
       "highestPrice": 420000,
       "beds": [
@@ -7282,6 +7138,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34790-waterford/347950000-waterford-60s-drh/2795/0011-11343-curio-drive/camden_d_new_colors.jpg?iar=1&sc=1&thn=1&w=425&rev=29c74c8c72154841ac3f61c370a56d6d&hash=C100ECB79109ADB3C785DDD75C1C854E",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34790-waterford/347950000-waterford-60s-drh/2795/0011-11343-curio-drive/camden_d_new_colors.jpg?iar=1&sc=1&thn=1&w=425&rev=29c74c8c72154841ac3f61c370a56d6d&hash=C100ECB79109ADB3C785DDD75C1C854E"
+          ]
+        },
+        {
+          "lot": "208",
+          "address": "11481 Memorial Drive",
+          "plan": "",
+          "price": 291070,
+          "priceLabel": "$291,070",
+          "beds": 4,
+          "homeSlug": "11481-memorial-drive",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/brooksville/waterford/qmis/11481-memorial-drive",
+          "baths": "2",
+          "sqft": "1,665",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34790-waterford/347960000-waterford-40s-exp/3emb/0012-11481-memorial-drive/harper-c-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=98e62bd3b738413fbabf2a6c942bd6c0&hash=708D30EC7020ADB77AC761956AA1A452",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34790-waterford/347960000-waterford-40s-exp/3emb/0012-11481-memorial-drive/harper-c-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=98e62bd3b738413fbabf2a6c942bd6c0&hash=708D30EC7020ADB77AC761956AA1A452"
           ]
         },
         {

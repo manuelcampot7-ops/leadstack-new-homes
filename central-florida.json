@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-14T04:47:25.087Z",
+  "updatedAt": "2026-12-15T11:09:11.097Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-14T04:47:25.087Z",
-  "photoCount": 403,
+  "publicUpdatedAt": "2026-12-15T11:09:11.097Z",
+  "photoCount": 385,
   "communities": [
     {
       "slug": "annabelle-estates",
@@ -1890,7 +1890,7 @@
       "slug": "buena-lago",
       "name": "Buena Lago",
       "address": "3928 Magenta Place, Saint Cloud, FL 34772",
-      "availableCount": 18,
+      "availableCount": 15,
       "lowestPrice": 370000,
       "highestPrice": 697721,
       "beds": [
@@ -1915,24 +1915,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38399-buena-lago/383990000-buena-lago-50s/4ebb/0414-3479-malawi-trail/1_1_cali_elevation_d3.jpg?iar=1&sc=1&thn=1&w=425&rev=b1406b63d13043d0b3a2a63dafeea72d&hash=DE4EFCE8A265B7755096DB126BA8AB86",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38399-buena-lago/383990000-buena-lago-50s/4ebb/0414-3479-malawi-trail/1_1_cali_elevation_d3.jpg?iar=1&sc=1&thn=1&w=425&rev=b1406b63d13043d0b3a2a63dafeea72d&hash=DE4EFCE8A265B7755096DB126BA8AB86"
-          ]
-        },
-        {
-          "lot": "277",
-          "address": "3483 Malawi Trail",
-          "plan": "",
-          "price": 425000,
-          "priceLabel": "$425,000",
-          "beds": 5,
-          "homeSlug": "3483-malawi-trail",
-          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/saint-cloud/buena-lago/qmis/3483-malawi-trail",
-          "baths": "3",
-          "sqft": "2,601",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38399-buena-lago/383990000-buena-lago-50s/4ehb/0413-3483-malawi-trail/1_1_haydenexterior_h2.jpg?iar=1&sc=1&thn=1&w=425&rev=200dcccfb56640b8bf134edf3056728e&hash=6D16607B6880FC787C22EF522A92AC8E",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38399-buena-lago/383990000-buena-lago-50s/4ehb/0413-3483-malawi-trail/1_1_haydenexterior_h2.jpg?iar=1&sc=1&thn=1&w=425&rev=200dcccfb56640b8bf134edf3056728e&hash=6D16607B6880FC787C22EF522A92AC8E"
           ]
         },
         {
@@ -2005,24 +1987,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38399-buena-lago/383990000-buena-lago-50s/4ebb/0407-3507-malawi-trail/1_1_caliexterior-elevationd.jpg?iar=1&sc=1&thn=1&w=425&rev=cf6cbccc4e1e454c8369b6d53b2bd20a&hash=9805F9AB83048D730BC60314928F1817",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38399-buena-lago/383990000-buena-lago-50s/4ebb/0407-3507-malawi-trail/1_1_caliexterior-elevationd.jpg?iar=1&sc=1&thn=1&w=425&rev=cf6cbccc4e1e454c8369b6d53b2bd20a&hash=9805F9AB83048D730BC60314928F1817"
-          ]
-        },
-        {
-          "lot": "293",
-          "address": "3516 Malawi Trail",
-          "plan": "",
-          "price": 385000,
-          "priceLabel": "$385,000",
-          "beds": 4,
-          "homeSlug": "3516-malawi-trail",
-          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/saint-cloud/buena-lago/qmis/3516-malawi-trail",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38399-buena-lago/383990000-buena-lago-50s/4ebb/0429-3516-malawi-trail/1_1_caliexterior-elevationc.jpg?iar=1&sc=1&thn=1&w=425&rev=af2f46ed752f4d8bb5bae8e181fbb078&hash=86192FEC3AD712F29F43B65F80B211A7",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38399-buena-lago/383990000-buena-lago-50s/4ebb/0429-3516-malawi-trail/1_1_caliexterior-elevationc.jpg?iar=1&sc=1&thn=1&w=425&rev=af2f46ed752f4d8bb5bae8e181fbb078&hash=86192FEC3AD712F29F43B65F80B211A7"
           ]
         },
         {
@@ -2167,24 +2131,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38399-buena-lago/383990000-buena-lago-50s/4egb/0364-3781-malawi-trail/agalen_h_wyndham_preserve.jpg?iar=1&sc=1&thn=1&w=425&rev=8a5c8e0ce12d4794bcb0395dfc3e1967&hash=6C450A77CEA014171AE178A3B57DE735",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38399-buena-lago/383990000-buena-lago-50s/4egb/0364-3781-malawi-trail/agalen_h_wyndham_preserve.jpg?iar=1&sc=1&thn=1&w=425&rev=8a5c8e0ce12d4794bcb0395dfc3e1967&hash=6C450A77CEA014171AE178A3B57DE735"
-          ]
-        },
-        {
-          "lot": "214",
-          "address": "3785 Malawi Trail",
-          "plan": "",
-          "price": 441990,
-          "priceLabel": "$441,990",
-          "beds": 5,
-          "homeSlug": "3785-malawi-trail",
-          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/saint-cloud/buena-lago/qmis/3785-malawi-trail",
-          "baths": "3",
-          "sqft": "2,601",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38399-buena-lago/383990000-buena-lago-50s/4ehb/0363-3785-malawi-trail/1_1_haydenexterior_h.jpg?iar=1&sc=1&thn=1&w=425&rev=9107c3f2214c4e2eb3668eead49fdf0a&hash=B857D179EC5CA1452593FAB39015383E",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38399-buena-lago/383990000-buena-lago-50s/4ehb/0363-3785-malawi-trail/1_1_haydenexterior_h.jpg?iar=1&sc=1&thn=1&w=425&rev=9107c3f2214c4e2eb3668eead49fdf0a&hash=B857D179EC5CA1452593FAB39015383E"
           ]
         },
         {
@@ -2606,7 +2552,7 @@
       "slug": "concorde",
       "name": "Concorde",
       "address": "3616 Botanical Way, Sanford, FL 32773",
-      "availableCount": 11,
+      "availableCount": 9,
       "lowestPrice": 399990,
       "highestPrice": 541990,
       "beds": [
@@ -2615,26 +2561,6 @@
         5
       ],
       "lots": [
-        {
-          "lot": "380",
-          "address": "1336 Grand Flora Lane",
-          "plan": "",
-          "price": 399990,
-          "priceLabel": "$399,990",
-          "beds": 3,
-          "homeSlug": "1336-grand-flora-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/seminole-county/sanford/concorde/qmis/1336-grand-flora-lane",
-          "baths": "2",
-          "sqft": "1,504",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/38433-concorde-45s/384330000-concorde-45s/3eab/0191-1336-grand-flora-lane/1_1_allex_exterior_d.jpg?iar=1&sc=1&thn=1&w=425&rev=ee962c53bee74380a409a85cc7b97be9&hash=39BBEFFC279C715769D0A69F93B862FB",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/38433-concorde-45s/384330000-concorde-45s/3eab/0191-1336-grand-flora-lane/1_1_allex_exterior_d.jpg?iar=1&sc=1&thn=1&w=425&rev=ee962c53bee74380a409a85cc7b97be9&hash=39BBEFFC279C715769D0A69F93B862FB"
-          ],
-          "incentive": 13000,
-          "incentiveLabel": "(13,000)"
-        },
         {
           "lot": "359",
           "address": "1343 Grand Flora Lane",
@@ -2651,24 +2577,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/38433-concorde-45s/384330000-concorde-45s/3eab/0172-1343-grand-flora-lane/1_1_allex_exterior_c.jpg?iar=1&sc=1&thn=1&w=425&rev=b088374ab4fa40279da421de87f20e32&hash=8244E5062797699CE7F98759C970BBE1",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/38433-concorde-45s/384330000-concorde-45s/3eab/0172-1343-grand-flora-lane/1_1_allex_exterior_c.jpg?iar=1&sc=1&thn=1&w=425&rev=b088374ab4fa40279da421de87f20e32&hash=8244E5062797699CE7F98759C970BBE1"
-          ]
-        },
-        {
-          "lot": "383",
-          "address": "1337 Camellia Bloom Lane",
-          "plan": "",
-          "price": 399997,
-          "priceLabel": "$399,997",
-          "beds": 3,
-          "homeSlug": "1337-camellia-bloom-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/seminole-county/sanford/concorde/qmis/1337-camellia-bloom-lane",
-          "baths": "2",
-          "sqft": "1,504",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/38433-concorde-45s/384330000-concorde-45s/3eab/0192-1337-camellia-bloom-lane/1_1_allex_exterior_c.jpg?iar=1&sc=1&thn=1&w=425&rev=947625eb122f4aaf9a0216e5b723f39f&hash=096D09FA1879AAEF8362E6B9B1DFC031",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/38433-concorde-45s/384330000-concorde-45s/3eab/0192-1337-camellia-bloom-lane/1_1_allex_exterior_c.jpg?iar=1&sc=1&thn=1&w=425&rev=947625eb122f4aaf9a0216e5b723f39f&hash=096D09FA1879AAEF8362E6B9B1DFC031"
           ]
         },
         {
@@ -2943,7 +2851,7 @@
       "slug": "crossroads-at-kelly-park",
       "name": "Crossroads at Kelly Park",
       "address": "5270 Marshelder Street, Apopka, FL 32712",
-      "availableCount": 8,
+      "availableCount": 7,
       "lowestPrice": 399990,
       "highestPrice": 512990,
       "beds": [
@@ -2985,24 +2893,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38468-crossroads-at-kelly-park/384680000-crossroads-at-kelly-park-52s/4ebb/0115-5007-nickerbean-st/1_1_cali_elevation_d3.jpg?iar=1&sc=1&thn=1&w=425&rev=77ecfaab04f54c9bbd0796efbb80df6e&hash=F54C50E1E4771400252F1A43A09093D0",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38468-crossroads-at-kelly-park/384680000-crossroads-at-kelly-park-52s/4ebb/0115-5007-nickerbean-st/1_1_cali_elevation_d3.jpg?iar=1&sc=1&thn=1&w=425&rev=77ecfaab04f54c9bbd0796efbb80df6e&hash=F54C50E1E4771400252F1A43A09093D0"
-          ]
-        },
-        {
-          "lot": "522",
-          "address": "5019 Nickerbean St",
-          "plan": "",
-          "price": 464763,
-          "priceLabel": "$464,763",
-          "beds": 5,
-          "homeSlug": "5019-nickerbean-st",
-          "sourceUrl": "https://www.drhorton.com/florida/orange-county/apopka/crossroads-at-kelly-park/qmis/5019-nickerbean-st",
-          "baths": "3",
-          "sqft": "2,077",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38468-crossroads-at-kelly-park/384680000-crossroads-at-kelly-park-52s/e402/0114-5019-nickerbean-st/1_1_lakeside_exterior_stone_g.jpg?iar=1&sc=1&thn=1&w=425&rev=c38c36dc59aa4bc0864a01ac5be7bf1c&hash=B04DB20BA4DC4721EF02109871781439",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38468-crossroads-at-kelly-park/384680000-crossroads-at-kelly-park-52s/e402/0114-5019-nickerbean-st/1_1_lakeside_exterior_stone_g.jpg?iar=1&sc=1&thn=1&w=425&rev=c38c36dc59aa4bc0864a01ac5be7bf1c&hash=B04DB20BA4DC4721EF02109871781439"
           ]
         },
         {
@@ -3834,7 +3724,7 @@
       "slug": "evergreen-park",
       "name": "Evergreen Park",
       "address": "1792 Bryant Street, Kissimmee, FL 34746",
-      "availableCount": 10,
+      "availableCount": 9,
       "lowestPrice": 299990,
       "highestPrice": 315000,
       "beds": [
@@ -3913,24 +3803,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38543-evergreen-park-ths/385430000-evergreen-park-ths-fl/t20a/0053-1763-leyland-circle/1_1_pearson_exterior_endunit.jpg?iar=1&sc=1&thn=1&w=425&rev=0ca270fea33941ebb19337bb91973022&hash=5172A16F4D06ED0EB38978F3D4B473B3",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38543-evergreen-park-ths/385430000-evergreen-park-ths-fl/t20a/0053-1763-leyland-circle/1_1_pearson_exterior_endunit.jpg?iar=1&sc=1&thn=1&w=425&rev=0ca270fea33941ebb19337bb91973022&hash=5172A16F4D06ED0EB38978F3D4B473B3"
-          ]
-        },
-        {
-          "lot": "25",
-          "address": "1795 Lindens Street",
-          "plan": "",
-          "price": 299995,
-          "priceLabel": "$299,995",
-          "beds": 3,
-          "homeSlug": "1795-lindens-street",
-          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/kissimmee/evergreen-park/qmis/1795-lindens-street",
-          "baths": "2.5",
-          "sqft": "1,463",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38543-evergreen-park-ths/385430000-evergreen-park-ths-fl/t20b/0021-1795-lindens-street/1_1_pearson_exterior_interiorunit.jpg?iar=1&sc=1&thn=1&w=425&rev=2bbaae18277742e78da0b91634e812f9&hash=9DB216B33D15DBB45C492614E0462A0E",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38543-evergreen-park-ths/385430000-evergreen-park-ths-fl/t20b/0021-1795-lindens-street/1_1_pearson_exterior_interiorunit.jpg?iar=1&sc=1&thn=1&w=425&rev=2bbaae18277742e78da0b91634e812f9&hash=9DB216B33D15DBB45C492614E0462A0E"
           ]
         },
         {
@@ -6037,7 +5909,7 @@
       "slug": "harmony-at-lake-eloise",
       "name": "Harmony at Lake Eloise",
       "address": "1651 Hummingbird Road, Winter Haven, FL 33884",
-      "availableCount": 6,
+      "availableCount": 5,
       "lowestPrice": 283490,
       "highestPrice": 364720,
       "beds": [
@@ -6064,24 +5936,6 @@
           ],
           "incentive": 12270,
           "incentiveLabel": "(12,270)"
-        },
-        {
-          "lot": "26",
-          "address": "1738 Hummingbird Road",
-          "plan": "",
-          "price": 333400,
-          "priceLabel": "$333,400",
-          "beds": 4,
-          "homeSlug": "1738-hummingbird-road",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/harmony-at-lake-eloise/qmis/1738-hummingbird-road",
-          "baths": "2",
-          "sqft": "1,720",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362170000-harmony-lake-eloise-ph4-50s-rl/3rbb/0004-1738-hummingbird-road/baldwin_c_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=7da112ebc3b14dcd805ff66a3bd7b73d&hash=9FD19EE8FA9C891E44B7F7CAF3E2F3F6",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38967-harmony-on-lake-eloise/362170000-harmony-lake-eloise-ph4-50s-rl/3rbb/0004-1738-hummingbird-road/baldwin_c_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=7da112ebc3b14dcd805ff66a3bd7b73d&hash=9FD19EE8FA9C891E44B7F7CAF3E2F3F6"
-          ]
         },
         {
           "lot": "48",
@@ -6965,24 +6819,6 @@
           ]
         },
         {
-          "lot": "420",
-          "address": "5308 Cloudberry Avenue",
-          "plan": "",
-          "price": 385490,
-          "priceLabel": "$385,490",
-          "beds": 4,
-          "homeSlug": "5308-cloudberry-avenue",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/hawthorne-ranch/qmis/5308-cloudberry-avenue",
-          "baths": "3",
-          "sqft": "2,107",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362080000-hawthorne-ph3-50s-tradition/2107/0006-5308-cloudberry-avenue/robinson_ii_ele_m_without_stone_cs_4.jpg?iar=1&sc=1&thn=1&w=425&rev=5347a27631ad40e2b8e54b38d7d42e67&hash=F93F09920C5D4F426983DB6CBB8992F3",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362080000-hawthorne-ph3-50s-tradition/2107/0006-5308-cloudberry-avenue/robinson_ii_ele_m_without_stone_cs_4.jpg?iar=1&sc=1&thn=1&w=425&rev=5347a27631ad40e2b8e54b38d7d42e67&hash=F93F09920C5D4F426983DB6CBB8992F3"
-          ]
-        },
-        {
           "lot": "459",
           "address": "5327 Cloudberry Avenue",
           "plan": "",
@@ -6998,6 +6834,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362000000-hawthorne-ph-3-40s/3eab/0034-5327-cloudberry-avenue/allex_d_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=f7a88e3dfdb4432bbba68c8065ed15ba&hash=FC3CC8E1C0D0ADDB2CD08230E500E63B",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362000000-hawthorne-ph-3-40s/3eab/0034-5327-cloudberry-avenue/allex_d_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=f7a88e3dfdb4432bbba68c8065ed15ba&hash=FC3CC8E1C0D0ADDB2CD08230E500E63B"
+          ]
+        },
+        {
+          "lot": "458",
+          "address": "5331 Cloudberry Avenue",
+          "plan": "",
+          "price": 328990,
+          "priceLabel": "$328,990",
+          "beds": 4,
+          "homeSlug": "5331-cloudberry-avenue",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/hawthorne-ranch/qmis/5331-cloudberry-avenue",
+          "baths": "2",
+          "sqft": "1,665",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362000000-hawthorne-ph-3-40s/3emb/0033-5331-cloudberry-avenue/harper_c_stone.jpg?iar=1&sc=1&thn=1&w=425&rev=964cfdd818894177b82118d02b8f0703&hash=B749D135B3FB3C2D557C551EC1689823",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362000000-hawthorne-ph-3-40s/3emb/0033-5331-cloudberry-avenue/harper_c_stone.jpg?iar=1&sc=1&thn=1&w=425&rev=964cfdd818894177b82118d02b8f0703&hash=B749D135B3FB3C2D557C551EC1689823"
           ]
         },
         {
@@ -7490,7 +7344,7 @@
       "slug": "holloway-landing",
       "name": "Holloway Landing",
       "address": "1151 Wild Clover Way, Plant City, FL 33566",
-      "availableCount": 6,
+      "availableCount": 5,
       "lowestPrice": 310000,
       "highestPrice": 350000,
       "beds": [
@@ -7552,24 +7406,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39388-holloway-landing/393880000-holloway-landing-60s-exp/e406/0037-1119-arrowhead-vine-ct/archer_ele_a_c8_without_stone_8-0.jpg?iar=1&sc=1&thn=1&w=425&rev=7dcefb0134ed4928856566ed24d419f6&hash=93CF1FFC6021515E23A16EA5426FF444",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39388-holloway-landing/393880000-holloway-landing-60s-exp/e406/0037-1119-arrowhead-vine-ct/archer_ele_a_c8_without_stone_8-0.jpg?iar=1&sc=1&thn=1&w=425&rev=7dcefb0134ed4928856566ed24d419f6&hash=93CF1FFC6021515E23A16EA5426FF444"
-          ]
-        },
-        {
-          "lot": "44",
-          "address": "1144 Wild Clover Way",
-          "plan": "",
-          "price": 340000,
-          "priceLabel": "$340,000",
-          "beds": 4,
-          "homeSlug": "1144-wild-clover-way",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/holloway-landing/qmis/1144-wild-clover-way",
-          "baths": "2",
-          "sqft": "1,498",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39388-holloway-landing/393880000-holloway-landing-60s-exp/e407/0044-1144-wild-clover-way/freepoart_b_no_stone_8_0_no_cl.jpg?iar=1&sc=1&thn=1&w=425&rev=62dbe7dad17d47889367708e90373073&hash=13912C56F85E852DC4B1B0357358C31A",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39388-holloway-landing/393880000-holloway-landing-60s-exp/e407/0044-1144-wild-clover-way/freepoart_b_no_stone_8_0_no_cl.jpg?iar=1&sc=1&thn=1&w=425&rev=62dbe7dad17d47889367708e90373073&hash=13912C56F85E852DC4B1B0357358C31A"
           ]
         },
         {
@@ -8432,7 +8268,7 @@
       "slug": "lakes-of-mount-dora",
       "name": "Lakes of Mount Dora",
       "address": "3980 Kennebunk Loop, Mount Dora, FL 32757",
-      "availableCount": 7,
+      "availableCount": 6,
       "lowestPrice": 390490,
       "highestPrice": 488490,
       "beds": [
@@ -8494,24 +8330,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/78210-lakes-of-mount-dora/782110000-lakes-of-mount-dora-50/a4db/0043-3949-kennebunk-loop/untitled-6_0001_delray_ele_a_cs1.jpg?iar=1&sc=1&thn=1&w=425&rev=7a0eb3ea48d34e6183f7ee1b2aea0436&hash=E76B8E77F0DE26FF13619A1A1B96ABC6",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/78210-lakes-of-mount-dora/782110000-lakes-of-mount-dora-50/a4db/0043-3949-kennebunk-loop/untitled-6_0001_delray_ele_a_cs1.jpg?iar=1&sc=1&thn=1&w=425&rev=7a0eb3ea48d34e6183f7ee1b2aea0436&hash=E76B8E77F0DE26FF13619A1A1B96ABC6"
-          ]
-        },
-        {
-          "lot": "913",
-          "address": "3952 Kennebunk Loop",
-          "plan": "",
-          "price": 472490,
-          "priceLabel": "$472,490",
-          "beds": 4,
-          "homeSlug": "3952-kennebunk-loop",
-          "sourceUrl": "https://www.drhorton.com/florida/lake-county/mount-dora/lakes-of-mount-dora/qmis/3952-kennebunk-loop",
-          "baths": "2",
-          "sqft": "2,034",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/78210-lakes-of-mount-dora/782110000-lakes-of-mount-dora-50/a4db/0027--3952-kennebunk-loop/delray_mls_lomd_a.jpg?iar=1&sc=1&thn=1&w=425&rev=65a0a7f449be48bba5620d0065fff8ad&hash=A7FB69A6D14BCC911513A3CF59F80400",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/78210-lakes-of-mount-dora/782110000-lakes-of-mount-dora-50/a4db/0027--3952-kennebunk-loop/delray_mls_lomd_a.jpg?iar=1&sc=1&thn=1&w=425&rev=65a0a7f449be48bba5620d0065fff8ad&hash=A7FB69A6D14BCC911513A3CF59F80400"
           ]
         },
         {
@@ -9170,7 +8988,7 @@
       "slug": "magnolia-pointe",
       "name": "Magnolia Pointe",
       "address": "1372 Bear Hammock Drive, Umatilla, FL 32784",
-      "availableCount": 4,
+      "availableCount": 3,
       "lowestPrice": 329490,
       "highestPrice": 363990,
       "beds": [
@@ -9178,26 +8996,6 @@
         5
       ],
       "lots": [
-        {
-          "lot": "165",
-          "address": "140 Flag Lilly Lane",
-          "plan": "",
-          "price": 338490,
-          "priceLabel": "$338,490",
-          "beds": 4,
-          "homeSlug": "140-flag-lilly-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/lake-county/umatilla/magnolia-pointe/qmis/140-flag-lilly-lane",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/38985-magnolia-pointe/389860000-magnolia-pointe-50s/4ebb/0091-140-flag-lilly-lane/cali_g_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=dd577337e6534aaaa06e93b006de7f86&hash=492660CE9D3C7F55B8016A0A2F19950E",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/38985-magnolia-pointe/389860000-magnolia-pointe-50s/4ebb/0091-140-flag-lilly-lane/cali_g_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=dd577337e6534aaaa06e93b006de7f86&hash=492660CE9D3C7F55B8016A0A2F19950E"
-          ],
-          "incentive": 6500,
-          "incentiveLabel": "(6,500)"
-        },
         {
           "lot": "222",
           "address": "1328 Bear Hammock Drive",
@@ -10524,35 +10322,15 @@
       "slug": "preston-cove",
       "name": "Preston Cove",
       "address": "288 Conway Ave, Saint Cloud, FL 34771",
-      "availableCount": 10,
+      "availableCount": 8,
       "lowestPrice": 329990,
-      "highestPrice": 469630,
+      "highestPrice": 450000,
       "beds": [
         3,
         4,
         5
       ],
       "lots": [
-        {
-          "lot": "347",
-          "address": "5851 Cool Spring Cv",
-          "plan": "",
-          "price": 459990,
-          "priceLabel": "$459,990",
-          "beds": 5,
-          "homeSlug": "5851-cool-spring-cv",
-          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/saint-cloud/preston-cove/qmis/5851-cool-spring-cv",
-          "baths": "3",
-          "sqft": "2,490",
-          "story": "1",
-          "garage": "3",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385160000-preston-cove-70s/e502/0010-5851-cool-spring-cv/covington_ele_l_3car_cs10_with_stone.jpg?iar=1&sc=1&thn=1&w=425&rev=df517d3c5e094b6e8ddbda0cc424ea3d&hash=F0E566A0EF717D9B1F4C5AD8DE38EDC1",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385160000-preston-cove-70s/e502/0010-5851-cool-spring-cv/covington_ele_l_3car_cs10_with_stone.jpg?iar=1&sc=1&thn=1&w=425&rev=df517d3c5e094b6e8ddbda0cc424ea3d&hash=F0E566A0EF717D9B1F4C5AD8DE38EDC1"
-          ],
-          "incentive": 26000,
-          "incentiveLabel": "(26,000)"
-        },
         {
           "lot": "121",
           "address": "5694 Anders Way",
@@ -10659,24 +10437,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385160000-preston-cove-70s/5emb/0022-5788-banks-pl/1_1_madisonexterior_elevationg.jpg?iar=1&sc=1&thn=1&w=425&rev=38085aed592546918083bdeced4a3550&hash=84B41F307E46AC18B615E4A3E16D0B55",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385160000-preston-cove-70s/5emb/0022-5788-banks-pl/1_1_madisonexterior_elevationg.jpg?iar=1&sc=1&thn=1&w=425&rev=38085aed592546918083bdeced4a3550&hash=84B41F307E46AC18B615E4A3E16D0B55"
-          ]
-        },
-        {
-          "lot": "594",
-          "address": "5793 Springer St",
-          "plan": "",
-          "price": 469630,
-          "priceLabel": "$469,630",
-          "beds": 5,
-          "homeSlug": "5793-springer-st",
-          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/saint-cloud/preston-cove/qmis/5793-springer-st",
-          "baths": "3",
-          "sqft": "2,490",
-          "story": "1",
-          "garage": "3",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385160000-preston-cove-70s/e502/0024-5793-springer-st/covington_ele_h_3car_cs12_with_stone.jpg?iar=1&sc=1&thn=1&w=425&rev=219a8c5723ab4eecb69f57924720ac30&hash=B1B8E5EF38D875E028D19DE6543A6145",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385160000-preston-cove-70s/e502/0024-5793-springer-st/covington_ele_h_3car_cs12_with_stone.jpg?iar=1&sc=1&thn=1&w=425&rev=219a8c5723ab4eecb69f57924720ac30&hash=B1B8E5EF38D875E028D19DE6543A6145"
           ]
         },
         {
@@ -11943,34 +11703,14 @@
       "slug": "travis-landing",
       "name": "Travis Landing",
       "address": "4506 Red Fish Run, Kissimmee, FL 34746",
-      "availableCount": 5,
-      "lowestPrice": 419997,
+      "availableCount": 4,
+      "lowestPrice": 467985,
       "highestPrice": 498600,
       "beds": [
         4,
         5
       ],
       "lots": [
-        {
-          "lot": "07",
-          "address": "4536 Red Fish Run",
-          "plan": "",
-          "price": 419997,
-          "priceLabel": "$419,997",
-          "beds": 4,
-          "homeSlug": "4536-red-fish-run",
-          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/kissimmee/travis-landing/qmis/4536-red-fish-run",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38565-travis-landing/385650000-travis-landing/4ebb/0007-4536-red-fish-run/1_1_caliexterior-elevationc.jpg?iar=1&sc=1&thn=1&w=425&rev=b1b64f68d11c43c18ee582fd72172236&hash=65D55526A8C493361D9FF368124C862A",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38565-travis-landing/385650000-travis-landing/4ebb/0007-4536-red-fish-run/1_1_caliexterior-elevationc.jpg?iar=1&sc=1&thn=1&w=425&rev=b1b64f68d11c43c18ee582fd72172236&hash=65D55526A8C493361D9FF368124C862A"
-          ],
-          "incentive": 8823,
-          "incentiveLabel": "(8,823)"
-        },
         {
           "lot": "33",
           "address": "2222 Oak Hammock Place",
@@ -13421,8 +13161,8 @@
       "slug": "waterleigh",
       "name": "Waterleigh",
       "address": "10482 Atwater Bay Dr., Winter Garden, FL 34787",
-      "availableCount": 21,
-      "lowestPrice": 417000,
+      "availableCount": 19,
+      "lowestPrice": 429990,
       "highestPrice": 886901,
       "beds": [
         3,
@@ -13449,24 +13189,6 @@
           ],
           "incentive": 15000,
           "incentiveLabel": "(15,000)"
-        },
-        {
-          "lot": "284",
-          "address": "11815 Shine View Lane",
-          "plan": "",
-          "price": 794995,
-          "priceLabel": "$794,995",
-          "beds": 5,
-          "homeSlug": "11815-shine-view-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/orange-county/winter-garden/waterleigh/qmis/11815-shine-view-lane",
-          "baths": "4.5",
-          "sqft": "3,225",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38116-waterleigh/382620000-waterleigh-50s/3225/1123-11815-shine-view-lane/torrey_waterleigh_k_web_.jpg?iar=1&sc=1&thn=1&w=425&rev=257aa8823c0244149625951b074e3197&hash=AA78F6FAE960E53DBF446C13A0B695FE",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38116-waterleigh/382620000-waterleigh-50s/3225/1123-11815-shine-view-lane/torrey_waterleigh_k_web_.jpg?iar=1&sc=1&thn=1&w=425&rev=257aa8823c0244149625951b074e3197&hash=AA78F6FAE960E53DBF446C13A0B695FE"
-          ]
         },
         {
           "lot": "282",
@@ -13790,24 +13512,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38116-waterleigh/382720000-waterleigh-ths/1817/0644-12068-shine-view-lane/1_1_waterleighsandhillexterior.jpg?iar=1&sc=1&thn=1&w=425&rev=87690cc2d410449b815035357eb0d778&hash=E91C561C9251DF87FCCC7B05E11184E5",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38116-waterleigh/382720000-waterleigh-ths/1817/0644-12068-shine-view-lane/1_1_waterleighsandhillexterior.jpg?iar=1&sc=1&thn=1&w=425&rev=87690cc2d410449b815035357eb0d778&hash=E91C561C9251DF87FCCC7B05E11184E5"
-          ]
-        },
-        {
-          "lot": "165",
-          "address": "12080 Shine View Lane",
-          "plan": "",
-          "price": 417000,
-          "priceLabel": "$417,000",
-          "beds": 3,
-          "homeSlug": "12080-shine-view-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/orange-county/winter-garden/waterleigh/qmis/12080-shine-view-lane",
-          "baths": "2.5",
-          "sqft": "1,567",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38116-waterleigh/382720000-waterleigh-ths/1567/0642-12080-shine-view-lane/1_1_1waterleighibisexterior.jpg?iar=1&sc=1&thn=1&w=425&rev=8ff3c1db774b437ebb323f215aeaeee1&hash=52E651A7B6E273A5A1BD779E903D4DF8",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38116-waterleigh/382720000-waterleigh-ths/1567/0642-12080-shine-view-lane/1_1_1waterleighibisexterior.jpg?iar=1&sc=1&thn=1&w=425&rev=8ff3c1db774b437ebb323f215aeaeee1&hash=52E651A7B6E273A5A1BD779E903D4DF8"
           ]
         }
       ],
@@ -14409,53 +14113,14 @@
       "slug": "wynwood",
       "name": "Wynwood",
       "address": "2180 Greenwood Oak Drive, Ocoee, FL 34761",
-      "availableCount": 7,
-      "lowestPrice": 420000,
+      "availableCount": 5,
+      "lowestPrice": 428691,
       "highestPrice": 484990,
       "beds": [
         3,
-        4,
         5
       ],
       "lots": [
-        {
-          "lot": "197",
-          "address": "3403 Spineywood Drive",
-          "plan": "",
-          "price": 425000,
-          "priceLabel": "$425,000",
-          "beds": 4,
-          "homeSlug": "3403-spineywood-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/orange-county/ocoee/wynwood/qmis/3403-spineywood-drive",
-          "baths": "2",
-          "sqft": "1,665",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38296-wynwood/382960000-wynwood-40s/3emb/0042-3403-spineywood-drive/harper_g_-_edited_-_web.jpg?iar=1&sc=1&thn=1&w=425&rev=60f62455096e4c5e929bee9f5405eedc&hash=63CC8E42F7CBF4E3CB6DE5283219B4B9",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38296-wynwood/382960000-wynwood-40s/3emb/0042-3403-spineywood-drive/harper_g_-_edited_-_web.jpg?iar=1&sc=1&thn=1&w=425&rev=60f62455096e4c5e929bee9f5405eedc&hash=63CC8E42F7CBF4E3CB6DE5283219B4B9"
-          ],
-          "incentive": 37990,
-          "incentiveLabel": "(37,990)"
-        },
-        {
-          "lot": "280",
-          "address": "3420 Spineywood Drive",
-          "plan": "",
-          "price": 420000,
-          "priceLabel": "$420,000",
-          "beds": 4,
-          "homeSlug": "3420-spineywood-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/orange-county/ocoee/wynwood/qmis/3420-spineywood-drive",
-          "baths": "2",
-          "sqft": "1,665",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38296-wynwood/382960000-wynwood-40s/3emb/0080-3420-spineywood-drive/1_1_harper_exteriorc.jpg?iar=1&sc=1&thn=1&w=425&rev=a0445d364fe14a119f28fc55ad92bd7c&hash=CB1B8696C41784802B143CB6557D4357",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38296-wynwood/382960000-wynwood-40s/3emb/0080-3420-spineywood-drive/1_1_harper_exteriorc.jpg?iar=1&sc=1&thn=1&w=425&rev=a0445d364fe14a119f28fc55ad92bd7c&hash=CB1B8696C41784802B143CB6557D4357"
-          ]
-        },
         {
           "lot": "283",
           "address": "3432 Spineywood Drive",
