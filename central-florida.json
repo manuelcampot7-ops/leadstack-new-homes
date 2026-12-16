@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-16T06:55:12.755Z",
+  "updatedAt": "2026-12-16T22:03:05.478Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-16T06:55:12.755Z",
-  "photoCount": 386,
+  "publicUpdatedAt": "2026-12-16T22:03:05.478Z",
+  "photoCount": 381,
   "communities": [
     {
       "slug": "annabelle-estates",
@@ -219,8 +219,8 @@
       "name": "Annabelle Estates Townhomes",
       "address": "4602 Linda Drive, Lake Wales, FL 33859",
       "availableCount": 4,
-      "lowestPrice": 205990,
-      "highestPrice": 215990,
+      "lowestPrice": 199990,
+      "highestPrice": 209990,
       "beds": [
         3
       ],
@@ -229,8 +229,8 @@
           "lot": "92",
           "address": "4714 Tony Street",
           "plan": "",
-          "price": 205990,
-          "priceLabel": "$205,990",
+          "price": 199990,
+          "priceLabel": "$199,990",
           "beds": 3,
           "homeSlug": "4714-tony-street",
           "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates-townhomes/qmis/4714-tony-street",
@@ -247,8 +247,8 @@
           "lot": "89",
           "address": "4702 Tony Street",
           "plan": "",
-          "price": 215990,
-          "priceLabel": "$215,990",
+          "price": 209990,
+          "priceLabel": "$209,990",
           "beds": 3,
           "homeSlug": "4702-tony-street",
           "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates-townhomes/qmis/4702-tony-street",
@@ -265,8 +265,8 @@
           "lot": "91",
           "address": "4710 Tony Street",
           "plan": "",
-          "price": 205990,
-          "priceLabel": "$205,990",
+          "price": 199990,
+          "priceLabel": "$199,990",
           "beds": 3,
           "homeSlug": "4710-tony-street",
           "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates-townhomes/qmis/4710-tony-street",
@@ -283,8 +283,8 @@
           "lot": "95",
           "address": "4715 Tony Street",
           "plan": "",
-          "price": 205990,
-          "priceLabel": "$205,990",
+          "price": 199990,
+          "priceLabel": "$199,990",
           "beds": 3,
           "homeSlug": "4715-tony-street",
           "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates-townhomes/qmis/4715-tony-street",
@@ -2550,8 +2550,8 @@
       "slug": "concorde",
       "name": "Concorde",
       "address": "3616 Botanical Way, Sanford, FL 32773",
-      "availableCount": 9,
-      "lowestPrice": 399990,
+      "availableCount": 8,
+      "lowestPrice": 404990,
       "highestPrice": 541990,
       "beds": [
         3,
@@ -2559,24 +2559,6 @@
         5
       ],
       "lots": [
-        {
-          "lot": "359",
-          "address": "1343 Grand Flora Lane",
-          "plan": "",
-          "price": 399990,
-          "priceLabel": "$399,990",
-          "beds": 3,
-          "homeSlug": "1343-grand-flora-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/seminole-county/sanford/concorde/qmis/1343-grand-flora-lane",
-          "baths": "2",
-          "sqft": "1,504",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/38433-concorde-45s/384330000-concorde-45s/3eab/0172-1343-grand-flora-lane/1_1_allex_exterior_c.jpg?iar=1&sc=1&thn=1&w=425&rev=b088374ab4fa40279da421de87f20e32&hash=8244E5062797699CE7F98759C970BBE1",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/38433-concorde-45s/384330000-concorde-45s/3eab/0172-1343-grand-flora-lane/1_1_allex_exterior_c.jpg?iar=1&sc=1&thn=1&w=425&rev=b088374ab4fa40279da421de87f20e32&hash=8244E5062797699CE7F98759C970BBE1"
-          ]
-        },
         {
           "lot": "345",
           "address": "1376 Scarlett Sage Lane",
@@ -4144,8 +4126,8 @@
           "lot": "44",
           "address": "3547 Harvest Gardens Loop",
           "plan": "",
-          "price": 342990,
-          "priceLabel": "$342,990",
+          "price": 342000,
+          "priceLabel": "$342,000",
           "beds": 4,
           "homeSlug": "3547-harvest-gardens-loop",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/qmis/3547-harvest-gardens-loop",
@@ -4342,8 +4324,8 @@
           "lot": "189",
           "address": "4331 Hidden Farm Drive",
           "plan": "",
-          "price": 415000,
-          "priceLabel": "$415,000",
+          "price": 410000,
+          "priceLabel": "$410,000",
           "beds": 4,
           "homeSlug": "4331-hidden-farm-drive",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/qmis/4331-hidden-farm-drive",
@@ -4378,8 +4360,8 @@
           "lot": "3",
           "address": "3532 Golden Wheat Ln",
           "plan": "",
-          "price": 460000,
-          "priceLabel": "$460,000",
+          "price": 450000,
+          "priceLabel": "$450,000",
           "beds": 4,
           "homeSlug": "3532-golden-wheat-ln",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/qmis/3532-golden-wheat-ln",
@@ -4432,8 +4414,8 @@
           "lot": "156",
           "address": "4407 Hidden Farm Drive",
           "plan": "",
-          "price": 465000,
-          "priceLabel": "$465,000",
+          "price": 455000,
+          "priceLabel": "$455,000",
           "beds": 4,
           "homeSlug": "4407-hidden-farm-drive",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/qmis/4407-hidden-farm-drive",
@@ -4468,8 +4450,8 @@
           "lot": "151",
           "address": "4417 Hidden Farm Drive",
           "plan": "",
-          "price": 475990,
-          "priceLabel": "$475,990",
+          "price": 475000,
+          "priceLabel": "$475,000",
           "beds": 4,
           "homeSlug": "4417-hidden-farm-drive",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/qmis/4417-hidden-farm-drive",
@@ -7411,8 +7393,8 @@
           "lot": "36",
           "address": "1117 Arrowhead Vine Ct",
           "plan": "",
-          "price": 345000,
-          "priceLabel": "$345,000",
+          "price": 340000,
+          "priceLabel": "$340,000",
           "beds": 4,
           "homeSlug": "1117-arrowhead-vine-ct",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/holloway-landing/qmis/1117-arrowhead-vine-ct",
@@ -8304,8 +8286,8 @@
       "name": "Lakes of Mount Dora",
       "address": "3980 Kennebunk Loop, Mount Dora, FL 32757",
       "availableCount": 6,
-      "lowestPrice": 390490,
-      "highestPrice": 488490,
+      "lowestPrice": 383140,
+      "highestPrice": 476990,
       "beds": [
         3,
         4
@@ -8315,8 +8297,8 @@
           "lot": "938",
           "address": "3963 Kennebunk Loop",
           "plan": "",
-          "price": 390490,
-          "priceLabel": "$390,490",
+          "price": 387990,
+          "priceLabel": "$387,990",
           "beds": 3,
           "homeSlug": "3963-kennebunk-loop",
           "sourceUrl": "https://www.drhorton.com/florida/lake-county/mount-dora/lakes-of-mount-dora/qmis/3963-kennebunk-loop",
@@ -8327,16 +8309,14 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/78210-lakes-of-mount-dora/782100000-lakes-of-mount-dora-40/a3db/0014-3963-kennebunk-loop/cropped_0000_desmond_ele_b_cs6.jpg?iar=1&sc=1&thn=1&w=425&rev=86bbf38f02654e65bf8dc9fcc2f16842&hash=B826D1F515BCEE8A15633C05B441ADF4",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/78210-lakes-of-mount-dora/782100000-lakes-of-mount-dora-40/a3db/0014-3963-kennebunk-loop/cropped_0000_desmond_ele_b_cs6.jpg?iar=1&sc=1&thn=1&w=425&rev=86bbf38f02654e65bf8dc9fcc2f16842&hash=B826D1F515BCEE8A15633C05B441ADF4"
-          ],
-          "incentive": 17500,
-          "incentiveLabel": "(17,500)"
+          ]
         },
         {
           "lot": "947",
           "address": "3945 Kennebunk Loop",
           "plan": "",
-          "price": 399640,
-          "priceLabel": "$399,640",
+          "price": 383140,
+          "priceLabel": "$383,140",
           "beds": 3,
           "homeSlug": "3945-kennebunk-loop",
           "sourceUrl": "https://www.drhorton.com/florida/lake-county/mount-dora/lakes-of-mount-dora/qmis/3945-kennebunk-loop",
@@ -8353,8 +8333,8 @@
           "lot": "945",
           "address": "3949 Kennebunk Loop",
           "plan": "",
-          "price": 472400,
-          "priceLabel": "$472,400",
+          "price": 470605,
+          "priceLabel": "$470,605",
           "beds": 4,
           "homeSlug": "3949-kennebunk-loop",
           "sourceUrl": "https://www.drhorton.com/florida/lake-county/mount-dora/lakes-of-mount-dora/qmis/3949-kennebunk-loop",
@@ -8371,8 +8351,8 @@
           "lot": "942",
           "address": "3955 Kennebunk Loop",
           "plan": "",
-          "price": 406905,
-          "priceLabel": "$406,905",
+          "price": 390405,
+          "priceLabel": "$390,405",
           "beds": 3,
           "homeSlug": "3955-kennebunk-loop",
           "sourceUrl": "https://www.drhorton.com/florida/lake-county/mount-dora/lakes-of-mount-dora/qmis/3955-kennebunk-loop",
@@ -8407,8 +8387,8 @@
           "lot": "862",
           "address": "8595 Hempstead Way",
           "plan": "",
-          "price": 488490,
-          "priceLabel": "$488,490",
+          "price": 476990,
+          "priceLabel": "$476,990",
           "beds": 4,
           "homeSlug": "8595-hempstead-way",
           "sourceUrl": "https://www.drhorton.com/florida/lake-county/mount-dora/lakes-of-mount-dora/qmis/8595-hempstead-way",
@@ -8426,7 +8406,7 @@
         {
           "slug": "a4ab",
           "name": "Avon",
-          "startingLabel": "Starting in the $428s",
+          "startingLabel": "Starting in the $408s",
           "sourceUrl": "https://www.drhorton.com/florida/lake-county/mount-dora/lakes-of-mount-dora/floor-plans/a4ab",
           "beds": 2,
           "baths": "2",
@@ -8441,7 +8421,7 @@
         {
           "slug": "a3bb",
           "name": "Bowen",
-          "startingLabel": "Starting in the $376s",
+          "startingLabel": "Starting in the $356s",
           "sourceUrl": "https://www.drhorton.com/florida/lake-county/mount-dora/lakes-of-mount-dora/floor-plans/a3bb",
           "beds": 3,
           "baths": "2",
@@ -8456,7 +8436,7 @@
         {
           "slug": "a4bb",
           "name": "Bristol",
-          "startingLabel": "Starting in the $433s",
+          "startingLabel": "Starting in the $413s",
           "sourceUrl": "https://www.drhorton.com/florida/lake-county/mount-dora/lakes-of-mount-dora/floor-plans/a4bb",
           "beds": 3,
           "baths": "2",
@@ -8471,7 +8451,7 @@
         {
           "slug": "2795",
           "name": "Camden",
-          "startingLabel": "Starting in the $541s",
+          "startingLabel": "Starting in the $521s",
           "sourceUrl": "https://www.drhorton.com/florida/lake-county/mount-dora/lakes-of-mount-dora/floor-plans/2795",
           "beds": 4,
           "baths": "3.5",
@@ -8486,7 +8466,7 @@
         {
           "slug": "a4cb",
           "name": "Clifton",
-          "startingLabel": "Starting in the $439s",
+          "startingLabel": "Starting in the $419s",
           "sourceUrl": "https://www.drhorton.com/florida/lake-county/mount-dora/lakes-of-mount-dora/floor-plans/a4cb",
           "beds": 2,
           "baths": "2",
@@ -8501,7 +8481,7 @@
         {
           "slug": "e502",
           "name": "Covington",
-          "startingLabel": "Starting in the $521s",
+          "startingLabel": "Starting in the $501s",
           "sourceUrl": "https://www.drhorton.com/florida/lake-county/mount-dora/lakes-of-mount-dora/floor-plans/e502",
           "beds": 5,
           "baths": "3",
@@ -8516,7 +8496,7 @@
         {
           "slug": "a4db",
           "name": "Delray",
-          "startingLabel": "Starting in the $465s",
+          "startingLabel": "Starting in the $445s",
           "sourceUrl": "https://www.drhorton.com/florida/lake-county/mount-dora/lakes-of-mount-dora/floor-plans/a4db",
           "beds": 4,
           "baths": "2",
@@ -8531,7 +8511,7 @@
         {
           "slug": "e501",
           "name": "Denham",
-          "startingLabel": "Starting in the $511s",
+          "startingLabel": "Starting in the $491s",
           "sourceUrl": "https://www.drhorton.com/florida/lake-county/mount-dora/lakes-of-mount-dora/floor-plans/e501",
           "beds": 3,
           "baths": "3",
@@ -8546,7 +8526,7 @@
         {
           "slug": "a3db",
           "name": "Desmond",
-          "startingLabel": "Starting in the $391s",
+          "startingLabel": "Starting in the $371s",
           "sourceUrl": "https://www.drhorton.com/florida/lake-county/mount-dora/lakes-of-mount-dora/floor-plans/a3db",
           "beds": 3,
           "baths": "2",
@@ -8561,7 +8541,7 @@
         {
           "slug": "a3jb",
           "name": "Jennings",
-          "startingLabel": "Starting in the $386s",
+          "startingLabel": "Starting in the $366s",
           "sourceUrl": "https://www.drhorton.com/florida/lake-county/mount-dora/lakes-of-mount-dora/floor-plans/a3jb",
           "beds": 3,
           "baths": "2",
@@ -8576,7 +8556,7 @@
         {
           "slug": "5emb",
           "name": "Madison",
-          "startingLabel": "Starting in the $491s",
+          "startingLabel": "Starting in the $471s",
           "sourceUrl": "https://www.drhorton.com/florida/lake-county/mount-dora/lakes-of-mount-dora/floor-plans/5emb",
           "beds": 4,
           "baths": "3",
@@ -8591,7 +8571,7 @@
         {
           "slug": "f301",
           "name": "Milton",
-          "startingLabel": "Starting in the $388s",
+          "startingLabel": "Starting in the $368s",
           "sourceUrl": "https://www.drhorton.com/florida/lake-county/mount-dora/lakes-of-mount-dora/floor-plans/f301",
           "beds": 3,
           "baths": "2",
@@ -8602,7 +8582,7 @@
         {
           "slug": "2107",
           "name": "Robinson II",
-          "startingLabel": "Starting in the $475s",
+          "startingLabel": "Starting in the $455s",
           "sourceUrl": "https://www.drhorton.com/florida/lake-county/mount-dora/lakes-of-mount-dora/floor-plans/2107",
           "beds": 4,
           "baths": "3",
@@ -9510,7 +9490,7 @@
       "slug": "nona-west",
       "name": "Nona West",
       "address": "14348 Canvas Street, Orlando, FL 32824",
-      "availableCount": 3,
+      "availableCount": 2,
       "lowestPrice": 402990,
       "highestPrice": 402990,
       "beds": [
@@ -9551,24 +9531,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38118-nona-west-th/381180000-nona-west-th/1673/0039-3582-chroma-street/1_1_glenstoneexterior_1.jpg?iar=1&sc=1&thn=1&w=425&rev=b963de9204bf4d3ab175f29d54ccde91&hash=47A3A5150BE52494301D261AE5731971",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38118-nona-west-th/381180000-nona-west-th/1673/0039-3582-chroma-street/1_1_glenstoneexterior_1.jpg?iar=1&sc=1&thn=1&w=425&rev=b963de9204bf4d3ab175f29d54ccde91&hash=47A3A5150BE52494301D261AE5731971"
-          ]
-        },
-        {
-          "lot": "38",
-          "address": "3588 Chroma Street",
-          "plan": "",
-          "price": 402990,
-          "priceLabel": "$402,990",
-          "beds": 3,
-          "homeSlug": "3588-chroma-street",
-          "sourceUrl": "https://www.drhorton.com/florida/orange-county/orlando/nona-west/qmis/3588-chroma-street",
-          "baths": "2.5",
-          "sqft": "1,673",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38118-nona-west-th/381180000-nona-west-th/1673/0038-3588-chroma-street/1_1_glen_exterior2.jpg?iar=1&sc=1&thn=1&w=425&rev=dca89e7535a8467e9eb50fb02662989d&hash=F53A3F5484C20696E12280699E9498F9",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38118-nona-west-th/381180000-nona-west-th/1673/0038-3588-chroma-street/1_1_glen_exterior2.jpg?iar=1&sc=1&thn=1&w=425&rev=dca89e7535a8467e9eb50fb02662989d&hash=F53A3F5484C20696E12280699E9498F9"
           ]
         }
       ],
@@ -10357,13 +10319,12 @@
       "slug": "preston-cove",
       "name": "Preston Cove",
       "address": "288 Conway Ave, Saint Cloud, FL 34771",
-      "availableCount": 8,
+      "availableCount": 5,
       "lowestPrice": 329990,
-      "highestPrice": 450000,
+      "highestPrice": 443490,
       "beds": [
         3,
-        4,
-        5
+        4
       ],
       "lots": [
         {
@@ -10421,24 +10382,6 @@
           ]
         },
         {
-          "lot": "470",
-          "address": "5768 Springer St",
-          "plan": "",
-          "price": 414990,
-          "priceLabel": "$414,990",
-          "beds": 4,
-          "homeSlug": "5768-springer-st",
-          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/saint-cloud/preston-cove/qmis/5768-springer-st",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385150000-preston-cove-50s/4ebb/0087-5768-springer-st/1_1_caliexterior-elevationc.jpg?iar=1&sc=1&thn=1&w=425&rev=854b69bae28141b5b09fb8a6e8e680a8&hash=16E8D2C0C8285DFBE6B0525DE0AF2F88",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385150000-preston-cove-50s/4ebb/0087-5768-springer-st/1_1_caliexterior-elevationc.jpg?iar=1&sc=1&thn=1&w=425&rev=854b69bae28141b5b09fb8a6e8e680a8&hash=16E8D2C0C8285DFBE6B0525DE0AF2F88"
-          ]
-        },
-        {
           "lot": "584",
           "address": "5782 Banks Pl",
           "plan": "",
@@ -10472,42 +10415,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385160000-preston-cove-70s/5emb/0022-5788-banks-pl/1_1_madisonexterior_elevationg.jpg?iar=1&sc=1&thn=1&w=425&rev=38085aed592546918083bdeced4a3550&hash=84B41F307E46AC18B615E4A3E16D0B55",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385160000-preston-cove-70s/5emb/0022-5788-banks-pl/1_1_madisonexterior_elevationg.jpg?iar=1&sc=1&thn=1&w=425&rev=38085aed592546918083bdeced4a3550&hash=84B41F307E46AC18B615E4A3E16D0B55"
-          ]
-        },
-        {
-          "lot": "436",
-          "address": "5795 Fine Sand Ln",
-          "plan": "",
-          "price": 450000,
-          "priceLabel": "$450,000",
-          "beds": 5,
-          "homeSlug": "5795-fine-sand-ln",
-          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/saint-cloud/preston-cove/qmis/5795-fine-sand-ln",
-          "baths": "3",
-          "sqft": "2,490",
-          "story": "1",
-          "garage": "3",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385160000-preston-cove-70s/e502/0028-5795-fine-sand-ln/covington_ele_g_3car_cs10.jpg?iar=1&sc=1&thn=1&w=425&rev=178c7b4da9e347778b1218a1cb44fdd8&hash=0EB583493A43BF48B77C8282B166FFB7",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385160000-preston-cove-70s/e502/0028-5795-fine-sand-ln/covington_ele_g_3car_cs10.jpg?iar=1&sc=1&thn=1&w=425&rev=178c7b4da9e347778b1218a1cb44fdd8&hash=0EB583493A43BF48B77C8282B166FFB7"
-          ]
-        },
-        {
-          "lot": "458",
-          "address": "842 Preston Cove Dr",
-          "plan": "",
-          "price": 429990,
-          "priceLabel": "$429,990",
-          "beds": 5,
-          "homeSlug": "842-preston-cove-dr",
-          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/saint-cloud/preston-cove/qmis/842-preston-cove-dr",
-          "baths": "3",
-          "sqft": "2,077",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385150000-preston-cove-50s/e402/0077-842-preston-cove-dr/1_1_lakeside_h.jpg?iar=1&sc=1&thn=1&w=425&rev=b4356798fdfd407496ed703c606aeff0&hash=65B9132E6855CEF799875BF5C869D72D",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385150000-preston-cove-50s/e402/0077-842-preston-cove-dr/1_1_lakeside_h.jpg?iar=1&sc=1&thn=1&w=425&rev=b4356798fdfd407496ed703c606aeff0&hash=65B9132E6855CEF799875BF5C869D72D"
           ]
         }
       ],
@@ -12165,7 +12072,7 @@
           "priceLabel": "$222,990",
           "beds": 3,
           "homeSlug": "8333-gower-trail",
-          "sourceUrl": "",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/wildwood/twisted-oaks/qmis/8333-gower-trail",
           "baths": "2.5",
           "sqft": "1,464",
           "story": "2",
