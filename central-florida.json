@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-15T11:09:11.097Z",
+  "updatedAt": "2026-12-16T06:55:12.755Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-15T11:09:11.097Z",
-  "photoCount": 385,
+  "publicUpdatedAt": "2026-12-16T06:55:12.755Z",
+  "photoCount": 386,
   "communities": [
     {
       "slug": "annabelle-estates",
@@ -219,8 +219,8 @@
       "name": "Annabelle Estates Townhomes",
       "address": "4602 Linda Drive, Lake Wales, FL 33859",
       "availableCount": 4,
-      "lowestPrice": 214990,
-      "highestPrice": 219990,
+      "lowestPrice": 205990,
+      "highestPrice": 215990,
       "beds": [
         3
       ],
@@ -229,8 +229,8 @@
           "lot": "92",
           "address": "4714 Tony Street",
           "plan": "",
-          "price": 214990,
-          "priceLabel": "$214,990",
+          "price": 205990,
+          "priceLabel": "$205,990",
           "beds": 3,
           "homeSlug": "4714-tony-street",
           "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates-townhomes/qmis/4714-tony-street",
@@ -241,16 +241,14 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38979-annabelle-estates/389780000-annabelle-estates-th/t20b/0016-4714-tony-street/annabelle_th_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=81326230c61f466ab1f97f2dca2f0876&hash=048165BA46E94EF3AB8F1CB3F582A15B",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38979-annabelle-estates/389780000-annabelle-estates-th/t20b/0016-4714-tony-street/annabelle_th_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=81326230c61f466ab1f97f2dca2f0876&hash=048165BA46E94EF3AB8F1CB3F582A15B"
-          ],
-          "incentive": 29000,
-          "incentiveLabel": "(29,000)"
+          ]
         },
         {
           "lot": "89",
           "address": "4702 Tony Street",
           "plan": "",
-          "price": 219990,
-          "priceLabel": "$219,990",
+          "price": 215990,
+          "priceLabel": "$215,990",
           "beds": 3,
           "homeSlug": "4702-tony-street",
           "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates-townhomes/qmis/4702-tony-street",
@@ -267,8 +265,8 @@
           "lot": "91",
           "address": "4710 Tony Street",
           "plan": "",
-          "price": 214990,
-          "priceLabel": "$214,990",
+          "price": 205990,
+          "priceLabel": "$205,990",
           "beds": 3,
           "homeSlug": "4710-tony-street",
           "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates-townhomes/qmis/4710-tony-street",
@@ -285,8 +283,8 @@
           "lot": "95",
           "address": "4715 Tony Street",
           "plan": "",
-          "price": 214990,
-          "priceLabel": "$214,990",
+          "price": 205990,
+          "priceLabel": "$205,990",
           "beds": 3,
           "homeSlug": "4715-tony-street",
           "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates-townhomes/qmis/4715-tony-street",
@@ -304,7 +302,7 @@
         {
           "slug": "t20a",
           "name": "Pearson",
-          "startingLabel": "Starting in the $248s",
+          "startingLabel": "Starting in the $210s",
           "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates-townhomes/floor-plans/t20a",
           "beds": 3,
           "baths": "2.5",
@@ -319,7 +317,7 @@
         {
           "slug": "t20b",
           "name": "Pearson",
-          "startingLabel": "Starting in the $238s",
+          "startingLabel": "Starting in the $200s",
           "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates-townhomes/floor-plans/t20b",
           "beds": 3,
           "baths": "2.5",
@@ -661,8 +659,8 @@
           "lot": "514",
           "address": "24246 NW 13Th Blvd",
           "plan": "",
-          "price": 337990,
-          "priceLabel": "$337,990",
+          "price": 333990,
+          "priceLabel": "$333,990",
           "beds": 4,
           "homeSlug": "24246-nw-13th-blvd",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/newberry/avalon-woods/qmis/24246-nw-13th-blvd",
@@ -697,8 +695,8 @@
           "lot": "516",
           "address": "24274 NW 13Th Blvd",
           "plan": "",
-          "price": 337990,
-          "priceLabel": "$337,990",
+          "price": 333990,
+          "priceLabel": "$333,990",
           "beds": 4,
           "homeSlug": "24274-nw-13th-blvd",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/newberry/avalon-woods/qmis/24274-nw-13th-blvd",
@@ -1491,8 +1489,8 @@
           "lot": "10",
           "address": "17359 NW 172nd Avenue",
           "plan": "",
-          "price": 355990,
-          "priceLabel": "$355,990",
+          "price": 349990,
+          "priceLabel": "$349,990",
           "beds": 5,
           "homeSlug": "17359-nw-172nd-avenue",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/alachua/briarwood/qmis/17359-nw-172nd-avenue",
@@ -3098,10 +3096,11 @@
       "slug": "crosswinds",
       "name": "Crosswinds",
       "address": "3614 Roden Road, Haines City, FL 33844",
-      "availableCount": 4,
-      "lowestPrice": 347490,
+      "availableCount": 6,
+      "lowestPrice": 323990,
       "highestPrice": 398490,
       "beds": [
+        3,
         4,
         5
       ],
@@ -3122,6 +3121,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38933-crosswinds/389350000-crosswinds-sf-50s/4ehb/0095-2459-aveeno-avenue/cropped_0006_hayden_exterior_g.jpg?iar=1&sc=1&thn=1&w=425&rev=d451d3137bc54afd940c9e9fdda7b61e&hash=401D1871757FF35820E544955712ACDA",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38933-crosswinds/389350000-crosswinds-sf-50s/4ehb/0095-2459-aveeno-avenue/cropped_0006_hayden_exterior_g.jpg?iar=1&sc=1&thn=1&w=425&rev=d451d3137bc54afd940c9e9fdda7b61e&hash=401D1871757FF35820E544955712ACDA"
+          ]
+        },
+        {
+          "lot": "545",
+          "address": "2474 Aveeno Avenue",
+          "plan": "",
+          "price": 352990,
+          "priceLabel": "$352,990",
+          "beds": 4,
+          "homeSlug": "2474-aveeno-avenue",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/haines-city/crosswinds/qmis/2474-aveeno-avenue",
+          "baths": "2",
+          "sqft": "1,828",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38933-crosswinds/389350000-crosswinds-sf-50s/4ebb/0074-2474-aveeno-avenue/cropped_0002_cali_ele_m_cs4.jpg?iar=1&sc=1&thn=1&w=425&rev=cd20da47f74841f29bab5b6d75a21ebe&hash=A1F1F90FA9229B0C8D7A1A102A7B833F",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38933-crosswinds/389350000-crosswinds-sf-50s/4ebb/0074-2474-aveeno-avenue/cropped_0002_cali_ele_m_cs4.jpg?iar=1&sc=1&thn=1&w=425&rev=cd20da47f74841f29bab5b6d75a21ebe&hash=A1F1F90FA9229B0C8D7A1A102A7B833F"
           ]
         },
         {
@@ -3176,6 +3193,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38933-crosswinds/389330000-crosswinds-sf-40s/3efb/0058-4925-katrina-drive/robie_h_stone.jpg?iar=1&sc=1&thn=1&w=425&rev=ade65521d6234203a0e66292fffd3a8d&hash=64B8951BC50544895F2DA7990BA8C32E",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38933-crosswinds/389330000-crosswinds-sf-40s/3efb/0058-4925-katrina-drive/robie_h_stone.jpg?iar=1&sc=1&thn=1&w=425&rev=ade65521d6234203a0e66292fffd3a8d&hash=64B8951BC50544895F2DA7990BA8C32E"
+          ]
+        },
+        {
+          "lot": "250",
+          "address": "4973 Katrina Drive",
+          "plan": "",
+          "price": 323990,
+          "priceLabel": "$323,990",
+          "beds": 3,
+          "homeSlug": "4973-katrina-drive",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/haines-city/crosswinds/qmis/4973-katrina-drive",
+          "baths": "2",
+          "sqft": "1,672",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38933-crosswinds/389350000-crosswinds-sf-50s/4eab/0005-4973-katrina-drive/aria_c_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=fb25c7c25eb1483f827df683709345a0&hash=CFBC94AB76136F96A3649C1EAC08FABD",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38933-crosswinds/389350000-crosswinds-sf-50s/4eab/0005-4973-katrina-drive/aria_c_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=fb25c7c25eb1483f827df683709345a0&hash=CFBC94AB76136F96A3649C1EAC08FABD"
           ]
         }
       ],
@@ -3949,7 +3984,7 @@
       "name": "Farm at Varrea",
       "address": "3506 Auburn Arbor Court, Plant City, FL 33565",
       "availableCount": 27,
-      "lowestPrice": 295000,
+      "lowestPrice": 290000,
       "highestPrice": 490000,
       "beds": [
         3,
@@ -3961,8 +3996,8 @@
           "lot": "350",
           "address": "4611 Hidden Farm Drive",
           "plan": "",
-          "price": 295000,
-          "priceLabel": "$295,000",
+          "price": 290000,
+          "priceLabel": "$290,000",
           "beds": 3,
           "homeSlug": "4611-hidden-farm-drive",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/qmis/4611-hidden-farm-drive",
@@ -4001,8 +4036,8 @@
           "lot": "207",
           "address": "4618 Hidden Farm Drive",
           "plan": "",
-          "price": 300000,
-          "priceLabel": "$300,000",
+          "price": 295000,
+          "priceLabel": "$295,000",
           "beds": 3,
           "homeSlug": "4618-hidden-farm-drive",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/qmis/4618-hidden-farm-drive",
@@ -4019,8 +4054,8 @@
           "lot": "210",
           "address": "4624 Hidden Farm Drive",
           "plan": "",
-          "price": 320000,
-          "priceLabel": "$320,000",
+          "price": 315000,
+          "priceLabel": "$315,000",
           "beds": 3,
           "homeSlug": "4624-hidden-farm-drive",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/qmis/4624-hidden-farm-drive",
@@ -4037,8 +4072,8 @@
           "lot": "345",
           "address": "4774 Shady Bluff Lp",
           "plan": "",
-          "price": 320000,
-          "priceLabel": "$320,000",
+          "price": 315000,
+          "priceLabel": "$315,000",
           "beds": 3,
           "homeSlug": "4774-shady-bluff-loop",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/qmis/4774-shady-bluff-loop",
@@ -4145,8 +4180,8 @@
           "lot": "206",
           "address": "4616 Hidden Farm Drive",
           "plan": "",
-          "price": 365000,
-          "priceLabel": "$365,000",
+          "price": 360000,
+          "priceLabel": "$360,000",
           "beds": 4,
           "homeSlug": "4616-hidden-farm-drive",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/qmis/4616-hidden-farm-drive",
@@ -4163,8 +4198,8 @@
           "lot": "208",
           "address": "4620 Hidden Farm Drive",
           "plan": "",
-          "price": 350000,
-          "priceLabel": "$350,000",
+          "price": 345000,
+          "priceLabel": "$345,000",
           "beds": 4,
           "homeSlug": "4620-hidden-farm-drive",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/qmis/4620-hidden-farm-drive",
@@ -4181,8 +4216,8 @@
           "lot": "346",
           "address": "4776 Shady Bluff Lp",
           "plan": "",
-          "price": 375000,
-          "priceLabel": "$375,000",
+          "price": 370000,
+          "priceLabel": "$370,000",
           "beds": 4,
           "homeSlug": "4776-shady-bluff-loop",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/qmis/4776-shady-bluff-loop",
@@ -4199,8 +4234,8 @@
           "lot": "209",
           "address": "4622 Hidden Farm Drive",
           "plan": "",
-          "price": 370000,
-          "priceLabel": "$370,000",
+          "price": 365000,
+          "priceLabel": "$365,000",
           "beds": 5,
           "homeSlug": "4622-hidden-farm-drive",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/qmis/4622-hidden-farm-drive",
@@ -4452,7 +4487,7 @@
         {
           "slug": "e302",
           "name": "Allex II",
-          "startingLabel": "Starting in the $316s",
+          "startingLabel": "Starting in the $311s",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/floor-plans/e302",
           "beds": 3,
           "baths": "2",
@@ -4512,7 +4547,7 @@
         {
           "slug": "v30a",
           "name": "Carrington",
-          "startingLabel": "Starting in the $310s",
+          "startingLabel": "Starting in the $305s",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/floor-plans/v30a",
           "beds": 2,
           "baths": "2",
@@ -4542,7 +4577,7 @@
         {
           "slug": "e303",
           "name": "Elston II",
-          "startingLabel": "Starting in the $369s",
+          "startingLabel": "Starting in the $364s",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/floor-plans/e303",
           "beds": 4,
           "baths": "2.5",
@@ -4662,7 +4697,7 @@
         {
           "slug": "e304",
           "name": "Robie II",
-          "startingLabel": "Starting in the $376s",
+          "startingLabel": "Starting in the $371s",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/floor-plans/e304",
           "beds": 5,
           "baths": "3",
@@ -4677,7 +4712,7 @@
         {
           "slug": "3efb",
           "name": "Robie Modern",
-          "startingLabel": "Starting in the $381s",
+          "startingLabel": "Starting in the $376s",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/floor-plans/3efb",
           "beds": 5,
           "baths": "3",
@@ -4704,7 +4739,7 @@
         {
           "slug": "1512",
           "name": "Parker",
-          "startingLabel": "Starting in the $276s",
+          "startingLabel": "Starting in the $271s",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea-townhomes/floor-plans/1512",
           "beds": 3,
           "baths": "2.5",
@@ -4719,7 +4754,7 @@
         {
           "slug": "1464",
           "name": "Preston",
-          "startingLabel": "Starting in the $258s",
+          "startingLabel": "Starting in the $253s",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea-townhomes/floor-plans/1464",
           "beds": 3,
           "baths": "2.5",
@@ -4871,8 +4906,8 @@
       "name": "Fletcher Trace",
       "address": "11163 NW 167th Terrace, Alachua, FL 32615",
       "availableCount": 16,
-      "lowestPrice": 229990,
-      "highestPrice": 339990,
+      "lowestPrice": 225990,
+      "highestPrice": 335990,
       "beds": [
         3,
         4,
@@ -4937,8 +4972,8 @@
           "lot": "56",
           "address": "11259 NW 167th TER",
           "plan": "",
-          "price": 234990,
-          "priceLabel": "$234,990",
+          "price": 225990,
+          "priceLabel": "$225,990",
           "beds": 3,
           "homeSlug": "11259-nw-167th-ter",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/alachua/fletcher-trace/qmis/11259-nw-167th-ter",
@@ -4955,8 +4990,8 @@
           "lot": "57",
           "address": "11263 NW 167th TER",
           "plan": "",
-          "price": 234990,
-          "priceLabel": "$234,990",
+          "price": 225990,
+          "priceLabel": "$225,990",
           "beds": 3,
           "homeSlug": "11263-nw-167th-ter",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/alachua/fletcher-trace/qmis/11263-nw-167th-ter",
@@ -4973,8 +5008,8 @@
           "lot": "58",
           "address": "11267 NW 167th TER",
           "plan": "",
-          "price": 234990,
-          "priceLabel": "$234,990",
+          "price": 225990,
+          "priceLabel": "$225,990",
           "beds": 3,
           "homeSlug": "11267-nw-167th-ter",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/alachua/fletcher-trace/qmis/11267-nw-167th-ter",
@@ -5153,8 +5188,8 @@
           "lot": "17",
           "address": "16659 NW 110th CT",
           "plan": "",
-          "price": 339990,
-          "priceLabel": "$339,990",
+          "price": 335990,
+          "priceLabel": "$335,990",
           "beds": 5,
           "homeSlug": "16664-nw-110th-ct",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/alachua/fletcher-trace/qmis/16664-nw-110th-ct",
@@ -7376,8 +7411,8 @@
           "lot": "36",
           "address": "1117 Arrowhead Vine Ct",
           "plan": "",
-          "price": 330000,
-          "priceLabel": "$330,000",
+          "price": 345000,
+          "priceLabel": "$345,000",
           "beds": 4,
           "homeSlug": "1117-arrowhead-vine-ct",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/holloway-landing/qmis/1117-arrowhead-vine-ct",
@@ -8586,7 +8621,7 @@
       "name": "Lecanto Preserve",
       "address": "3531 W Falcon Path Lane, Lecanto, FL 34461",
       "availableCount": 7,
-      "lowestPrice": 265445,
+      "lowestPrice": 263990,
       "highestPrice": 312445,
       "beds": [
         3,
@@ -8690,8 +8725,8 @@
           "lot": "5",
           "address": "3562 W Deer Path Ln",
           "plan": "",
-          "price": 265445,
-          "priceLabel": "$265,445",
+          "price": 263990,
+          "priceLabel": "$263,990",
           "beds": 3,
           "homeSlug": "3562-w-deer-path-ln",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/lecanto/lecanto-preserve/qmis/3562-w-deer-path-ln",
@@ -9575,8 +9610,8 @@
       "name": "Oaks Preserve",
       "address": "5131 SW 51st Road, Gainesville, FL 32608",
       "availableCount": 6,
-      "lowestPrice": 376990,
-      "highestPrice": 477990,
+      "lowestPrice": 375990,
+      "highestPrice": 474990,
       "beds": [
         3,
         4,
@@ -9587,8 +9622,8 @@
           "lot": "263",
           "address": "5465 SW 54th Road",
           "plan": "",
-          "price": 377990,
-          "priceLabel": "$377,990",
+          "price": 375990,
+          "priceLabel": "$375,990",
           "beds": 4,
           "homeSlug": "5465-sw-54th-road",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/gainesville/oaks-preserve/qmis/5465-sw-54th-road",
@@ -9600,8 +9635,8 @@
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34783-oaks-preserve/974710000-oaks-preserve-50s-exp/4ebb/0059-5465-sw-54th-road/1fl_west-florida_drhorton_express-series_cali_ks.jpg?iar=1&sc=1&thn=1&w=425&rev=4ef47efb767c4da3b8f9ac8841e6bbaf&hash=2070B6FDCA1197207E1B296BE0C5C083"
           ],
-          "incentive": 8080,
-          "incentiveLabel": "(8,080)"
+          "incentive": 10080,
+          "incentiveLabel": "(10,080)"
         },
         {
           "lot": "261",
@@ -9625,8 +9660,8 @@
           "lot": "257",
           "address": "5388 SW 52nd Court",
           "plan": "",
-          "price": 477990,
-          "priceLabel": "$477,990",
+          "price": 474990,
+          "priceLabel": "$474,990",
           "beds": 4,
           "homeSlug": "5388-sw-52nd-court",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/gainesville/oaks-preserve/qmis/5388-sw-52nd-court",
@@ -10904,7 +10939,7 @@
       "name": "Sunset Hills",
       "address": "9806 SE 161st Lane Road, Summerfield, FL 34491",
       "availableCount": 2,
-      "lowestPrice": 269990,
+      "lowestPrice": 267990,
       "highestPrice": 347070,
       "beds": [
         4,
@@ -10933,8 +10968,8 @@
           "lot": "92",
           "address": "15982 SE 101st Circle",
           "plan": "",
-          "price": 269990,
-          "priceLabel": "$269,990",
+          "price": 267990,
+          "priceLabel": "$267,990",
           "beds": 4,
           "homeSlug": "15982-se-101st-circle",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/summerfield/sunset-hills/qmis/15982-se-101st-circle",
@@ -11867,7 +11902,7 @@
       "name": "Triumph South",
       "address": "8443 Clearway Drive, Wildwood, FL 34785",
       "availableCount": 5,
-      "lowestPrice": 283990,
+      "lowestPrice": 279990,
       "highestPrice": 307990,
       "beds": [
         3,
@@ -11879,8 +11914,8 @@
           "lot": "161",
           "address": "8391 Clearway Drive",
           "plan": "",
-          "price": 283990,
-          "priceLabel": "$283,990",
+          "price": 279990,
+          "priceLabel": "$279,990",
           "beds": 3,
           "homeSlug": "8391-clearway-drive",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/wildwood/triumph/qmis/8391-clearway-drive",
@@ -11892,8 +11927,8 @@
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34748-triumph-south/974860000-triumph-south-ph-2/4eab/0033-8391-clearway-drive/aria-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=580dad92a028491494af8231967c7919&hash=1AACB069E4676F856F69848F79C37C37"
           ],
-          "incentive": 10080,
-          "incentiveLabel": "(10,080)"
+          "incentive": 14080,
+          "incentiveLabel": "(14,080)"
         },
         {
           "lot": "143",
@@ -12034,8 +12069,8 @@
           "lot": "314",
           "address": "8717 Barragan Drive",
           "plan": "",
-          "price": 285990,
-          "priceLabel": "$285,990",
+          "price": 282990,
+          "priceLabel": "$282,990",
           "beds": 3,
           "homeSlug": "8717-barragan-drive",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/wildwood/twisted-oaks/qmis/8717-barragan-drive",
@@ -12047,8 +12082,8 @@
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974590000-twisted-oaks-sumter-50s-exp/4eab/0083-8717-barragan-drive/aria-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=6c1ce96d3c314178992a3e1d97dbacdd&hash=B9B511A86520A3FD77EF49A23770492F"
           ],
-          "incentive": 14255,
-          "incentiveLabel": "(14,255)"
+          "incentive": 17255,
+          "incentiveLabel": "(17,255)"
         },
         {
           "lot": "113",
@@ -12130,7 +12165,7 @@
           "priceLabel": "$222,990",
           "beds": 3,
           "homeSlug": "8333-gower-trail",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/wildwood/twisted-oaks/qmis/8333-gower-trail",
+          "sourceUrl": "",
           "baths": "2.5",
           "sqft": "1,464",
           "story": "2",
@@ -12198,8 +12233,8 @@
           "lot": "112",
           "address": "8272 Gower Trail",
           "plan": "",
-          "price": 235990,
-          "priceLabel": "$235,990",
+          "price": 229990,
+          "priceLabel": "$229,990",
           "beds": 3,
           "homeSlug": "8272-gower-trail",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/wildwood/twisted-oaks/qmis/8272-gower-trail",
@@ -12216,8 +12251,8 @@
           "lot": "116",
           "address": "8286 Gower Trail",
           "plan": "",
-          "price": 235990,
-          "priceLabel": "$235,990",
+          "price": 229990,
+          "priceLabel": "$229,990",
           "beds": 3,
           "homeSlug": "8286-gower-trail",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/wildwood/twisted-oaks/qmis/8286-gower-trail",
@@ -12339,6 +12374,24 @@
           ]
         },
         {
+          "lot": "168",
+          "address": "3014 Canopy Oak Blvd",
+          "plan": "",
+          "price": 309990,
+          "priceLabel": "$309,990",
+          "beds": 3,
+          "homeSlug": "3014-canopy-oak-blvd",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/wildwood/twisted-oaks/qmis/3014-canopy-oak-blvd",
+          "baths": "2",
+          "sqft": "1,844",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974580000-twisted-oaks-sumter-50s-fre/1844/0025-3014-canopy-oak-blvd/wcfl_laurel_ii-d-2_car_sch-9-elev.jpg?iar=1&sc=1&thn=1&w=425&rev=fe0873b1bfed4cffa6eab1abb40269b0&hash=D74688595F15A1E487E9FEAA2D0B7A2D",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974580000-twisted-oaks-sumter-50s-fre/1844/0025-3014-canopy-oak-blvd/wcfl_laurel_ii-d-2_car_sch-9-elev.jpg?iar=1&sc=1&thn=1&w=425&rev=fe0873b1bfed4cffa6eab1abb40269b0&hash=D74688595F15A1E487E9FEAA2D0B7A2D"
+          ]
+        },
+        {
           "lot": "269",
           "address": "8712 Barragan Drive",
           "plan": "",
@@ -12372,24 +12425,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974580000-twisted-oaks-50s-tradition/a4cb/0042-3023-canopy-oak-blvd/clifton-elevation-b-stone-cs10-alt.jpg?iar=1&sc=1&thn=1&w=425&rev=ad4d8979956042fb8348f989eb14dfbd&hash=A6D4E5CCAB0EBBDB36B42C2646C3767A",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974580000-twisted-oaks-50s-tradition/a4cb/0042-3023-canopy-oak-blvd/clifton-elevation-b-stone-cs10-alt.jpg?iar=1&sc=1&thn=1&w=425&rev=ad4d8979956042fb8348f989eb14dfbd&hash=A6D4E5CCAB0EBBDB36B42C2646C3767A"
-          ]
-        },
-        {
-          "lot": "168",
-          "address": "3014 Canopy Oak Blvd",
-          "plan": "",
-          "price": 313990,
-          "priceLabel": "$313,990",
-          "beds": 3,
-          "homeSlug": "3014-canopy-oak-blvd",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/wildwood/twisted-oaks/qmis/3014-canopy-oak-blvd",
-          "baths": "2",
-          "sqft": "1,844",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974580000-twisted-oaks-sumter-50s-fre/1844/0025-3014-canopy-oak-blvd/wcfl_laurel_ii-d-2_car_sch-9-elev.jpg?iar=1&sc=1&thn=1&w=425&rev=fe0873b1bfed4cffa6eab1abb40269b0&hash=D74688595F15A1E487E9FEAA2D0B7A2D",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974580000-twisted-oaks-sumter-50s-fre/1844/0025-3014-canopy-oak-blvd/wcfl_laurel_ii-d-2_car_sch-9-elev.jpg?iar=1&sc=1&thn=1&w=425&rev=fe0873b1bfed4cffa6eab1abb40269b0&hash=D74688595F15A1E487E9FEAA2D0B7A2D"
           ]
         },
         {
@@ -12816,7 +12851,7 @@
       "slug": "villamar",
       "name": "Villamar",
       "address": "5515 Taverna Loop, Winter Haven, FL 33884",
-      "availableCount": 4,
+      "availableCount": 3,
       "lowestPrice": 278990,
       "highestPrice": 335490,
       "beds": [
@@ -12860,24 +12895,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38888-villamar/389730000-villamar-40s---ph7--8/e303/0164-5565-taverna-loop/elston_ii_g_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=73e671b82aa84b13a61e59ac867e4b3e&hash=E75EFF0E8CDDBA8E9F5C09EF8C721115",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38888-villamar/389730000-villamar-40s---ph7--8/e303/0164-5565-taverna-loop/elston_ii_g_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=73e671b82aa84b13a61e59ac867e4b3e&hash=E75EFF0E8CDDBA8E9F5C09EF8C721115"
-          ]
-        },
-        {
-          "lot": "344",
-          "address": "6059 Navona Way",
-          "plan": "",
-          "price": 317990,
-          "priceLabel": "$317,990",
-          "beds": 4,
-          "homeSlug": "6059-navona-way",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/villamar/qmis/6059-navona-way",
-          "baths": "2.5",
-          "sqft": "1,866",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38888-villamar/389730000-villamar-40s---ph7--8/e315/0090-6059-navona-way/crestview_c.jpg?iar=1&sc=1&thn=1&w=425&rev=b49d733c0dab4b9c8a3e63f901cad9e2&hash=371670DC7370603DB36413ECDAA9F093",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38888-villamar/389730000-villamar-40s---ph7--8/e315/0090-6059-navona-way/crestview_c.jpg?iar=1&sc=1&thn=1&w=425&rev=b49d733c0dab4b9c8a3e63f901cad9e2&hash=371670DC7370603DB36413ECDAA9F093"
           ]
         },
         {
