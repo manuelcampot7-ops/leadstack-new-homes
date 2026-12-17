@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T21:58:57.126Z",
+  "updatedAt": "2026-12-17T18:45:43.819Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-16T21:58:57.126Z",
+  "publicUpdatedAt": "2026-12-17T18:45:43.819Z",
   "photoCount": 75,
   "communities": [
     {
@@ -1430,24 +1430,24 @@
       ],
       "lots": [
         {
-          "lot": "10",
-          "address": "8943 SW 46Th Avenue",
-          "plan": "Cali",
-          "price": 299990,
-          "priceLabel": "$299,990",
-          "beds": 4,
-          "homeSlug": "8943-sw-46th-avenue",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-crossings-south/qmis/8943-sw-46th-avenue",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
+          "lot": "9",
+          "address": "8935 SW 46Th Avenue",
+          "plan": "",
+          "price": 337990,
+          "priceLabel": "$337,990",
+          "beds": 5,
+          "homeSlug": "8935-sw-46th-avenue",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-crossings-south/qmis/8935-sw-46th-avenue",
+          "baths": "3",
+          "sqft": "2,605",
+          "story": "2",
           "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/974410000-ocala-crossings-50-exp/4ebb/0225-8943-sw-46th-avenue/cali-c-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=f4c02ec61c0740c3bb553019b18f5a48&hash=54C808D7528AF5F3B6B6D4972B3B0431",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/974410000-ocala-crossings-50-exp/4ehb/0224-8935-sw-46th-avenue/hayden-j-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=7b88ceddae674d8f9a62c79f67aa0af8&hash=CBDA62025E3DC8056751925767ED6D3B",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/974410000-ocala-crossings-50-exp/4ebb/0225-8943-sw-46th-avenue/cali-c-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=f4c02ec61c0740c3bb553019b18f5a48&hash=54C808D7528AF5F3B6B6D4972B3B0431"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/974410000-ocala-crossings-50-exp/4ehb/0224-8935-sw-46th-avenue/hayden-j-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=7b88ceddae674d8f9a62c79f67aa0af8&hash=CBDA62025E3DC8056751925767ED6D3B"
           ],
-          "incentive": 13080,
-          "incentiveLabel": "(13,080)"
+          "incentive": 5080,
+          "incentiveLabel": "(5,080)"
         },
         {
           "lot": "8",
@@ -1468,21 +1468,21 @@
           ]
         },
         {
-          "lot": "9",
-          "address": "8935 SW 46Th Avenue",
-          "plan": "",
-          "price": 337990,
-          "priceLabel": "$337,990",
-          "beds": 5,
-          "homeSlug": "8935-sw-46th-avenue",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-crossings-south/qmis/8935-sw-46th-avenue",
-          "baths": "3",
-          "sqft": "2,605",
-          "story": "2",
+          "lot": "10",
+          "address": "8943 SW 46Th Avenue",
+          "plan": "Cali",
+          "price": 299990,
+          "priceLabel": "$299,990",
+          "beds": 4,
+          "homeSlug": "8943-sw-46th-avenue",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-crossings-south/qmis/8943-sw-46th-avenue",
+          "baths": "2",
+          "sqft": "1,828",
+          "story": "1",
           "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/974410000-ocala-crossings-50-exp/4ehb/0224-8935-sw-46th-avenue/hayden-j-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=7b88ceddae674d8f9a62c79f67aa0af8&hash=CBDA62025E3DC8056751925767ED6D3B",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/974410000-ocala-crossings-50-exp/4ebb/0225-8943-sw-46th-avenue/cali-c-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=f4c02ec61c0740c3bb553019b18f5a48&hash=54C808D7528AF5F3B6B6D4972B3B0431",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/974410000-ocala-crossings-50-exp/4ehb/0224-8935-sw-46th-avenue/hayden-j-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=7b88ceddae674d8f9a62c79f67aa0af8&hash=CBDA62025E3DC8056751925767ED6D3B"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/974410000-ocala-crossings-50-exp/4ebb/0225-8943-sw-46th-avenue/cali-c-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=f4c02ec61c0740c3bb553019b18f5a48&hash=54C808D7528AF5F3B6B6D4972B3B0431"
           ]
         },
         {
