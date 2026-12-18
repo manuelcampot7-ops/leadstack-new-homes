@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-17T18:45:43.819Z",
+  "updatedAt": "2026-12-18T18:31:09.013Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-17T18:45:43.819Z",
-  "photoCount": 75,
+  "publicUpdatedAt": "2026-12-18T18:31:09.013Z",
+  "photoCount": 81,
   "communities": [
     {
       "slug": "autumn-glen",
@@ -452,10 +452,11 @@
       "slug": "emerson-pointe",
       "name": "Emerson Pointe",
       "address": "3428 NE 21st Court Road, Ocala, FL 34479",
-      "availableCount": 6,
-      "lowestPrice": 304990,
+      "availableCount": 7,
+      "lowestPrice": 264070,
       "highestPrice": 317990,
       "beds": [
+        3,
         4,
         5
       ],
@@ -496,6 +497,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34781-emerson-pointe/347810000-emerson-pointe-40s-exp/3eeb/0269-2070-ne-33rd-lane/elston-h-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=bbd14551844f4206ad8d7af14b52bee1&hash=8DC76CFCBC1AA0A21924D3C2EB220DE4",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34781-emerson-pointe/347810000-emerson-pointe-40s-exp/3eeb/0269-2070-ne-33rd-lane/elston-h-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=bbd14551844f4206ad8d7af14b52bee1&hash=8DC76CFCBC1AA0A21924D3C2EB220DE4"
+          ]
+        },
+        {
+          "lot": "69",
+          "address": "2083 NE 33rd Street",
+          "plan": "",
+          "price": 264070,
+          "priceLabel": "$264,070",
+          "beds": 3,
+          "homeSlug": "2083-ne-33rd-street",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/emerson-pointe/qmis/2083-ne-33rd-street",
+          "baths": "2",
+          "sqft": "1,504",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34781-emerson-pointe/347810000-emerson-pointe-40s-exp/3eab/0281-2083-ne-33rd-street/allex-d-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=f4d08ed24ccc4efd8d67461b194875a8&hash=B0DF66956D9C67DE67CF37E84B01F375",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34781-emerson-pointe/347810000-emerson-pointe-40s-exp/3eab/0281-2083-ne-33rd-street/allex-d-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=f4d08ed24ccc4efd8d67461b194875a8&hash=B0DF66956D9C67DE67CF37E84B01F375"
           ]
         },
         {
@@ -767,7 +786,7 @@
       "slug": "marion-oaks-spot-lots",
       "name": "Marion County Spot Lots",
       "address": "272 Marion Oaks Course, Ocala, FL 34473",
-      "availableCount": 6,
+      "availableCount": 8,
       "lowestPrice": 295990,
       "highestPrice": 331070,
       "beds": [
@@ -810,6 +829,24 @@
           "garage": "2"
         },
         {
+          "lot": "23",
+          "address": "13765 SW 32nd Terrace Rd",
+          "plan": "",
+          "price": 331070,
+          "priceLabel": "$331,070",
+          "beds": 4,
+          "homeSlug": "13765-sw-32nd-terrace-rd",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/marion-spot-lots/qmis/13765-sw-32nd-terrace-rd",
+          "baths": "2",
+          "sqft": "1,828",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0372-13765-sw-32nd-terrace-rd/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=c2cc69a2991543f28c833d43ff687246&hash=61FFA39C2DD729D22BE2B7E72F901285",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0372-13765-sw-32nd-terrace-rd/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=c2cc69a2991543f28c833d43ff687246&hash=61FFA39C2DD729D22BE2B7E72F901285"
+          ]
+        },
+        {
           "lot": "11",
           "address": "16859 SW 25th Terr Rd",
           "plan": "",
@@ -825,6 +862,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0378-16859-sw-25th-terr-rd/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=f2378d7c2ee1497abed7e4a766f86ade&hash=3D4BD4A1F492A1E1EB454FD5E05D5824",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0378-16859-sw-25th-terr-rd/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=f2378d7c2ee1497abed7e4a766f86ade&hash=3D4BD4A1F492A1E1EB454FD5E05D5824"
+          ]
+        },
+        {
+          "lot": "8",
+          "address": "16872 SW 17th Ave",
+          "plan": "",
+          "price": 331070,
+          "priceLabel": "$331,070",
+          "beds": 4,
+          "homeSlug": "16872-sw-17th-ave",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/marion-spot-lots/qmis/16872-sw-17th-ave",
+          "baths": "2",
+          "sqft": "1,828",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0370-16872-sw-17th-ave/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=07863558757345f7b3b97f331b2687eb&hash=4ADCE463C34672F04A76CAA7B5429269",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0370-16872-sw-17th-ave/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=07863558757345f7b3b97f331b2687eb&hash=4ADCE463C34672F04A76CAA7B5429269"
           ]
         },
         {
@@ -949,12 +1004,13 @@
       "slug": "mcginley-landing",
       "name": "McGinley Landing",
       "address": "13226 SW 56th Court Road, Ocala, FL 34473",
-      "availableCount": 4,
+      "availableCount": 5,
       "lowestPrice": 265990,
-      "highestPrice": 277990,
+      "highestPrice": 319965,
       "beds": [
         3,
-        4
+        4,
+        5
       ],
       "lots": [
         {
@@ -976,6 +1032,24 @@
           ],
           "incentive": 13975,
           "incentiveLabel": "(13,975)"
+        },
+        {
+          "lot": "122",
+          "address": "5659 SW 130th Lane",
+          "plan": "",
+          "price": 319965,
+          "priceLabel": "$319,965",
+          "beds": 5,
+          "homeSlug": "5659-sw-130th-lane",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/mcginley-landing/qmis/5659-sw-130th-lane",
+          "baths": "3",
+          "sqft": "2,077",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97484-mcginley-landing/974840000-mcginley-landing/e402/0122-5659-sw-130th-lane/lakeside-g-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=4f96b4d17ba64d93afb0251f931b0b8a&hash=6C8D16385016FB5774B9E4EC69CE1E21",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97484-mcginley-landing/974840000-mcginley-landing/e402/0122-5659-sw-130th-lane/lakeside-g-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=4f96b4d17ba64d93afb0251f931b0b8a&hash=6C8D16385016FB5774B9E4EC69CE1E21"
+          ]
         },
         {
           "lot": "123",
@@ -1420,7 +1494,7 @@
       "slug": "ocala-crossings-south",
       "name": "Ocala Crossings South",
       "address": "8717 SW 46th Terrace, Ocala, FL 34476",
-      "availableCount": 4,
+      "availableCount": 6,
       "lowestPrice": 288990,
       "highestPrice": 337990,
       "beds": [
@@ -1501,6 +1575,42 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/347360000-ocala-crossings-40-exp---bfs/3eeb/0196-9062-sw-47th-ct/elston-h-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=fd89a63d94dc4ecc9e0c8461fc5bee33&hash=E752BE65DE0FC0034DA1C4062143C39F",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/347360000-ocala-crossings-40-exp---bfs/3eeb/0196-9062-sw-47th-ct/elston-h-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=fd89a63d94dc4ecc9e0c8461fc5bee33&hash=E752BE65DE0FC0034DA1C4062143C39F"
+          ]
+        },
+        {
+          "lot": "5",
+          "address": "9075 SW 47th Ct",
+          "plan": "",
+          "price": 318070,
+          "priceLabel": "$318,070",
+          "beds": 4,
+          "homeSlug": "9075-sw-47th-ct",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-crossings-south/qmis/9075-sw-47th-ct",
+          "baths": "2.5",
+          "sqft": "2,260",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/347360000-ocala-crossings-40-exp---bfs/3eeb/0202-9075-sw-47th-ct/elston-g-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=8af99c1fb00344bb9f4715f1fdae27e2&hash=985CF2F09BC75BD6B5B885A52ABEC013",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/347360000-ocala-crossings-40-exp---bfs/3eeb/0202-9075-sw-47th-ct/elston-g-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=8af99c1fb00344bb9f4715f1fdae27e2&hash=985CF2F09BC75BD6B5B885A52ABEC013"
+          ]
+        },
+        {
+          "lot": "6",
+          "address": "9081 SW 47th Ct",
+          "plan": "",
+          "price": 330070,
+          "priceLabel": "$330,070",
+          "beds": 5,
+          "homeSlug": "9081-sw-47th-ct",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-crossings-south/qmis/9081-sw-47th-ct",
+          "baths": "3",
+          "sqft": "2,447",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/347360000-ocala-crossings-40-exp---bfs/3efb/0203-9081-sw-47th-ct/robie-h-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=2701490ac4bf4506b04e0b2f5a8d861c&hash=38AC16549DF8FD7B205D74623196117F",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/347360000-ocala-crossings-40-exp---bfs/3efb/0203-9081-sw-47th-ct/robie-h-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=2701490ac4bf4506b04e0b2f5a8d861c&hash=38AC16549DF8FD7B205D74623196117F"
           ]
         }
       ],

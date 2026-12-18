@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-17T18:52:28.803Z",
+  "updatedAt": "2026-12-18T18:37:33.297Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-17T18:52:28.803Z",
-  "photoCount": 249,
+  "publicUpdatedAt": "2026-12-18T18:37:33.297Z",
+  "photoCount": 248,
   "communities": [
     {
       "slug": "abbott-park-aa",
@@ -4083,7 +4083,7 @@
       "slug": "northridge",
       "name": "Northridge",
       "address": "18941 Brimstone Knoll Street, Spring Hill, FL 34610",
-      "availableCount": 6,
+      "availableCount": 5,
       "lowestPrice": 275000,
       "highestPrice": 340000,
       "beds": [
@@ -4092,26 +4092,6 @@
         5
       ],
       "lots": [
-        {
-          "lot": "451",
-          "address": "17752 Silver Shadows Loop",
-          "plan": "",
-          "price": 310000,
-          "priceLabel": "$310,000",
-          "beds": 4,
-          "homeSlug": "17752-silver-shadows-loop",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/spring-hill/northridge/qmis/17752-silver-shadows-loop",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39397-northridge/394140000-northridge-50s-exp/4ebb/0153-17752-silver-shadows-loop/fl_tampanorth_drhorton_calid_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=1476b0df4ae34c69b28c8630baaf9bbb&hash=60BD6B565E8356CD1683C3C2FAEAB16C",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39397-northridge/394140000-northridge-50s-exp/4ebb/0153-17752-silver-shadows-loop/fl_tampanorth_drhorton_calid_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=1476b0df4ae34c69b28c8630baaf9bbb&hash=60BD6B565E8356CD1683C3C2FAEAB16C"
-          ],
-          "incentive": 16965,
-          "incentiveLabel": "(16,965)"
-        },
         {
           "lot": "488",
           "address": "17709 Silver Shadows Lp",
@@ -5035,7 +5015,7 @@
       "slug": "ruskin-preserve-townhomes",
       "name": "Ruskin Preserve Townhomes",
       "address": "421 Warm Heron Pl, Ruskin, FL 33570",
-      "availableCount": 9,
+      "availableCount": 10,
       "lowestPrice": 250000,
       "highestPrice": 281990,
       "beds": [
@@ -5096,6 +5076,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39459-ruskin-preserve/394590000-ruskin-preserve-south-th/t20b/0086-1039-spotted-egret-loop/pearson_ele_d_all_2_car_wide_driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=f146cf492566445a8c1d1628df35c7a6&hash=531A45AB513A05F1BB0ADCE1BE4E3647",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39459-ruskin-preserve/394590000-ruskin-preserve-south-th/t20b/0086-1039-spotted-egret-loop/pearson_ele_d_all_2_car_wide_driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=f146cf492566445a8c1d1628df35c7a6&hash=531A45AB513A05F1BB0ADCE1BE4E3647"
+          ]
+        },
+        {
+          "lot": "131",
+          "address": "1041 Spotted Egret Loop",
+          "plan": "",
+          "price": 250000,
+          "priceLabel": "$250,000",
+          "beds": 3,
+          "homeSlug": "1041-spotted-egret-loop",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/ruskin/ruskin-preserve-townhomes/qmis/1041-spotted-egret-loop",
+          "baths": "2.5",
+          "sqft": "1,464",
+          "story": "2",
+          "garage": "1",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39459-ruskin-preserve/394590000-ruskin-preserve-south-th/t20b/0087-1041-spotted-egret-loop/pearson_ele_d_all_2_car_wide_driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=1bb7f62daf5c49a9a99c37e1cdfc1eeb&hash=AB8886D0753A4FCF674B2AFD5E057667",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39459-ruskin-preserve/394590000-ruskin-preserve-south-th/t20b/0087-1041-spotted-egret-loop/pearson_ele_d_all_2_car_wide_driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=1bb7f62daf5c49a9a99c37e1cdfc1eeb&hash=AB8886D0753A4FCF674B2AFD5E057667"
           ]
         },
         {
@@ -6954,7 +6952,7 @@
       "slug": "towns-at-woodsdale",
       "name": "Towns at Woodsdale",
       "address": "31302 Ancient Sage Road, Wesley Chapel, FL 33545",
-      "availableCount": 17,
+      "availableCount": 16,
       "lowestPrice": 255000,
       "highestPrice": 300000,
       "beds": [
@@ -7087,24 +7085,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39390-towns-at-woodsdale/393900000-towns-at-woodsdale-th/t20b/0080-31222-paper-birch-street/pearson_8_plex_ele_d_2.jpg?iar=1&sc=1&thn=1&w=425&rev=795f48d3f95e4d8aabc5818109635f3a&hash=CE7B0BE1AA1458CAE1BD09A85F4F3490",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39390-towns-at-woodsdale/393900000-towns-at-woodsdale-th/t20b/0080-31222-paper-birch-street/pearson_8_plex_ele_d_2.jpg?iar=1&sc=1&thn=1&w=425&rev=795f48d3f95e4d8aabc5818109635f3a&hash=CE7B0BE1AA1458CAE1BD09A85F4F3490"
-          ]
-        },
-        {
-          "lot": "199",
-          "address": "31225 Midnight Sun Way",
-          "plan": "",
-          "price": 270000,
-          "priceLabel": "$270,000",
-          "beds": 3,
-          "homeSlug": "31225-midnight-sun-way",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/wesley-chapel/towns-at-woodsdale/qmis/31225-midnight-sun-way",
-          "baths": "2.5",
-          "sqft": "1,464",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39390-towns-at-woodsdale/393900000-towns-at-woodsdale-th/t20b/0145-31225-midnight-sun-way/pearson_8_plex_ele_d_2.jpg?iar=1&sc=1&thn=1&w=425&rev=d5accd8f7b85441a8c44f8af85c22d78&hash=8A03FDF98492B16C9F7984FDC63A3DA2",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39390-towns-at-woodsdale/393900000-towns-at-woodsdale-th/t20b/0145-31225-midnight-sun-way/pearson_8_plex_ele_d_2.jpg?iar=1&sc=1&thn=1&w=425&rev=d5accd8f7b85441a8c44f8af85c22d78&hash=8A03FDF98492B16C9F7984FDC63A3DA2"
           ]
         },
         {
