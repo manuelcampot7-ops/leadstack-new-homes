@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-18T18:37:33.297Z",
+  "updatedAt": "2026-12-19T18:05:03.538Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-18T18:37:33.297Z",
-  "photoCount": 248,
+  "publicUpdatedAt": "2026-12-19T18:05:03.538Z",
+  "photoCount": 247,
   "communities": [
     {
       "slug": "abbott-park-aa",
@@ -2069,7 +2069,7 @@
       "slug": "brookside",
       "name": "Brookside",
       "address": "1474 Sourwood Dr, Ruskin, FL 33570",
-      "availableCount": 10,
+      "availableCount": 9,
       "lowestPrice": 340000,
       "highestPrice": 410000,
       "beds": [
@@ -2167,24 +2167,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39276-brookside/393560000-brookside-30-40-plans/e315/0056-1641-jet-smooth-loop/crestview_elev_a__8_0_no_stone_no_cl.jpg?iar=1&sc=1&thn=1&w=425&rev=c1b460e0375b4511a25b69c9562d6e20&hash=EEC47C6D3513F69C2482D4F209659F2E",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39276-brookside/393560000-brookside-30-40-plans/e315/0056-1641-jet-smooth-loop/crestview_elev_a__8_0_no_stone_no_cl.jpg?iar=1&sc=1&thn=1&w=425&rev=c1b460e0375b4511a25b69c9562d6e20&hash=EEC47C6D3513F69C2482D4F209659F2E"
-          ]
-        },
-        {
-          "lot": "151",
-          "address": "1217 12th St SE",
-          "plan": "",
-          "price": 375000,
-          "priceLabel": "$375,000",
-          "beds": 4,
-          "homeSlug": "1217-12th-st-se",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/ruskin/brookside/qmis/1217-12th-st-se",
-          "baths": "3",
-          "sqft": "2,020",
-          "story": "1",
-          "garage": "3",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39276-brookside/392760000-brookside/5emb/0876-1217-12th-st-se/fl_tampannorth_drhorton_madisong.jpg?iar=1&sc=1&thn=1&w=425&rev=0d9c2a17451e48a4b4f4e885d9a5e710&hash=5194F630132F148A9459ADC6C15FAB2D",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39276-brookside/392760000-brookside/5emb/0876-1217-12th-st-se/fl_tampannorth_drhorton_madisong.jpg?iar=1&sc=1&thn=1&w=425&rev=0d9c2a17451e48a4b4f4e885d9a5e710&hash=5194F630132F148A9459ADC6C15FAB2D"
           ]
         },
         {

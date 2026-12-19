@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T18:35:19.477Z",
+  "updatedAt": "2026-12-19T18:02:43.681Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-18T18:35:19.477Z",
+  "publicUpdatedAt": "2026-12-19T18:02:43.681Z",
   "photoCount": 385,
   "communities": [
     {
@@ -12,7 +12,7 @@
       "address": "4206 Lester Drive, Lake Wales, FL 33859",
       "availableCount": 4,
       "lowestPrice": 299490,
-      "highestPrice": 341490,
+      "highestPrice": 346989,
       "beds": [
         4,
         5
@@ -22,8 +22,8 @@
           "lot": "10",
           "address": "4238 Lester Drive",
           "plan": "",
-          "price": 341490,
-          "priceLabel": "$341,490",
+          "price": 346989,
+          "priceLabel": "$346,989",
           "beds": 5,
           "homeSlug": "4238-lester-drive",
           "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates/qmis/4238-lester-drive",
@@ -58,8 +58,8 @@
           "lot": "15",
           "address": "4258 Lester Drive",
           "plan": "",
-          "price": 324490,
-          "priceLabel": "$324,490",
+          "price": 329989,
+          "priceLabel": "$329,989",
           "beds": 5,
           "homeSlug": "4258-lester-drive",
           "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates/qmis/4258-lester-drive",
@@ -5626,7 +5626,7 @@
       "address": "1607 Plateau Crossing, Haines City, FL 33844",
       "availableCount": 5,
       "lowestPrice": 305490,
-      "highestPrice": 357990,
+      "highestPrice": 363489,
       "beds": [
         3,
         4,
@@ -5655,8 +5655,8 @@
           "lot": "17",
           "address": "1783 Grandiose Drive",
           "plan": "",
-          "price": 357990,
-          "priceLabel": "$357,990",
+          "price": 363489,
+          "priceLabel": "$363,489",
           "beds": 5,
           "homeSlug": "1783-grandiose-drive",
           "sourceUrl": "https://www.drhorton.com/florida/polk-county/haines-city/hamilton-bluff/qmis/1783-grandiose-drive",
