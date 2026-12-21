@@ -37,16 +37,9 @@ for (const market of markets) {
     if (!urls.length) throw new Error('No active community URLs');
     const rows = new Map();
     // Small bounded batches; no private search endpoints or request flood.
+    // A listing-page fetch or parse failure retains the previous market snapshot.
     for (let i=0; i<urls.length; i+=3) {
-      const pages = await Promise.all(urls.slice(i,i+3).map(async url => {
-        let state;
-        try { state = await fetchPage(url); }
-        catch (error) {
-          console.warn(market, 'skip', url, String(error.message || error));
-          return [];
-        }
-        return communitiesFromPage(state, url, market, checkedAt);
-      }));
+      const pages = await Promise.all(urls.slice(i,i+3).map(async url => communitiesFromPage(await fetchPage(url),url,market,checkedAt)));
       for (const page of pages) for (const row of page) rows.set(row.slug,row);
     }
     const fresh = [...rows.values()];
