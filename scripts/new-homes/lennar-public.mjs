@@ -112,6 +112,7 @@ export function communitiesFromPage(state, sourceUrl, market, checkedAt) {
     });
   }
   const emptyMasterplan = Object.entries(state).some(([key, row]) => key.startsWith('MpcType:') && absolute(row.url) === sourceUrl && Array.isArray(row.communities) && row.communities.length === 0);
-  if (!result.length && !emptyMasterplan && !records.length) throw new Error(`No active communities parsed from ${sourceUrl}`);
+  const inactiveOnly = records.length > 0 && records.every(row => row.status && row.status !== 'ACTIVE');
+  if (!result.length && !emptyMasterplan && !inactiveOnly) throw new Error(`No active communities parsed from ${sourceUrl}`);
   return result;
 }

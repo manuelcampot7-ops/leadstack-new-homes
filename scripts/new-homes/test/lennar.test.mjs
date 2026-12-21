@@ -33,6 +33,15 @@ test('market-page stubs without url or status are not treated as listings',()=>{
 test('coming-soon-only community records are empty rather than a parse failure',()=>{
  const s=fixture();s['CommunityType:c'].status='COMING_SOON';assert.equal(parse(s).length,0);
 });
+test('stub or truncated ACTIVE records still fail rather than look empty',()=>{
+ assert.throws(()=>parse({'ROOT_QUERY':{},'CommunityType:c':{__typename:'CommunityType',id:'c'}}));
+ const missingAddress=fixture();delete missingAddress['CommunityType:c'].address;
+ assert.throws(()=>parse(missingAddress));
+});
+test('empty masterplan page is empty rather than a parse failure',()=>{
+ const s={'ROOT_QUERY':{},'MpcType:m':{url:'/new-homes/florida/orlando/haines-city/scenic-terrace',communities:[]}};
+ assert.equal(parse(s).length,0);
+});
 test('public sitemap yields market listing pages and skips promo, plans and homesites',()=>{
  const xml=`<?xml version="1.0"?>
  <urlset>
