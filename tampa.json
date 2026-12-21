@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-20T18:10:12.040Z",
+  "updatedAt": "2026-12-21T22:02:08.980Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-20T18:10:12.040Z",
-  "photoCount": 247,
+  "publicUpdatedAt": "2026-12-21T22:02:08.980Z",
+  "photoCount": 237,
   "communities": [
     {
       "slug": "abbott-park-aa",
@@ -193,13 +193,12 @@
       "slug": "angeline",
       "name": "Angeline",
       "address": "17430 Pleasantview Blvd, Land O Lakes, FL 34638",
-      "availableCount": 6,
+      "availableCount": 4,
       "lowestPrice": 300000,
       "highestPrice": 410000,
       "beds": [
         3,
-        4,
-        5
+        4
       ],
       "lots": [
         {
@@ -274,42 +273,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0132-9849-brave-buck-avenue/fl_tampanorth_drhorton_allexii_d_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=d21c7929c1bd47ec92cf4f6bb7a1fe63&hash=8843EE087C4BCBE45E70C6E30EAAF986",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0132-9849-brave-buck-avenue/fl_tampanorth_drhorton_allexii_d_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=d21c7929c1bd47ec92cf4f6bb7a1fe63&hash=8843EE087C4BCBE45E70C6E30EAAF986"
-          ]
-        },
-        {
-          "lot": "881",
-          "address": "9879 Brave Buck Ave",
-          "plan": "",
-          "price": 375000,
-          "priceLabel": "$375,000",
-          "beds": 5,
-          "homeSlug": "9879-brave-buck-avenue",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/land-o-lakes/angeline/qmis/9879-brave-buck-avenue",
-          "baths": "3",
-          "sqft": "2,453",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e304/0128-9879-brave-buck-avenue/fl_drhorton_tampanorth_robieii_h_stone.jpg?iar=1&sc=1&thn=1&w=425&rev=6410ce359af64a14ad26e0842a049b06&hash=11B8D17131163F101AFE63933DE1E7CD",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e304/0128-9879-brave-buck-avenue/fl_drhorton_tampanorth_robieii_h_stone.jpg?iar=1&sc=1&thn=1&w=425&rev=6410ce359af64a14ad26e0842a049b06&hash=11B8D17131163F101AFE63933DE1E7CD"
-          ]
-        },
-        {
-          "lot": "754",
-          "address": "9886 Brave Buck Ave",
-          "plan": "",
-          "price": 350000,
-          "priceLabel": "$350,000",
-          "beds": 5,
-          "homeSlug": "9886-brave-buck-avenue",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/land-o-lakes/angeline/qmis/9886-brave-buck-avenue",
-          "baths": "3",
-          "sqft": "2,453",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e304/0063-9886-brave-buck-avenue/robie_ii_g_88_no_stone_no_cl_garage_hw.jpg?iar=1&sc=1&thn=1&w=425&rev=b4e45eae5d6d44359008f21a4c7b3724&hash=FA3F83EC54CEDC1DE4078109A2CDE027",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e304/0063-9886-brave-buck-avenue/robie_ii_g_88_no_stone_no_cl_garage_hw.jpg?iar=1&sc=1&thn=1&w=425&rev=b4e45eae5d6d44359008f21a4c7b3724&hash=FA3F83EC54CEDC1DE4078109A2CDE027"
           ]
         }
       ],
@@ -644,8 +607,8 @@
           "lot": "304",
           "address": "11115 Treasure Swale Way",
           "plan": "",
-          "price": 295000,
-          "priceLabel": "$295,000",
+          "price": 303750,
+          "priceLabel": "$303,750",
           "beds": 3,
           "homeSlug": "11115-treasure-swale-way",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/land-o-lakes/angeline-townhomes/qmis/11115-treasure-swale-way",
@@ -1251,7 +1214,7 @@
       "slug": "balm-grove",
       "name": "Balm Grove",
       "address": "13610 Fenwick Stream Dr, Wimauma, FL 33598",
-      "availableCount": 12,
+      "availableCount": 11,
       "lowestPrice": 310000,
       "highestPrice": 407000,
       "beds": [
@@ -1368,24 +1331,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39377-balm-grove/394720000-balm-grove-50s-exp/4ehb/0038-13539-everton-hill-ct/fl_tampanorth_drhorton_haydenk_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=6351d593a63d421eb760d400c65fc23b&hash=4E2CD5F9C0C3407E31E69C562A8E302D",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39377-balm-grove/394720000-balm-grove-50s-exp/4ehb/0038-13539-everton-hill-ct/fl_tampanorth_drhorton_haydenk_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=6351d593a63d421eb760d400c65fc23b&hash=4E2CD5F9C0C3407E31E69C562A8E302D"
-          ]
-        },
-        {
-          "lot": "147",
-          "address": "15007 Crosshall Stream Dr",
-          "plan": "",
-          "price": 340000,
-          "priceLabel": "$340,000",
-          "beds": 4,
-          "homeSlug": "15007-crosshall-stream-dr",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/wimauma/balm-grove/qmis/15007-crosshall-stream-dr",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39377-balm-grove/394720000-balm-grove-50s-exp/4ebb/0036-15007-crosshall-stream-dr/fl_tampanorth_drhorton_calic_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=18d430e90a9d4bcab2e6610aaf7f99ed&hash=6ADE76341DD22E9C7820CD5B55E9C223",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39377-balm-grove/394720000-balm-grove-50s-exp/4ebb/0036-15007-crosshall-stream-dr/fl_tampanorth_drhorton_calic_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=18d430e90a9d4bcab2e6610aaf7f99ed&hash=6ADE76341DD22E9C7820CD5B55E9C223"
           ]
         },
         {
@@ -2778,7 +2723,7 @@
       "slug": "farm-at-varrea",
       "name": "Farm at Varrea",
       "address": "3506 Auburn Arbor Court, Plant City, FL 33565",
-      "availableCount": 26,
+      "availableCount": 23,
       "lowestPrice": 290000,
       "highestPrice": 490000,
       "beds": [
@@ -2970,24 +2915,6 @@
           ]
         },
         {
-          "lot": "208",
-          "address": "4620 Hidden Farm Drive",
-          "plan": "",
-          "price": 345000,
-          "priceLabel": "$345,000",
-          "beds": 4,
-          "homeSlug": "4620-hidden-farm-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/qmis/4620-hidden-farm-drive",
-          "baths": "2.5",
-          "sqft": "2,305",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393500000-farm-at-varrea-40s-exp/e303/0654-4620-hidden-farm-drive/fl_drhorton_tampanorth_elstonii_h_stone.jpg?iar=1&sc=1&thn=1&w=425&rev=6ce424f283d8464ba91eae7567bd0686&hash=9C7A2EB9BDCFAC38C9B2D9AEA8F6A433",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393500000-farm-at-varrea-40s-exp/e303/0654-4620-hidden-farm-drive/fl_drhorton_tampanorth_elstonii_h_stone.jpg?iar=1&sc=1&thn=1&w=425&rev=6ce424f283d8464ba91eae7567bd0686&hash=9C7A2EB9BDCFAC38C9B2D9AEA8F6A433"
-          ]
-        },
-        {
           "lot": "346",
           "address": "4776 Shady Bluff Lp",
           "plan": "",
@@ -3021,24 +2948,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393500000-farm-at-varrea-40s-exp/3efb/0655-4622-hidden-farm-drive/robie_ele_mc.jpg?iar=1&sc=1&thn=1&w=425&rev=318527184dc44cde963f354eddc01ba9&hash=55E4A576D7EA445EE2361C723F0C8B50",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393500000-farm-at-varrea-40s-exp/3efb/0655-4622-hidden-farm-drive/robie_ele_mc.jpg?iar=1&sc=1&thn=1&w=425&rev=318527184dc44cde963f354eddc01ba9&hash=55E4A576D7EA445EE2361C723F0C8B50"
-          ]
-        },
-        {
-          "lot": "166",
-          "address": "3518 Hazy Glen Lane",
-          "plan": "",
-          "price": 435000,
-          "priceLabel": "$435,000",
-          "beds": 4,
-          "homeSlug": "3518-hazy-glen-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/qmis/3518-hazy-glen-lane",
-          "baths": "3",
-          "sqft": "2,537",
-          "story": "1",
-          "garage": "3",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393530000-farm-at-varrea-60s-trdtn/2558/0106-3518-hazy-glen-lane/fl_tampanorth_drhorton_hawthorne_b.jpg?iar=1&sc=1&thn=1&w=425&rev=aa0e02a811d44e08b8e66c60140006b7&hash=F46C6510299FAF997F72D0CC4028EA6A",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393530000-farm-at-varrea-60s-trdtn/2558/0106-3518-hazy-glen-lane/fl_tampanorth_drhorton_hawthorne_b.jpg?iar=1&sc=1&thn=1&w=425&rev=aa0e02a811d44e08b8e66c60140006b7&hash=F46C6510299FAF997F72D0CC4028EA6A"
           ]
         },
         {
@@ -3201,24 +3110,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393520000-farm-at-varrea-50s-trdtn/3129/0117-3519-harvest-gardens-loop/fl_drhorton_tampanorth_holden_h.jpg?iar=1&sc=1&thn=1&w=425&rev=3e59954ab59448d0abe726091ec9e55c&hash=CF107A62FF499C218FEB3B0B128C9715",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393520000-farm-at-varrea-50s-trdtn/3129/0117-3519-harvest-gardens-loop/fl_drhorton_tampanorth_holden_h.jpg?iar=1&sc=1&thn=1&w=425&rev=3e59954ab59448d0abe726091ec9e55c&hash=CF107A62FF499C218FEB3B0B128C9715"
-          ]
-        },
-        {
-          "lot": "156",
-          "address": "4407 Hidden Farm Drive",
-          "plan": "",
-          "price": 455000,
-          "priceLabel": "$455,000",
-          "beds": 4,
-          "homeSlug": "4407-hidden-farm-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/qmis/4407-hidden-farm-drive",
-          "baths": "3",
-          "sqft": "3,313",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393520000-farm-at-varrea-50s-trdtn/3129/0216-4407-hidden-farm-drive/fl_drhorton_tampanorth_holden_h.jpg?iar=1&sc=1&thn=1&w=425&rev=2badc27c44254684bdbd49ecc7d51346&hash=8F1894507258FB4604A1881782C312D6",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393520000-farm-at-varrea-50s-trdtn/3129/0216-4407-hidden-farm-drive/fl_drhorton_tampanorth_holden_h.jpg?iar=1&sc=1&thn=1&w=425&rev=2badc27c44254684bdbd49ecc7d51346&hash=8F1894507258FB4604A1881782C312D6"
           ]
         },
         {
@@ -3897,7 +3788,7 @@
       "slug": "holloway-landing",
       "name": "Holloway Landing",
       "address": "1151 Wild Clover Way, Plant City, FL 33566",
-      "availableCount": 5,
+      "availableCount": 4,
       "lowestPrice": 310000,
       "highestPrice": 350000,
       "beds": [
@@ -3905,26 +3796,6 @@
         4
       ],
       "lots": [
-        {
-          "lot": "38",
-          "address": "1121 Arrowhead Vine Ct",
-          "plan": "",
-          "price": 325000,
-          "priceLabel": "$325,000",
-          "beds": 4,
-          "homeSlug": "1121-arrowhead-vine-ct",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/holloway-landing/qmis/1121-arrowhead-vine-ct",
-          "baths": "2",
-          "sqft": "1,665",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39388-holloway-landing/393880000-holloway-landing-60s-exp/3emb/0038-1121-arrowhead-vine-ct/north-harper-g-stucco-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=7d29ca9a13f84e5c8592037a0e6dd6f3&hash=6DD68746CC2FC78AC0F7A249EB2C3BA2",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39388-holloway-landing/393880000-holloway-landing-60s-exp/3emb/0038-1121-arrowhead-vine-ct/north-harper-g-stucco-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=7d29ca9a13f84e5c8592037a0e6dd6f3&hash=6DD68746CC2FC78AC0F7A249EB2C3BA2"
-          ],
-          "incentive": 32990,
-          "incentiveLabel": "(32,990)"
-        },
         {
           "lot": "36",
           "address": "1117 Arrowhead Vine Ct",
@@ -5224,33 +5095,13 @@
       "slug": "sanctuary-at-citrus-park",
       "name": "Sanctuary at Citrus Park Townhomes",
       "address": "12617 Citrus Park Lane, Tampa, FL 33625",
-      "availableCount": 5,
-      "lowestPrice": 390000,
+      "availableCount": 4,
+      "lowestPrice": 395000,
       "highestPrice": 410000,
       "beds": [
         3
       ],
       "lots": [
-        {
-          "lot": "3",
-          "address": "12613 Citrus Park Lane",
-          "plan": "",
-          "price": 390000,
-          "priceLabel": "$390,000",
-          "beds": 3,
-          "homeSlug": "12613-citrus-park-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/tampa/sanctuary-at-citrus-park/qmis/12613-citrus-park-lane",
-          "baths": "2.5",
-          "sqft": "1,673",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39425-sanctuary-at-citrus-park/394250000-sanctuary-at-citrus-park/1673/0219-12613-citrus-park-lane/6_unit_th-addington-ballantyne-front-e1-gen3-elev.jpg?iar=1&sc=1&thn=1&w=425&rev=7298cad192cc41b18037717176aadce4&hash=7655D7AEED1123CA6E6E15202FA06019",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39425-sanctuary-at-citrus-park/394250000-sanctuary-at-citrus-park/1673/0219-12613-citrus-park-lane/6_unit_th-addington-ballantyne-front-e1-gen3-elev.jpg?iar=1&sc=1&thn=1&w=425&rev=7298cad192cc41b18037717176aadce4&hash=7655D7AEED1123CA6E6E15202FA06019"
-          ],
-          "incentive": 20990,
-          "incentiveLabel": "(20,990)"
-        },
         {
           "lot": "5",
           "address": "8025 Wildlife Haven St",
@@ -6797,33 +6648,13 @@
       "slug": "towns-at-waterside",
       "name": "Towns at Waterside",
       "address": "6930 Bayside Breeze Pl, Apollo Beach, FL 39237",
-      "availableCount": 5,
-      "lowestPrice": 310000,
+      "availableCount": 4,
+      "lowestPrice": 330000,
       "highestPrice": 350000,
       "beds": [
         3
       ],
       "lots": [
-        {
-          "lot": "58",
-          "address": "6920 Bayside Breeze Pl",
-          "plan": "",
-          "price": 310000,
-          "priceLabel": "$310,000",
-          "beds": 3,
-          "homeSlug": "6920-bayside-breeze-pl",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/gibsonton/towns-at-waterside/qmis/6920-bayside-breeze-pl",
-          "baths": "2.5",
-          "sqft": "1,673",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39237-towns-at-waterside/392370000-towns-at-waterside/1674/0058-6920-bayside-breeze-pl/001fl_tampanorth_drhorton_6unitth_scheme3.jpg?iar=1&sc=1&thn=1&w=425&rev=696452c0e5874c67b10cbd56617d2038&hash=96C0958FD2FB21C786739422DE77565F",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39237-towns-at-waterside/392370000-towns-at-waterside/1674/0058-6920-bayside-breeze-pl/001fl_tampanorth_drhorton_6unitth_scheme3.jpg?iar=1&sc=1&thn=1&w=425&rev=696452c0e5874c67b10cbd56617d2038&hash=96C0958FD2FB21C786739422DE77565F"
-          ],
-          "incentive": 34990,
-          "incentiveLabel": "(34,990)"
-        },
         {
           "lot": "57",
           "address": "6918 Bayside Breeze Pl",
@@ -6934,9 +6765,9 @@
       "slug": "towns-at-woodsdale",
       "name": "Towns at Woodsdale",
       "address": "31302 Ancient Sage Road, Wesley Chapel, FL 33545",
-      "availableCount": 16,
+      "availableCount": 15,
       "lowestPrice": 255000,
-      "highestPrice": 300000,
+      "highestPrice": 296990,
       "beds": [
         3
       ],
@@ -6977,24 +6808,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39390-towns-at-woodsdale/393900000-towns-at-woodsdale-th/t20a/0001-31302-ancient-sage-road/pearson_8_plex_ele_d_2.jpg?iar=1&sc=1&thn=1&w=425&rev=da7fd791c27443589df933ab161fdf7c&hash=AB1C6ADC6263F69F723C80B9EFE39618",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39390-towns-at-woodsdale/393900000-towns-at-woodsdale-th/t20a/0001-31302-ancient-sage-road/pearson_8_plex_ele_d_2.jpg?iar=1&sc=1&thn=1&w=425&rev=da7fd791c27443589df933ab161fdf7c&hash=AB1C6ADC6263F69F723C80B9EFE39618"
-          ]
-        },
-        {
-          "lot": "89",
-          "address": "31201 Paper Birch St",
-          "plan": "",
-          "price": 300000,
-          "priceLabel": "$300,000",
-          "beds": 3,
-          "homeSlug": "31201-paper-birch-street",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/wesley-chapel/towns-at-woodsdale/qmis/31201-paper-birch-street",
-          "baths": "2.5",
-          "sqft": "1,673",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39390-towns-at-woodsdale/393900000-towns-at-woodsdale-th/1674/0035-31201-paper-birch-street/fl_tampanorth_drhorton_glenvale_tanscheme1.jpg?iar=1&sc=1&thn=1&w=425&rev=385157ac5eca45879f564ef25190eb9a&hash=235E9383BB6668474E9218B2F14A2A54",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39390-towns-at-woodsdale/393900000-towns-at-woodsdale-th/1674/0035-31201-paper-birch-street/fl_tampanorth_drhorton_glenvale_tanscheme1.jpg?iar=1&sc=1&thn=1&w=425&rev=385157ac5eca45879f564ef25190eb9a&hash=235E9383BB6668474E9218B2F14A2A54"
           ]
         },
         {

@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-20T18:07:54.495Z",
+  "updatedAt": "2026-12-21T21:59:37.072Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-20T18:07:54.495Z",
-  "photoCount": 385,
+  "publicUpdatedAt": "2026-12-21T21:59:37.072Z",
+  "photoCount": 382,
   "communities": [
     {
       "slug": "annabelle-estates",
       "name": "Annabelle Estates",
       "address": "4206 Lester Drive, Lake Wales, FL 33859",
-      "availableCount": 4,
-      "lowestPrice": 299490,
+      "availableCount": 5,
+      "lowestPrice": 290490,
       "highestPrice": 346989,
       "beds": [
         4,
@@ -88,6 +88,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/e410/0017-4266-lester-drive/fletcher_ele_c_cs_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=188b941a4f6b4cc59d1a9d524a0e6f95&hash=8C831FCC6C159BC23F43C0ED27D67F42",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38978-annabelle-estates/389790000-annabelle-estates-50s/e410/0017-4266-lester-drive/fletcher_ele_c_cs_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=188b941a4f6b4cc59d1a9d524a0e6f95&hash=8C831FCC6C159BC23F43C0ED27D67F42"
+          ]
+        },
+        {
+          "lot": "61",
+          "address": "4509 Faith Drive",
+          "plan": "",
+          "price": 290490,
+          "priceLabel": "$290,490",
+          "beds": 4,
+          "homeSlug": "4509-faith-drive",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/annabelle-estates/qmis/4509-faith-drive",
+          "baths": "2",
+          "sqft": "1,574",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38978-annabelle-estates/389790000-annabelle-estates-50s/e410/0061-4509-faith-drive/fletcher_ele_c_cs_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=098bc85af5664f25920d7b0baedafd4b&hash=E8649A81BC14F203208C4BCE8EDE4109",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38978-annabelle-estates/389790000-annabelle-estates-50s/e410/0061-4509-faith-drive/fletcher_ele_c_cs_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=098bc85af5664f25920d7b0baedafd4b&hash=E8649A81BC14F203208C4BCE8EDE4109"
           ]
         }
       ],
@@ -466,34 +484,11 @@
       "slug": "avalon-park-tavares-50",
       "name": "Avalon Park Tavares",
       "address": "2507 Avalon Park Blvd, Tavares, FL 32778",
-      "availableCount": 1,
-      "lowestPrice": 320955,
-      "highestPrice": 320955,
-      "beds": [
-        3
-      ],
-      "lots": [
-        {
-          "lot": "01",
-          "address": "2503 Avalon Park Boulevard",
-          "plan": "",
-          "price": 320955,
-          "priceLabel": "$320,955",
-          "beds": 3,
-          "homeSlug": "2503-avalon-park-boulevard",
-          "sourceUrl": "https://www.drhorton.com/florida/lake-county/tavares/avalon-park-tavares-50/qmis/2503-avalon-park-boulevard",
-          "baths": "2",
-          "sqft": "1,614",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/38411-avalon-park-tavares/384110000-avalon-park-tavares-40/3ejb/0001-2503-avalon-park-boulevard/cropped_0022_5_front.jpg?iar=1&sc=1&thn=1&w=425&rev=fff8a59b087e4372b3764b811442e985&hash=486917BB57AB3F5FB63F32C9217B1540",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/38411-avalon-park-tavares/384110000-avalon-park-tavares-40/3ejb/0001-2503-avalon-park-boulevard/cropped_0022_5_front.jpg?iar=1&sc=1&thn=1&w=425&rev=fff8a59b087e4372b3764b811442e985&hash=486917BB57AB3F5FB63F32C9217B1540"
-          ],
-          "incentive": 34500,
-          "incentiveLabel": "(34,500)"
-        }
-      ],
+      "availableCount": 0,
+      "lowestPrice": null,
+      "highestPrice": null,
+      "beds": [],
+      "lots": [],
       "models": [
         {
           "slug": "3eab",
@@ -572,7 +567,7 @@
       "slug": "avalon-woods",
       "name": "Avalon Woods",
       "address": "1617 NW 248th Way, Newberry, FL 32669",
-      "availableCount": 12,
+      "availableCount": 11,
       "lowestPrice": 275990,
       "highestPrice": 354990,
       "beds": [
@@ -581,26 +576,6 @@
         5
       ],
       "lots": [
-        {
-          "lot": "512",
-          "address": "24226 NW 13Th Blvd",
-          "plan": "",
-          "price": 337990,
-          "priceLabel": "$337,990",
-          "beds": 4,
-          "homeSlug": "24226-nw-13th-blvd",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/newberry/avalon-woods/qmis/24226-nw-13th-blvd",
-          "baths": "3",
-          "sqft": "2,275",
-          "story": "1",
-          "garage": "3",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34776-avalon-woods/974830000-avalon-woods-60s-exp/e501/0026-24226-nw-13th-blvd/denham-js-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=dec3b3635de44a0aad78458ea08059e2&hash=C7B9A6D5FB533E70AAAA42F09351DD1A",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34776-avalon-woods/974830000-avalon-woods-60s-exp/e501/0026-24226-nw-13th-blvd/denham-js-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=dec3b3635de44a0aad78458ea08059e2&hash=C7B9A6D5FB533E70AAAA42F09351DD1A"
-          ],
-          "incentive": 23080,
-          "incentiveLabel": "(23,080)"
-        },
         {
           "lot": "654",
           "address": "24202 NW 10th PLACE",
@@ -617,7 +592,9 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34776-avalon-woods/974510000-avalon-woods-50s-exp/4eab/0150-24202-nw-10th-place/aria-bs-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=4a4b3f107c5e4f639e9daec7f68e3cd2&hash=4216606A951CE34702A1BB416D9A4B3B",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34776-avalon-woods/974510000-avalon-woods-50s-exp/4eab/0150-24202-nw-10th-place/aria-bs-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=4a4b3f107c5e4f639e9daec7f68e3cd2&hash=4216606A951CE34702A1BB416D9A4B3B"
-          ]
+          ],
+          "incentive": 12080,
+          "incentiveLabel": "(12,080)"
         },
         {
           "lot": "670",
@@ -1096,15 +1073,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/78221-boulevard-oaks/782210000-boulevard-oaks/e405/_0000_dundee_-_modern_ele_b_cs1_revised.jpg?as=1&w=425&rev=cddce1fb5682406d97209775560a1e5b&hash=D92A1C75C50B6F0122879485681D19E2",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/78221-boulevard-oaks/782210000-boulevard-oaks/e405/_0000_dundee_-_modern_ele_b_cs1_revised.jpg?as=1&w=425&rev=cddce1fb5682406d97209775560a1e5b&hash=D92A1C75C50B6F0122879485681D19E2"
-          ]
-        },
-        {
-          "slug": "e410",
-          "name": "Fletcher Modern",
-          "sourceUrl": "https://www.drhorton.com/florida/lake-county/lady-lake/boulevard-oaks/floor-plans/e410",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/78221-boulevard-oaks/782210000-boulevard-oaks/e410/fletcher_ele_a__modern_cs_cm4.jpg?as=1&w=425&rev=34d952f1f130406d9441f364f029e844&hash=AC432A1B21A184678BBC6EC475D74868",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/78221-boulevard-oaks/782210000-boulevard-oaks/e410/fletcher_ele_a__modern_cs_cm4.jpg?as=1&w=425&rev=34d952f1f130406d9441f364f029e844&hash=AC432A1B21A184678BBC6EC475D74868"
           ]
         },
         {
@@ -2318,11 +2286,10 @@
       "slug": "cascades",
       "name": "Cascades",
       "address": "1301 Cascades Avenue, Davenport, FL 33837",
-      "availableCount": 4,
-      "lowestPrice": 380490,
+      "availableCount": 3,
+      "lowestPrice": 390470,
       "highestPrice": 435990,
       "beds": [
-        4,
         5
       ],
       "lots": [
@@ -2345,24 +2312,6 @@
           ],
           "incentive": 11530,
           "incentiveLabel": "(11,530)"
-        },
-        {
-          "lot": "11",
-          "address": "3282 Partington Boulevard",
-          "plan": "",
-          "price": 380490,
-          "priceLabel": "$380,490",
-          "beds": 4,
-          "homeSlug": "3282-partington-boulevard",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/cascades/qmis/3282-partington-boulevard",
-          "baths": "2.5",
-          "sqft": "2,305",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38932-cascades-sf/389180000-cascades-sf-40s/e303/0354-3282-partington-boulevard/elston_h_cropped_mls.jpg?iar=1&sc=1&thn=1&w=425&rev=a60837167aea4faa9a0a673a52e9c4d2&hash=50A2240A0B557917A6C4C830D41EFCCD",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38932-cascades-sf/389180000-cascades-sf-40s/e303/0354-3282-partington-boulevard/elston_h_cropped_mls.jpg?iar=1&sc=1&thn=1&w=425&rev=a60837167aea4faa9a0a673a52e9c4d2&hash=50A2240A0B557917A6C4C830D41EFCCD"
-          ]
         },
         {
           "lot": "4",
@@ -2588,7 +2537,7 @@
       "slug": "concorde",
       "name": "Concorde",
       "address": "3616 Botanical Way, Sanford, FL 32773",
-      "availableCount": 8,
+      "availableCount": 7,
       "lowestPrice": 404990,
       "highestPrice": 541990,
       "beds": [
@@ -2667,24 +2616,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/38433-concorde-45s/384340000-concorde-55s/4ebb/0141-3919-botanical-way/1-1-caliexterior-elevationc.jpg?iar=1&sc=1&thn=1&w=425&rev=c180da81bcbd4bb8a89d3a8ec49606a8&hash=F3438F8C6215FAECAE8E11AAD56D4F1C",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/38433-concorde-45s/384340000-concorde-55s/4ebb/0141-3919-botanical-way/1-1-caliexterior-elevationc.jpg?iar=1&sc=1&thn=1&w=425&rev=c180da81bcbd4bb8a89d3a8ec49606a8&hash=F3438F8C6215FAECAE8E11AAD56D4F1C"
-          ]
-        },
-        {
-          "lot": "366",
-          "address": "1371 Grand Flora Lane",
-          "plan": "",
-          "price": 484990,
-          "priceLabel": "$484,990",
-          "beds": 5,
-          "homeSlug": "1371-grand-flora-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/seminole-county/sanford/concorde/qmis/1371-grand-flora-lane",
-          "baths": "3",
-          "sqft": "2,447",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/38433-concorde-45s/384330000-concorde-45s/3efb/0179-1371-grand-flora-lane/1_1_robie_elevationg2.jpg?iar=1&sc=1&thn=1&w=425&rev=952be5eb1215409b84a47de2267a7e7c&hash=D2335FD4AEC9A5F18328F75115FB87CE",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/38433-concorde-45s/384330000-concorde-45s/3efb/0179-1371-grand-flora-lane/1_1_robie_elevationg2.jpg?iar=1&sc=1&thn=1&w=425&rev=952be5eb1215409b84a47de2267a7e7c&hash=D2335FD4AEC9A5F18328F75115FB87CE"
           ]
         },
         {
@@ -3100,33 +3031,15 @@
       "slug": "crosswinds",
       "name": "Crosswinds",
       "address": "3614 Roden Road, Haines City, FL 33844",
-      "availableCount": 6,
+      "availableCount": 5,
       "lowestPrice": 323990,
-      "highestPrice": 398490,
+      "highestPrice": 388490,
       "beds": [
         3,
         4,
         5
       ],
       "lots": [
-        {
-          "lot": "570",
-          "address": "2459 Aveeno Avenue",
-          "plan": "",
-          "price": 398490,
-          "priceLabel": "$398,490",
-          "beds": 5,
-          "homeSlug": "2459-aveeno-avenue",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/haines-city/crosswinds/qmis/2459-aveeno-avenue",
-          "baths": "3",
-          "sqft": "2,601",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38933-crosswinds/389350000-crosswinds-sf-50s/4ehb/0095-2459-aveeno-avenue/cropped_0006_hayden_exterior_g.jpg?iar=1&sc=1&thn=1&w=425&rev=d451d3137bc54afd940c9e9fdda7b61e&hash=401D1871757FF35820E544955712ACDA",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38933-crosswinds/389350000-crosswinds-sf-50s/4ehb/0095-2459-aveeno-avenue/cropped_0006_hayden_exterior_g.jpg?iar=1&sc=1&thn=1&w=425&rev=d451d3137bc54afd940c9e9fdda7b61e&hash=401D1871757FF35820E544955712ACDA"
-          ]
-        },
         {
           "lot": "545",
           "address": "2474 Aveeno Avenue",
@@ -4005,7 +3918,7 @@
       "slug": "farm-at-varrea",
       "name": "Farm at Varrea",
       "address": "3506 Auburn Arbor Court, Plant City, FL 33565",
-      "availableCount": 26,
+      "availableCount": 23,
       "lowestPrice": 290000,
       "highestPrice": 490000,
       "beds": [
@@ -4197,24 +4110,6 @@
           ]
         },
         {
-          "lot": "208",
-          "address": "4620 Hidden Farm Drive",
-          "plan": "",
-          "price": 345000,
-          "priceLabel": "$345,000",
-          "beds": 4,
-          "homeSlug": "4620-hidden-farm-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/qmis/4620-hidden-farm-drive",
-          "baths": "2.5",
-          "sqft": "2,305",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393500000-farm-at-varrea-40s-exp/e303/0654-4620-hidden-farm-drive/fl_drhorton_tampanorth_elstonii_h_stone.jpg?iar=1&sc=1&thn=1&w=425&rev=6ce424f283d8464ba91eae7567bd0686&hash=9C7A2EB9BDCFAC38C9B2D9AEA8F6A433",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393500000-farm-at-varrea-40s-exp/e303/0654-4620-hidden-farm-drive/fl_drhorton_tampanorth_elstonii_h_stone.jpg?iar=1&sc=1&thn=1&w=425&rev=6ce424f283d8464ba91eae7567bd0686&hash=9C7A2EB9BDCFAC38C9B2D9AEA8F6A433"
-          ]
-        },
-        {
           "lot": "346",
           "address": "4776 Shady Bluff Lp",
           "plan": "",
@@ -4248,24 +4143,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393500000-farm-at-varrea-40s-exp/3efb/0655-4622-hidden-farm-drive/robie_ele_mc.jpg?iar=1&sc=1&thn=1&w=425&rev=318527184dc44cde963f354eddc01ba9&hash=55E4A576D7EA445EE2361C723F0C8B50",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393500000-farm-at-varrea-40s-exp/3efb/0655-4622-hidden-farm-drive/robie_ele_mc.jpg?iar=1&sc=1&thn=1&w=425&rev=318527184dc44cde963f354eddc01ba9&hash=55E4A576D7EA445EE2361C723F0C8B50"
-          ]
-        },
-        {
-          "lot": "166",
-          "address": "3518 Hazy Glen Lane",
-          "plan": "",
-          "price": 435000,
-          "priceLabel": "$435,000",
-          "beds": 4,
-          "homeSlug": "3518-hazy-glen-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/qmis/3518-hazy-glen-lane",
-          "baths": "3",
-          "sqft": "2,537",
-          "story": "1",
-          "garage": "3",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393530000-farm-at-varrea-60s-trdtn/2558/0106-3518-hazy-glen-lane/fl_tampanorth_drhorton_hawthorne_b.jpg?iar=1&sc=1&thn=1&w=425&rev=aa0e02a811d44e08b8e66c60140006b7&hash=F46C6510299FAF997F72D0CC4028EA6A",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393530000-farm-at-varrea-60s-trdtn/2558/0106-3518-hazy-glen-lane/fl_tampanorth_drhorton_hawthorne_b.jpg?iar=1&sc=1&thn=1&w=425&rev=aa0e02a811d44e08b8e66c60140006b7&hash=F46C6510299FAF997F72D0CC4028EA6A"
           ]
         },
         {
@@ -4428,24 +4305,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393520000-farm-at-varrea-50s-trdtn/3129/0117-3519-harvest-gardens-loop/fl_drhorton_tampanorth_holden_h.jpg?iar=1&sc=1&thn=1&w=425&rev=3e59954ab59448d0abe726091ec9e55c&hash=CF107A62FF499C218FEB3B0B128C9715",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393520000-farm-at-varrea-50s-trdtn/3129/0117-3519-harvest-gardens-loop/fl_drhorton_tampanorth_holden_h.jpg?iar=1&sc=1&thn=1&w=425&rev=3e59954ab59448d0abe726091ec9e55c&hash=CF107A62FF499C218FEB3B0B128C9715"
-          ]
-        },
-        {
-          "lot": "156",
-          "address": "4407 Hidden Farm Drive",
-          "plan": "",
-          "price": 455000,
-          "priceLabel": "$455,000",
-          "beds": 4,
-          "homeSlug": "4407-hidden-farm-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/qmis/4407-hidden-farm-drive",
-          "baths": "3",
-          "sqft": "3,313",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393520000-farm-at-varrea-50s-trdtn/3129/0216-4407-hidden-farm-drive/fl_drhorton_tampanorth_holden_h.jpg?iar=1&sc=1&thn=1&w=425&rev=2badc27c44254684bdbd49ecc7d51346&hash=8F1894507258FB4604A1881782C312D6",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393520000-farm-at-varrea-50s-trdtn/3129/0216-4407-hidden-farm-drive/fl_drhorton_tampanorth_holden_h.jpg?iar=1&sc=1&thn=1&w=425&rev=2badc27c44254684bdbd49ecc7d51346&hash=8F1894507258FB4604A1881782C312D6"
           ]
         },
         {
@@ -4774,7 +4633,7 @@
       "slug": "fish-lake-cove",
       "name": "Fish Lake Cove",
       "address": "978 Pinewood Street, Kissimmee, FL 34744",
-      "availableCount": 4,
+      "availableCount": 3,
       "lowestPrice": 325000,
       "highestPrice": 342990,
       "beds": [
@@ -4830,24 +4689,6 @@
           "sqft": "1,489",
           "story": "2",
           "garage": "2"
-        },
-        {
-          "lot": "26",
-          "address": "2237 Rita Ln",
-          "plan": "",
-          "price": 325000,
-          "priceLabel": "$325,000",
-          "beds": 3,
-          "homeSlug": "2237-rita-ln",
-          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/kissimmee/fish-lake-cove/qmis/2237-rita-ln",
-          "baths": "2.5",
-          "sqft": "1,489",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38530-fish-lake-cove/385300000-fish-lake-cove-rl-ths/1489/0026-2237-rita-ln/1_1_sterling_fish_lakeexterior.jpg?iar=1&sc=1&thn=1&w=425&rev=9b2a59a638a74acba2c41681e37226fe&hash=BBB901B1423CCF9A7AE972FEF53CB406",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38530-fish-lake-cove/385300000-fish-lake-cove-rl-ths/1489/0026-2237-rita-ln/1_1_sterling_fish_lakeexterior.jpg?iar=1&sc=1&thn=1&w=425&rev=9b2a59a638a74acba2c41681e37226fe&hash=BBB901B1423CCF9A7AE972FEF53CB406"
-          ]
         }
       ],
       "models": [
@@ -6734,7 +6575,7 @@
       "slug": "hawthorne-ranch",
       "name": "Hawthorne Ranch",
       "address": "6008 Gaura Way, Lakeland, FL 33811",
-      "availableCount": 14,
+      "availableCount": 15,
       "lowestPrice": 310990,
       "highestPrice": 438400,
       "beds": [
@@ -6941,6 +6782,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362080000-hawthorne-ph3-50s-tradition/2767/0026-5392-cloudberry-avenue/coral_h_stone.jpg?iar=1&sc=1&thn=1&w=425&rev=66f13271d0d74958a2f277aa11e6aca4&hash=E89BC65188909BC898E1D588E7C3DBA4",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362080000-hawthorne-ph3-50s-tradition/2767/0026-5392-cloudberry-avenue/coral_h_stone.jpg?iar=1&sc=1&thn=1&w=425&rev=66f13271d0d74958a2f277aa11e6aca4&hash=E89BC65188909BC898E1D588E7C3DBA4"
+          ]
+        },
+        {
+          "lot": "442",
+          "address": "5400 Cloudberry Avenue",
+          "plan": "",
+          "price": 430490,
+          "priceLabel": "$430,490",
+          "beds": 4,
+          "homeSlug": "5400-cloudberry-avenue",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/hawthorne-ranch/qmis/5400-cloudberry-avenue",
+          "baths": "3",
+          "sqft": "2,756",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362080000-hawthorne-ph3-50s-tradition/2767/0028-5400-cloudberry-avenue/coral_h_stone1.jpg?iar=1&sc=1&thn=1&w=425&rev=0b72a1618aa844758bb4b55ff98d56fd&hash=4B25D0EC649EECA106756466A425FF64",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362080000-hawthorne-ph3-50s-tradition/2767/0028-5400-cloudberry-avenue/coral_h_stone1.jpg?iar=1&sc=1&thn=1&w=425&rev=0b72a1618aa844758bb4b55ff98d56fd&hash=4B25D0EC649EECA106756466A425FF64"
           ]
         },
         {
@@ -7343,7 +7202,7 @@
       "slug": "holloway-landing",
       "name": "Holloway Landing",
       "address": "1151 Wild Clover Way, Plant City, FL 33566",
-      "availableCount": 5,
+      "availableCount": 4,
       "lowestPrice": 310000,
       "highestPrice": 350000,
       "beds": [
@@ -7351,26 +7210,6 @@
         4
       ],
       "lots": [
-        {
-          "lot": "38",
-          "address": "1121 Arrowhead Vine Ct",
-          "plan": "",
-          "price": 325000,
-          "priceLabel": "$325,000",
-          "beds": 4,
-          "homeSlug": "1121-arrowhead-vine-ct",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/holloway-landing/qmis/1121-arrowhead-vine-ct",
-          "baths": "2",
-          "sqft": "1,665",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39388-holloway-landing/393880000-holloway-landing-60s-exp/3emb/0038-1121-arrowhead-vine-ct/north-harper-g-stucco-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=7d29ca9a13f84e5c8592037a0e6dd6f3&hash=6DD68746CC2FC78AC0F7A249EB2C3BA2",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39388-holloway-landing/393880000-holloway-landing-60s-exp/3emb/0038-1121-arrowhead-vine-ct/north-harper-g-stucco-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=7d29ca9a13f84e5c8592037a0e6dd6f3&hash=6DD68746CC2FC78AC0F7A249EB2C3BA2"
-          ],
-          "incentive": 32990,
-          "incentiveLabel": "(32,990)"
-        },
         {
           "lot": "36",
           "address": "1117 Arrowhead Vine Ct",
@@ -7638,8 +7477,8 @@
       "slug": "kindred",
       "name": "Kindred",
       "address": "1848 Southbury Drive, Kissimmee, FL 34744",
-      "availableCount": 15,
-      "lowestPrice": 347990,
+      "availableCount": 21,
+      "lowestPrice": 345990,
       "highestPrice": 494790,
       "beds": [
         3,
@@ -7684,6 +7523,24 @@
           ]
         },
         {
+          "lot": "640",
+          "address": "1543 Beechmont Dr",
+          "plan": "",
+          "price": 394990,
+          "priceLabel": "$394,990",
+          "beds": 3,
+          "homeSlug": "1543-beechmont-dr",
+          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/kissimmee/kindred/qmis/1543-beechmont-dr",
+          "baths": "2",
+          "sqft": "1,504",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38075-kindred/383820000-kindred-40s/3eab/0059-1543-beechmont-dr/1_1_allexexterior_c.jpg?iar=1&sc=1&thn=1&w=425&rev=55443a58632d4e2ebfe76668aab553d3&hash=376908286012DE485D1E34F2B9CDD015",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38075-kindred/383820000-kindred-40s/3eab/0059-1543-beechmont-dr/1_1_allexexterior_c.jpg?iar=1&sc=1&thn=1&w=425&rev=55443a58632d4e2ebfe76668aab553d3&hash=376908286012DE485D1E34F2B9CDD015"
+          ]
+        },
+        {
           "lot": "591",
           "address": "1828 Kindle Street",
           "plan": "",
@@ -7699,6 +7556,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38075-kindred/383820000-kindred-40s/3eab/0578-1828-kindle-street/1_1_allexexterior-elevationd.jpg?iar=1&sc=1&thn=1&w=425&rev=5e2c5c311b3a4676806767ade271e984&hash=0FF79AE2054D87CD05EF451BD9CE8A45",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38075-kindred/383820000-kindred-40s/3eab/0578-1828-kindle-street/1_1_allexexterior-elevationd.jpg?iar=1&sc=1&thn=1&w=425&rev=5e2c5c311b3a4676806767ade271e984&hash=0FF79AE2054D87CD05EF451BD9CE8A45"
+          ]
+        },
+        {
+          "lot": "218",
+          "address": "1843 Southbury Drive",
+          "plan": "",
+          "price": 345990,
+          "priceLabel": "$345,990",
+          "beds": 3,
+          "homeSlug": "1843-southbury-drive",
+          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/kissimmee/kindred/qmis/1843-southbury-drive",
+          "baths": "2.5",
+          "sqft": "1,553",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38075-kindred/380760000-kindred-th/1489/0497-1843-southbury-drive/1_1_sterling_kindred.jpg?iar=1&sc=1&thn=1&w=425&rev=a018fc204b53437bbfe76b0c84e90726&hash=29A903BB569579621E22AFFB843F6CBF",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38075-kindred/380760000-kindred-th/1489/0497-1843-southbury-drive/1_1_sterling_kindred.jpg?iar=1&sc=1&thn=1&w=425&rev=a018fc204b53437bbfe76b0c84e90726&hash=29A903BB569579621E22AFFB843F6CBF"
           ]
         },
         {
@@ -7897,6 +7772,78 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38075-kindred/385680000-kindred-40s-rl/3rab/0007-1968-southbury-drive/astor_a_web.jpg?iar=1&sc=1&thn=1&w=425&rev=ef6a01f7052746efa248eaf10544e55e&hash=F29FCEF0815B7AAC81EBF47CF9D6EC03",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38075-kindred/385680000-kindred-40s-rl/3rab/0007-1968-southbury-drive/astor_a_web.jpg?iar=1&sc=1&thn=1&w=425&rev=ef6a01f7052746efa248eaf10544e55e&hash=F29FCEF0815B7AAC81EBF47CF9D6EC03"
+          ]
+        },
+        {
+          "lot": "664",
+          "address": "1988 Egret Meadows Ave",
+          "plan": "",
+          "price": 415990,
+          "priceLabel": "$415,990",
+          "beds": 4,
+          "homeSlug": "1988-egret-meadows-ave",
+          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/kissimmee/kindred/qmis/1988-egret-meadows-ave",
+          "baths": "2",
+          "sqft": "1,665",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38075-kindred/383820000-kindred-40s/3emb/0060-1988-egret-meadows-ave/1_1_harper_exteriorc.jpg?iar=1&sc=1&thn=1&w=425&rev=608f7a96735844c2b37c116bcb351e58&hash=C88DF08772C367C538DCDC707D1F29C0",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38075-kindred/383820000-kindred-40s/3emb/0060-1988-egret-meadows-ave/1_1_harper_exteriorc.jpg?iar=1&sc=1&thn=1&w=425&rev=608f7a96735844c2b37c116bcb351e58&hash=C88DF08772C367C538DCDC707D1F29C0"
+          ]
+        },
+        {
+          "lot": "635",
+          "address": "1990 Fountains Dr",
+          "plan": "",
+          "price": 411990,
+          "priceLabel": "$411,990",
+          "beds": 4,
+          "homeSlug": "1990-fountains-dr",
+          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/kissimmee/kindred/qmis/1990-fountains-dr",
+          "baths": "2",
+          "sqft": "1,665",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38075-kindred/383820000-kindred-40s/3emb/0054-1990-fountains-dr/1_1_harper_exteriorc.jpg?iar=1&sc=1&thn=1&w=425&rev=bd5a8b9ab7fc4aec86466e3b64036672&hash=4C40B35C2E5FE3308F628F361DA01C5A",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38075-kindred/383820000-kindred-40s/3emb/0054-1990-fountains-dr/1_1_harper_exteriorc.jpg?iar=1&sc=1&thn=1&w=425&rev=bd5a8b9ab7fc4aec86466e3b64036672&hash=4C40B35C2E5FE3308F628F361DA01C5A"
+          ]
+        },
+        {
+          "lot": "634",
+          "address": "1993 Egret Meadows Ave",
+          "plan": "",
+          "price": 413990,
+          "priceLabel": "$413,990",
+          "beds": 4,
+          "homeSlug": "1993-egret-meadows-ave",
+          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/kissimmee/kindred/qmis/1993-egret-meadows-ave",
+          "baths": "2",
+          "sqft": "1,665",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38075-kindred/383820000-kindred-40s/3emb/0053-1993-egret-meadows-ave/harper_g_-_edited_-_web.jpg?iar=1&sc=1&thn=1&w=425&rev=6d0e4c8322c94afc86d714e2d6dc7f68&hash=F9D186CF2AF95F23D43FD15950218D57",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38075-kindred/383820000-kindred-40s/3emb/0053-1993-egret-meadows-ave/harper_g_-_edited_-_web.jpg?iar=1&sc=1&thn=1&w=425&rev=6d0e4c8322c94afc86d714e2d6dc7f68&hash=F9D186CF2AF95F23D43FD15950218D57"
+          ]
+        },
+        {
+          "lot": "8",
+          "address": "2159 Serenity Garden Drive",
+          "plan": "",
+          "price": 415000,
+          "priceLabel": "$415,000",
+          "beds": 4,
+          "homeSlug": "2159-serenity-garden-drive",
+          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/kissimmee/kindred/qmis/2159-serenity-garden-drive",
+          "baths": "2",
+          "sqft": "1,665",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38075-kindred/383820000-kindred-40s/3emb/0601-2159-serenity-garden-drive/1_1_harper_exteriorc.jpg?iar=1&sc=1&thn=1&w=425&rev=4678a1ab6ce54a23ba97c2d6099526dd&hash=4BD3943E528E0539C87614FFB71C546A",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38075-kindred/383820000-kindred-40s/3emb/0601-2159-serenity-garden-drive/1_1_harper_exteriorc.jpg?iar=1&sc=1&thn=1&w=425&rev=4678a1ab6ce54a23ba97c2d6099526dd&hash=4BD3943E528E0539C87614FFB71C546A"
           ]
         },
         {
@@ -9472,7 +9419,7 @@
       "slug": "nona-west",
       "name": "Nona West",
       "address": "14348 Canvas Street, Orlando, FL 32824",
-      "availableCount": 4,
+      "availableCount": 3,
       "lowestPrice": 397990,
       "highestPrice": 414990,
       "beds": [
@@ -9532,24 +9479,6 @@
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38118-nona-west-th/381180000-nona-west-th/1673/0040-3576-chroma-street/1_1_glen_exterior2.jpg?iar=1&sc=1&thn=1&w=425&rev=31fed363f9fe4c628509e1010397b966&hash=C3162A27AE9A0E8BD0F7C7CB2BFE6044"
           ]
-        },
-        {
-          "lot": "39",
-          "address": "3582 Chroma Street",
-          "plan": "",
-          "price": 402990,
-          "priceLabel": "$402,990",
-          "beds": 3,
-          "homeSlug": "3582-chroma-street",
-          "sourceUrl": "https://www.drhorton.com/florida/orange-county/orlando/nona-west/qmis/3582-chroma-street",
-          "baths": "2.5",
-          "sqft": "1,673",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38118-nona-west-th/381180000-nona-west-th/1673/0039-3582-chroma-street/1_1_glenstoneexterior_1.jpg?iar=1&sc=1&thn=1&w=425&rev=b963de9204bf4d3ab175f29d54ccde91&hash=47A3A5150BE52494301D261AE5731971",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38118-nona-west-th/381180000-nona-west-th/1673/0039-3582-chroma-street/1_1_glenstoneexterior_1.jpg?iar=1&sc=1&thn=1&w=425&rev=b963de9204bf4d3ab175f29d54ccde91&hash=47A3A5150BE52494301D261AE5731971"
-          ]
         }
       ],
       "models": [
@@ -9589,9 +9518,9 @@
       "slug": "oaks-preserve",
       "name": "Oaks Preserve",
       "address": "5131 SW 51st Road, Gainesville, FL 32608",
-      "availableCount": 6,
+      "availableCount": 4,
       "lowestPrice": 375990,
-      "highestPrice": 474990,
+      "highestPrice": 419990,
       "beds": [
         3,
         4,
@@ -9637,57 +9566,21 @@
           ]
         },
         {
-          "lot": "257",
-          "address": "5388 SW 52nd Court",
+          "lot": "248",
+          "address": "5428 SW 55th Terrace",
           "plan": "",
-          "price": 474990,
-          "priceLabel": "$474,990",
+          "price": 414890,
+          "priceLabel": "$414,890",
           "beds": 4,
-          "homeSlug": "5388-sw-52nd-court",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/gainesville/oaks-preserve/qmis/5388-sw-52nd-court",
+          "homeSlug": "5428-sw-55th-terrace",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/gainesville/oaks-preserve/qmis/5428-sw-55th-terrace",
           "baths": "3",
-          "sqft": "3,209",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34783-oaks-preserve/974720000-oaks-preserve-60s-drh/3129/0030-5388-sw-52nd-court/holden-ks-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=881bc302813f43a0b3dfe5950030519c&hash=DE9EA23A45ABCB5C0BC272195F5697D6",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34783-oaks-preserve/974720000-oaks-preserve-60s-drh/3129/0030-5388-sw-52nd-court/holden-ks-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=881bc302813f43a0b3dfe5950030519c&hash=DE9EA23A45ABCB5C0BC272195F5697D6"
-          ]
-        },
-        {
-          "lot": "265",
-          "address": "5437 SW 54th Road",
-          "plan": "",
-          "price": 389070,
-          "priceLabel": "$389,070",
-          "beds": 4,
-          "homeSlug": "5437-sw-54th-road",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/gainesville/oaks-preserve/qmis/5437-sw-54th-road",
-          "baths": "2",
-          "sqft": "1,744",
+          "sqft": "1,956",
           "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34783-oaks-preserve/974710000-oaks-preserve-50s-exp/4ebb/0061-5437-sw-54th-road/1fl_west-florida_drhorton_express-series_cali_js.jpg?iar=1&sc=1&thn=1&w=425&rev=cd8a379199c74ed6ac983266af1bc806&hash=34E175A888B5C6C49D4B6BA5FC849804",
+          "garage": "3",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34783-oaks-preserve/975120000-oaks-preserve-60s-exp/5emb/0011-5428-sw-55th-terrace/madison-js-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=8ae12787b95e4b0b9382651361dd1d44&hash=E275FB073ABA7F60D042F9409799CA3D",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34783-oaks-preserve/974710000-oaks-preserve-50s-exp/4ebb/0061-5437-sw-54th-road/1fl_west-florida_drhorton_express-series_cali_js.jpg?iar=1&sc=1&thn=1&w=425&rev=cd8a379199c74ed6ac983266af1bc806&hash=34E175A888B5C6C49D4B6BA5FC849804"
-          ]
-        },
-        {
-          "lot": "264",
-          "address": "5449 SW 54th Road",
-          "plan": "",
-          "price": 419990,
-          "priceLabel": "$419,990",
-          "beds": 5,
-          "homeSlug": "5449-sw-54th-road",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/gainesville/oaks-preserve/qmis/5449-sw-54th-road",
-          "baths": "3",
-          "sqft": "2,516",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34783-oaks-preserve/974710000-oaks-preserve-50s-exp/4ehb/0060-5449-sw-54th-road/2fl_west-florida_dr-horton_express_hayden-ks.jpg?iar=1&sc=1&thn=1&w=425&rev=abb6b10299854b37ba48cf809e35dc63&hash=CDEDE25D732F266A0A36AB3BECF48587",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34783-oaks-preserve/974710000-oaks-preserve-50s-exp/4ehb/0060-5449-sw-54th-road/2fl_west-florida_dr-horton_express_hayden-ks.jpg?iar=1&sc=1&thn=1&w=425&rev=abb6b10299854b37ba48cf809e35dc63&hash=CDEDE25D732F266A0A36AB3BECF48587"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34783-oaks-preserve/975120000-oaks-preserve-60s-exp/5emb/0011-5428-sw-55th-terrace/madison-js-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=8ae12787b95e4b0b9382651361dd1d44&hash=E275FB073ABA7F60D042F9409799CA3D"
           ]
         },
         {
@@ -9947,7 +9840,7 @@
       "slug": "poinciana-enclave",
       "name": "Poinciana Enclave",
       "address": "2004 Aster Way, Poinciana, FL 34759",
-      "availableCount": 17,
+      "availableCount": 18,
       "lowestPrice": 294000,
       "highestPrice": 398990,
       "beds": [
@@ -10243,6 +10136,24 @@
           ]
         },
         {
+          "lot": "22",
+          "address": "805 Massy Ct",
+          "plan": "",
+          "price": 352625,
+          "priceLabel": "$352,625",
+          "beds": 4,
+          "homeSlug": "805-massy-ct",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/poinciana/poinciana-enclave/qmis/805-massy-ct",
+          "baths": "2",
+          "sqft": "1,828",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38373-osceola-county-spot-lots/383730000-osceola-county-spot-lots/4ebb/0257-805-massy-ct/1_1_caliexterior_elevation_h.jpg?iar=1&sc=1&thn=1&w=425&rev=d4755d0e152a439a8fcc68789459f57c&hash=67C16A86176AFA808791B47C73C65C24",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38373-osceola-county-spot-lots/383730000-osceola-county-spot-lots/4ebb/0257-805-massy-ct/1_1_caliexterior_elevation_h.jpg?iar=1&sc=1&thn=1&w=425&rev=d4755d0e152a439a8fcc68789459f57c&hash=67C16A86176AFA808791B47C73C65C24"
+          ]
+        },
+        {
           "lot": "7",
           "address": "937 Van Loon Court",
           "plan": "",
@@ -10337,14 +10248,32 @@
       "slug": "preston-cove",
       "name": "Preston Cove",
       "address": "288 Conway Ave, Saint Cloud, FL 34771",
-      "availableCount": 5,
-      "lowestPrice": 329990,
+      "availableCount": 6,
+      "lowestPrice": 324990,
       "highestPrice": 443490,
       "beds": [
         3,
         4
       ],
       "lots": [
+        {
+          "lot": "02",
+          "address": "279 Preston Cove Drive",
+          "plan": "",
+          "price": 324990,
+          "priceLabel": "$324,990",
+          "beds": 3,
+          "homeSlug": "279-preston-cove-drive",
+          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/saint-cloud/preston-cove/qmis/279-preston-cove-drive",
+          "baths": "2.5",
+          "sqft": "1,553",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385180000-preston-cove-rl-ths/1489/0002-279-preston-cove-drive/1_1_sterling_preston_cove_exterior.jpg?iar=1&sc=1&thn=1&w=425&rev=237dabe426de46da92772efd96f98d2f&hash=6DDC10A51FDBC99B98727F854C245881",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385180000-preston-cove-rl-ths/1489/0002-279-preston-cove-drive/1_1_sterling_preston_cove_exterior.jpg?iar=1&sc=1&thn=1&w=425&rev=237dabe426de46da92772efd96f98d2f&hash=6DDC10A51FDBC99B98727F854C245881"
+          ]
+        },
         {
           "lot": "121",
           "address": "5694 Anders Way",
@@ -10492,9 +10421,9 @@
           "sqft": "2,490",
           "story": "1",
           "garage": "3",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385160000-preston-cove-70s/e502/1_1_covington_l.jpg?as=1&w=425&rev=092f6b50ffb945949588fed6a57c042c&hash=18862F4D4363A6881E588F1A82CD1B10",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385160000-preston-cove-70s/e502/1_1_covington_exterior_g.jpg?as=1&w=425&rev=2ba0186440014c149649dad283f397c8&hash=D9280B0A25A1F8902F14629BFA23187E",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385160000-preston-cove-70s/e502/1_1_covington_l.jpg?as=1&w=425&rev=092f6b50ffb945949588fed6a57c042c&hash=18862F4D4363A6881E588F1A82CD1B10"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385160000-preston-cove-70s/e502/1_1_covington_exterior_g.jpg?as=1&w=425&rev=2ba0186440014c149649dad283f397c8&hash=D9280B0A25A1F8902F14629BFA23187E"
           ]
         },
         {
@@ -10522,9 +10451,9 @@
           "sqft": "2,601",
           "story": "2",
           "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385150000-preston-cove-50s/4ehb/1_1_haydenexterior_g.jpg?as=1&w=425&rev=ec38a4fd4bb6476b8912b19b99b84c59&hash=33FE8C4441375E71607F6E85A0250341",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385150000-preston-cove-50s/4ehb/1_1_hayden_exterior_h2.jpg?as=1&w=425&rev=7421c2afb06a4797b1a7cd8ec4699d29&hash=51CBD755AEA9F84B8B7EF9D161D0A354",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385150000-preston-cove-50s/4ehb/1_1_haydenexterior_g.jpg?as=1&w=425&rev=ec38a4fd4bb6476b8912b19b99b84c59&hash=33FE8C4441375E71607F6E85A0250341"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385150000-preston-cove-50s/4ehb/1_1_hayden_exterior_h2.jpg?as=1&w=425&rev=7421c2afb06a4797b1a7cd8ec4699d29&hash=51CBD755AEA9F84B8B7EF9D161D0A354"
           ]
         },
         {
@@ -10537,9 +10466,9 @@
           "sqft": "2,077",
           "story": "1",
           "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385150000-preston-cove-50s/e402/lakeside_g_withstone_web.jpg?as=1&w=425&rev=09b2d6d7cecf400394f47d91df3c6ba7&hash=8F56A6F0E9403DCA1C23DFCEC3D92223",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385150000-preston-cove-50s/e402/1_1_lakeside_exterior_h1.jpg?as=1&w=425&rev=3fe744960fed490d83c18770bc5cff07&hash=36E67B2549D9EE2731969B230629B9E5",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385150000-preston-cove-50s/e402/lakeside_g_withstone_web.jpg?as=1&w=425&rev=09b2d6d7cecf400394f47d91df3c6ba7&hash=8F56A6F0E9403DCA1C23DFCEC3D92223"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385150000-preston-cove-50s/e402/1_1_lakeside_exterior_h1.jpg?as=1&w=425&rev=3fe744960fed490d83c18770bc5cff07&hash=36E67B2549D9EE2731969B230629B9E5"
           ]
         },
         {
@@ -10884,9 +10813,9 @@
           "sqft": "2,605",
           "story": "2",
           "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97463-sunset-hills/974630000-sunset-hills/4ehb/0207-15994-se-101st-circle/hayden-k-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=12ff04c570dc4806a2269a1d1089342a&hash=C1D5372F98DBE8D537C0BDA14CBA7458",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97463-sunset-hills/974630000-sunset-hills/4ehb/0207-15994-se-101st-circle/hayden-k-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=6b8a34affa8b491bbf6654de558b03b7&hash=B5812FBAEDEB2BC4797E797849130484",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97463-sunset-hills/974630000-sunset-hills/4ehb/0207-15994-se-101st-circle/hayden-k-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=12ff04c570dc4806a2269a1d1089342a&hash=C1D5372F98DBE8D537C0BDA14CBA7458"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97463-sunset-hills/974630000-sunset-hills/4ehb/0207-15994-se-101st-circle/hayden-k-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=6b8a34affa8b491bbf6654de558b03b7&hash=B5812FBAEDEB2BC4797E797849130484"
           ]
         },
         {
@@ -10902,9 +10831,9 @@
           "sqft": "1,498",
           "story": "1",
           "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97463-sunset-hills/974630000-sunset-hills/e407/0205-15982-se-101st-circle/2fl_west-florida_drh_express-series_freeport-b.jpg?iar=1&sc=1&thn=1&w=425&rev=259533e3f8de4322aefab0bd558b4e49&hash=346757657F2B27B6352F4BD80EFEFAE4",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97463-sunset-hills/974630000-sunset-hills/e407/0205-15982-se-101st-circle/2fl_west-florida_drh_express-series_freeport-b.jpg?iar=1&sc=1&thn=1&w=425&rev=bdada25315bb4dd5bc879feb26435bcb&hash=05909CB7FA78E46B9DCA27429B1EB10C",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97463-sunset-hills/974630000-sunset-hills/e407/0205-15982-se-101st-circle/2fl_west-florida_drh_express-series_freeport-b.jpg?iar=1&sc=1&thn=1&w=425&rev=259533e3f8de4322aefab0bd558b4e49&hash=346757657F2B27B6352F4BD80EFEFAE4"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97463-sunset-hills/974630000-sunset-hills/e407/0205-15982-se-101st-circle/2fl_west-florida_drh_express-series_freeport-b.jpg?iar=1&sc=1&thn=1&w=425&rev=bdada25315bb4dd5bc879feb26435bcb&hash=05909CB7FA78E46B9DCA27429B1EB10C"
           ]
         }
       ],
@@ -10970,6 +10899,21 @@
           ]
         },
         {
+          "slug": "e410",
+          "name": "Fletcher",
+          "startingLabel": "Starting in the $277s",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/summerfield/sunset-hills/floor-plans/e410",
+          "beds": 4,
+          "baths": "2",
+          "sqft": "1,574",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97463-sunset-hills/974630000-sunset-hills/e410/fletcher_ele_a.jpg?as=1&w=425&rev=d755fe98084345ed828fd18c8b7208f1&hash=DA69931836BF9D444D036572DE89020B",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97463-sunset-hills/974630000-sunset-hills/e410/fletcher_ele_a.jpg?as=1&w=425&rev=d755fe98084345ed828fd18c8b7208f1&hash=DA69931836BF9D444D036572DE89020B"
+          ]
+        },
+        {
           "slug": "e407",
           "name": "Freeport II",
           "startingLabel": "Starting in the $267s",
@@ -11005,11 +10949,32 @@
       "slug": "tara-esmeralda",
       "name": "Tara Esmeralda",
       "address": "1889 NW 136th Blvd, Newberry, FL 32669",
-      "availableCount": 0,
-      "lowestPrice": null,
-      "highestPrice": null,
-      "beds": [],
-      "lots": [],
+      "availableCount": 1,
+      "lowestPrice": 341070,
+      "highestPrice": 341070,
+      "beds": [
+        3
+      ],
+      "lots": [
+        {
+          "lot": "27",
+          "address": "1353 NW 142Nd Ter",
+          "plan": "",
+          "price": 341070,
+          "priceLabel": "$341,070",
+          "beds": 3,
+          "homeSlug": "1353-nw-142nd-ter",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/newberry/tara-esmeralda/qmis/1353-nw-142nd-ter",
+          "baths": "2",
+          "sqft": "1,619",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34789-tara-esmeralda/347890000-tara-esmeralda/4eab/0027-1353-nw-142nd-ter/fl_west-florida_drh_express-series_aria_02-elevation_ks.jpg?iar=1&sc=1&thn=1&w=425&rev=4e0d1d521cfd432ca11f83e29ae70101&hash=71D9EC010B0AEB22C56715C625E32354",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34789-tara-esmeralda/347890000-tara-esmeralda/4eab/0027-1353-nw-142nd-ter/fl_west-florida_drh_express-series_aria_02-elevation_ks.jpg?iar=1&sc=1&thn=1&w=425&rev=4e0d1d521cfd432ca11f83e29ae70101&hash=71D9EC010B0AEB22C56715C625E32354"
+          ]
+        }
+      ],
       "models": [
         {
           "slug": "4eab",
@@ -12065,24 +12030,6 @@
           "incentiveLabel": "(17,255)"
         },
         {
-          "lot": "113",
-          "address": "8276 Gower Trail",
-          "plan": "",
-          "price": 199990,
-          "priceLabel": "$199,990",
-          "beds": 3,
-          "homeSlug": "8276-gower-trail",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/wildwood/twisted-oaks/qmis/8276-gower-trail",
-          "baths": "2.5",
-          "sqft": "1,464",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974610000-twisted-oaks-sumter--ths/t20b/0035-8276-gower-trail/pearson-6_unit-th-stucco-sch2--gen3-elev_day_cropped.png?iar=1&sc=1&thn=1&w=425&rev=53ca737d56974659abc8f021f3965ad0&hash=6AB9E0A2890264395F17F6734BC24643",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974610000-twisted-oaks-sumter--ths/t20b/0035-8276-gower-trail/pearson-6_unit-th-stucco-sch2--gen3-elev_day_cropped.png?iar=1&sc=1&thn=1&w=425&rev=53ca737d56974659abc8f021f3965ad0&hash=6AB9E0A2890264395F17F6734BC24643"
-          ]
-        },
-        {
           "lot": "114",
           "address": "8280 Gower Trail",
           "plan": "",
@@ -12248,8 +12195,8 @@
           "lot": "280",
           "address": "3022 Biltmore Lane",
           "plan": "",
-          "price": 257990,
-          "priceLabel": "$257,990",
+          "price": 254990,
+          "priceLabel": "$254,990",
           "beds": 3,
           "homeSlug": "3022-biltmore-lane",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/wildwood/twisted-oaks/qmis/3022-biltmore-lane",
@@ -12332,6 +12279,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3jb/0038-8782-pinecrest-trail/jennings-_d_no_hardware_.jpg?iar=1&sc=1&thn=1&w=425&rev=390a62ad34604190b88916ae54098793&hash=BD5668372E3292BB96AFA206F12E93CC",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3jb/0038-8782-pinecrest-trail/jennings-_d_no_hardware_.jpg?iar=1&sc=1&thn=1&w=425&rev=390a62ad34604190b88916ae54098793&hash=BD5668372E3292BB96AFA206F12E93CC"
+          ]
+        },
+        {
+          "lot": "273",
+          "address": "3050 Biltmore Lane",
+          "plan": "",
+          "price": 283045,
+          "priceLabel": "$283,045",
+          "beds": 3,
+          "homeSlug": "3050-biltmore-lane",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/wildwood/twisted-oaks/qmis/3050-biltmore-lane",
+          "baths": "2",
+          "sqft": "1,504",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974480000-twisted-oaks---sumter-40s-exp/3eab/0058-3050-biltmore-lane/allex-d-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=3ac48c331afb412e890b1e75ba2632c1&hash=457F3A5AC56FD977EB3DD92EF8E4C446",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974480000-twisted-oaks---sumter-40s-exp/3eab/0058-3050-biltmore-lane/allex-d-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=3ac48c331afb412e890b1e75ba2632c1&hash=457F3A5AC56FD977EB3DD92EF8E4C446"
           ]
         },
         {
@@ -13157,7 +13122,7 @@
       "slug": "waterleigh",
       "name": "Waterleigh",
       "address": "10482 Atwater Bay Dr., Winter Garden, FL 34787",
-      "availableCount": 19,
+      "availableCount": 18,
       "lowestPrice": 429990,
       "highestPrice": 886901,
       "beds": [
@@ -13166,26 +13131,6 @@
         5
       ],
       "lots": [
-        {
-          "lot": "270",
-          "address": "11899 Shine View Lane",
-          "plan": "",
-          "price": 689441,
-          "priceLabel": "$689,441",
-          "beds": 4,
-          "homeSlug": "11899-shine-view-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/orange-county/winter-garden/waterleigh/qmis/11899-shine-view-lane",
-          "baths": "3",
-          "sqft": "2,113",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38116-waterleigh/382620000-waterleigh-50s/2113/1109-11899-shine-view-lane/bellmore_waterleigh_web_k.jpg?iar=1&sc=1&thn=1&w=425&rev=30b64df9026c4aa3a657061612748f8f&hash=A65DFDB94E10D6677855C10228214A03",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38116-waterleigh/382620000-waterleigh-50s/2113/1109-11899-shine-view-lane/bellmore_waterleigh_web_k.jpg?iar=1&sc=1&thn=1&w=425&rev=30b64df9026c4aa3a657061612748f8f&hash=A65DFDB94E10D6677855C10228214A03"
-          ],
-          "incentive": 15000,
-          "incentiveLabel": "(15,000)"
-        },
         {
           "lot": "282",
           "address": "11827 Shine View Lane",

@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-20T18:03:41.503Z",
+  "updatedAt": "2026-12-21T21:55:07.593Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-20T18:03:41.503Z",
+  "publicUpdatedAt": "2026-12-21T21:55:07.593Z",
   "photoCount": 79,
   "communities": [
     {
       "slug": "autumn-glen",
       "name": "Autumn Glen",
       "address": "11466 SE 72nd Avenue, Belleview, FL 34420",
-      "availableCount": 4,
-      "lowestPrice": 278990,
+      "availableCount": 3,
+      "lowestPrice": 279990,
       "highestPrice": 334990,
       "beds": [
         4,
@@ -54,24 +54,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34738-autumn-glen/347380000-autumn-glen/4ebb/0239-7090-se-112th-lane/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=018a05b4d25e4ef283a316675631feb3&hash=192DDC69AA0D2AC9DC24D039E6A02298",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34738-autumn-glen/347380000-autumn-glen/4ebb/0239-7090-se-112th-lane/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=018a05b4d25e4ef283a316675631feb3&hash=192DDC69AA0D2AC9DC24D039E6A02298"
-          ]
-        },
-        {
-          "lot": "84",
-          "address": "7174 SE 112th Lane",
-          "plan": "",
-          "price": 278990,
-          "priceLabel": "$278,990",
-          "beds": 4,
-          "homeSlug": "7174-se-112th-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/belleview/autumn-glen/qmis/7174-se-112th-lane",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34738-autumn-glen/347380000-autumn-glen/4ebb/0248-7174-se-112th-lane/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=bb1554bce8ea443784569d001564ba8f&hash=19791936B5F1D8C3624E9F727A3917FE",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34738-autumn-glen/347380000-autumn-glen/4ebb/0248-7174-se-112th-lane/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=bb1554bce8ea443784569d001564ba8f&hash=19791936B5F1D8C3624E9F727A3917FE"
           ]
         },
         {
@@ -292,6 +274,26 @@
       ],
       "lots": [
         {
+          "lot": "54",
+          "address": "7796 SW 46th Court",
+          "plan": "",
+          "price": 259990,
+          "priceLabel": "$259,990",
+          "beds": 4,
+          "homeSlug": "7796-sw-46th-court",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/derby-creek/qmis/7796-sw-46th-court",
+          "baths": "2",
+          "sqft": "1,560",
+          "story": "1",
+          "garage": "1",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97508-winding-oaks/975080000-derby-creek-40s-exp/e312/0054-7796-sw-46th-court/1560_e312_cameron_ele_c_cs6_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=8e428cd4ca504a1fbf371abd70bea239&hash=9D2F166EA966E847829B691B8EB5AE22",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97508-winding-oaks/975080000-derby-creek-40s-exp/e312/0054-7796-sw-46th-court/1560_e312_cameron_ele_c_cs6_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=8e428cd4ca504a1fbf371abd70bea239&hash=9D2F166EA966E847829B691B8EB5AE22"
+          ],
+          "incentive": 16975,
+          "incentiveLabel": "(16,975)"
+        },
+        {
           "lot": "27",
           "address": "4660 SW 79th Street",
           "plan": "",
@@ -325,24 +327,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97508-winding-oaks/975080000-derby-creek-40s-exp/e312/0028-4664-sw-79th-street/1560_e312_cameron_ele_c_cs6_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=6c9c8de70538450099000837992fa974&hash=AD9F913F3365F06FB91EE50659C75F9E",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97508-winding-oaks/975080000-derby-creek-40s-exp/e312/0028-4664-sw-79th-street/1560_e312_cameron_ele_c_cs6_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=6c9c8de70538450099000837992fa974&hash=AD9F913F3365F06FB91EE50659C75F9E"
-          ]
-        },
-        {
-          "lot": "54",
-          "address": "7796 SW 46th Court",
-          "plan": "",
-          "price": 259990,
-          "priceLabel": "$259,990",
-          "beds": 4,
-          "homeSlug": "7796-sw-46th-court",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/derby-creek/qmis/7796-sw-46th-court",
-          "baths": "2",
-          "sqft": "1,560",
-          "story": "1",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97508-winding-oaks/975080000-derby-creek-40s-exp/e312/0054-7796-sw-46th-court/1560_e312_cameron_ele_c_cs6_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=8e428cd4ca504a1fbf371abd70bea239&hash=9D2F166EA966E847829B691B8EB5AE22",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97508-winding-oaks/975080000-derby-creek-40s-exp/e312/0054-7796-sw-46th-court/1560_e312_cameron_ele_c_cs6_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=8e428cd4ca504a1fbf371abd70bea239&hash=9D2F166EA966E847829B691B8EB5AE22"
           ]
         },
         {
@@ -452,11 +436,10 @@
       "slug": "emerson-pointe",
       "name": "Emerson Pointe",
       "address": "3428 NE 21st Court Road, Ocala, FL 34479",
-      "availableCount": 7,
-      "lowestPrice": 264070,
+      "availableCount": 6,
+      "lowestPrice": 304990,
       "highestPrice": 317990,
       "beds": [
-        3,
         4,
         5
       ],
@@ -497,24 +480,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34781-emerson-pointe/347810000-emerson-pointe-40s-exp/3eeb/0269-2070-ne-33rd-lane/elston-h-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=bbd14551844f4206ad8d7af14b52bee1&hash=8DC76CFCBC1AA0A21924D3C2EB220DE4",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34781-emerson-pointe/347810000-emerson-pointe-40s-exp/3eeb/0269-2070-ne-33rd-lane/elston-h-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=bbd14551844f4206ad8d7af14b52bee1&hash=8DC76CFCBC1AA0A21924D3C2EB220DE4"
-          ]
-        },
-        {
-          "lot": "69",
-          "address": "2083 NE 33rd Street",
-          "plan": "",
-          "price": 264070,
-          "priceLabel": "$264,070",
-          "beds": 3,
-          "homeSlug": "2083-ne-33rd-street",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/emerson-pointe/qmis/2083-ne-33rd-street",
-          "baths": "2",
-          "sqft": "1,504",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34781-emerson-pointe/347810000-emerson-pointe-40s-exp/3eab/0281-2083-ne-33rd-street/allex-d-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=f4d08ed24ccc4efd8d67461b194875a8&hash=B0DF66956D9C67DE67CF37E84B01F375",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34781-emerson-pointe/347810000-emerson-pointe-40s-exp/3eab/0281-2083-ne-33rd-street/allex-d-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=f4d08ed24ccc4efd8d67461b194875a8&hash=B0DF66956D9C67DE67CF37E84B01F375"
           ]
         },
         {
@@ -786,7 +751,7 @@
       "slug": "marion-oaks-spot-lots",
       "name": "Marion County Spot Lots",
       "address": "272 Marion Oaks Course, Ocala, FL 34473",
-      "availableCount": 7,
+      "availableCount": 6,
       "lowestPrice": 319990,
       "highestPrice": 331070,
       "beds": [
@@ -794,38 +759,22 @@
       ],
       "lots": [
         {
-          "lot": "5",
-          "address": "2469 SW 168th Pl",
+          "lot": "25",
+          "address": "2511 SW 153rd Place Rd",
           "plan": "",
-          "price": 319990,
-          "priceLabel": "$319,990",
+          "price": 329070,
+          "priceLabel": "$329,070",
           "beds": 4,
-          "homeSlug": "2469-sw-168th-pl",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/marion-spot-lots/qmis/2469-sw-168th-pl",
+          "homeSlug": "2511-sw-153rd-place-rd",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/marion-spot-lots/qmis/2511-sw-153rd-place-rd",
           "baths": "2",
           "sqft": "1,828",
           "story": "1",
           "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0371-2469-sw-168th-pl/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=253bea11c9fd477cbe867fae085b16d7&hash=BADEDA9F4844816EA6D0799CD25FF1B3",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0377-2511-sw-153rd-place-rd/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=d1f8ceea993b4320bf61152cf68186ae&hash=9431079BFB3578A1134DE98D7CD944E7",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0371-2469-sw-168th-pl/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=253bea11c9fd477cbe867fae085b16d7&hash=BADEDA9F4844816EA6D0799CD25FF1B3"
-          ],
-          "incentive": 11080,
-          "incentiveLabel": "(11,080)"
-        },
-        {
-          "lot": "24",
-          "address": "12801 SW 77th Cir",
-          "plan": "",
-          "price": 327990,
-          "priceLabel": "$327,990",
-          "beds": 4,
-          "homeSlug": "12801-sw-77th-cir",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/marion-spot-lots/qmis/12801-sw-77th-cir",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0377-2511-sw-153rd-place-rd/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=d1f8ceea993b4320bf61152cf68186ae&hash=9431079BFB3578A1134DE98D7CD944E7"
+          ]
         },
         {
           "lot": "23",
@@ -882,21 +831,21 @@
           ]
         },
         {
-          "lot": "25",
-          "address": "2511 SW 153rd Place Rd",
+          "lot": "5",
+          "address": "2469 SW 168th Pl",
           "plan": "",
-          "price": 329070,
-          "priceLabel": "$329,070",
+          "price": 319990,
+          "priceLabel": "$319,990",
           "beds": 4,
-          "homeSlug": "2511-sw-153rd-place-rd",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/marion-spot-lots/qmis/2511-sw-153rd-place-rd",
+          "homeSlug": "2469-sw-168th-pl",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/marion-spot-lots/qmis/2469-sw-168th-pl",
           "baths": "2",
           "sqft": "1,828",
           "story": "1",
           "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0377-2511-sw-153rd-place-rd/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=d1f8ceea993b4320bf61152cf68186ae&hash=9431079BFB3578A1134DE98D7CD944E7",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0371-2469-sw-168th-pl/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=253bea11c9fd477cbe867fae085b16d7&hash=BADEDA9F4844816EA6D0799CD25FF1B3",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0377-2511-sw-153rd-place-rd/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=d1f8ceea993b4320bf61152cf68186ae&hash=9431079BFB3578A1134DE98D7CD944E7"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0371-2469-sw-168th-pl/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=253bea11c9fd477cbe867fae085b16d7&hash=BADEDA9F4844816EA6D0799CD25FF1B3"
           ]
         },
         {
@@ -1475,9 +1424,9 @@
       "slug": "ocala-crossings-south",
       "name": "Ocala Crossings South",
       "address": "8717 SW 46th Terrace, Ocala, FL 34476",
-      "availableCount": 5,
+      "availableCount": 6,
       "lowestPrice": 288990,
-      "highestPrice": 337990,
+      "highestPrice": 345070,
       "beds": [
         3,
         4,
@@ -1503,6 +1452,24 @@
           ],
           "incentive": 5080,
           "incentiveLabel": "(5,080)"
+        },
+        {
+          "lot": "6",
+          "address": "4596 SW 89Th Lane",
+          "plan": "",
+          "price": 345070,
+          "priceLabel": "$345,070",
+          "beds": 5,
+          "homeSlug": "4596-sw-89th-lane",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-crossings-south/qmis/4596-sw-89th-lane",
+          "baths": "3",
+          "sqft": "2,605",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/974410000-ocala-crossings-50-exp/4ehb/0234-4596-sw-89th-lane/hayden-k-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=14ba1a2780524d52a81d36dcd0422a9d&hash=8E00DEAC8305240970A61DA20F1FA4CC",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/974410000-ocala-crossings-50-exp/4ehb/0234-4596-sw-89th-lane/hayden-k-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=14ba1a2780524d52a81d36dcd0422a9d&hash=8E00DEAC8305240970A61DA20F1FA4CC"
+          ]
         },
         {
           "lot": "8",
@@ -1689,9 +1656,9 @@
       "slug": "ocala-preserve",
       "name": "Ocala Preserve",
       "address": "5204 NW 41st Loop, Ocala, FL 34482",
-      "availableCount": 11,
-      "lowestPrice": 229990,
-      "highestPrice": 422990,
+      "availableCount": 9,
+      "lowestPrice": 233990,
+      "highestPrice": 366275,
       "beds": [
         2,
         3,
@@ -1719,24 +1686,6 @@
           "incentiveLabel": "(28,285)"
         },
         {
-          "lot": "812",
-          "address": "3999 NW 44th Circle",
-          "plan": "Astor",
-          "price": 229990,
-          "priceLabel": "$229,990",
-          "beds": 3,
-          "homeSlug": "3999-nw-44th-circle",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-preserve/qmis/3999-nw-44th-circle",
-          "baths": "2",
-          "sqft": "1,504",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/347050000-ocala-preserve-40-aa/a3ab/0070-3999-nw-44th-circle/astor-a-elev_renderings_no_hardware_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=d5d35943bc194878a2065946d572f063&hash=61C1C67E8694BD782D10D92030C34209",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/347050000-ocala-preserve-40-aa/a3ab/0070-3999-nw-44th-circle/astor-a-elev_renderings_no_hardware_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=d5d35943bc194878a2065946d572f063&hash=61C1C67E8694BD782D10D92030C34209"
-          ]
-        },
-        {
           "lot": "21",
           "address": "4493 NW 39th Street Rd",
           "plan": "",
@@ -1752,24 +1701,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/975200000-ocala-preserve-50s-tradition/2045/0009-4493-nw-39th-street-rd/fl_west-florida_drhorton_lantana_f-newcolors.jpg?iar=1&sc=1&thn=1&w=425&rev=60644cbe30e84996b30e6c55c0d93114&hash=8B9C590E9040AE719EC3CE2F5340C796",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/975200000-ocala-preserve-50s-tradition/2045/0009-4493-nw-39th-street-rd/fl_west-florida_drhorton_lantana_f-newcolors.jpg?iar=1&sc=1&thn=1&w=425&rev=60644cbe30e84996b30e6c55c0d93114&hash=8B9C590E9040AE719EC3CE2F5340C796"
-          ]
-        },
-        {
-          "lot": "22",
-          "address": "4499 NW 39th Street Rd",
-          "plan": "",
-          "price": 422990,
-          "priceLabel": "$422,990",
-          "beds": 4,
-          "homeSlug": "4499-nw-39th-street-rd",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-preserve/qmis/4499-nw-39th-street-rd",
-          "baths": "3",
-          "sqft": "3,313",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/975200000-ocala-preserve-50s-tradition/3129/0010-4499-nw-39th-street-rd/fl_-west-florida_-dr-horton-_-holden-h-new-colors.jpg?iar=1&sc=1&thn=1&w=425&rev=24bc5989a5ef4f52b16db2fb7675b574&hash=BD99A708B7CD5F7BB51DCBF0324202BD",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/975200000-ocala-preserve-50s-tradition/3129/0010-4499-nw-39th-street-rd/fl_-west-florida_-dr-horton-_-holden-h-new-colors.jpg?iar=1&sc=1&thn=1&w=425&rev=24bc5989a5ef4f52b16db2fb7675b574&hash=BD99A708B7CD5F7BB51DCBF0324202BD"
           ]
         },
         {
@@ -2101,11 +2032,12 @@
       "slug": "ridge-at-heat-brook",
       "name": "Ridge at Heath Brook",
       "address": "5405 SW 44th Court Rd, Ocala, FL 34474",
-      "availableCount": 5,
-      "lowestPrice": 355990,
+      "availableCount": 9,
+      "lowestPrice": 323069,
       "highestPrice": 422990,
       "beds": [
-        4
+        4,
+        5
       ],
       "lots": [
         {
@@ -2142,6 +2074,60 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34751-heath-brook/974870000-ridge-at-heath-brook-ph2/2767/0089-4217-sw-52nd-lane-rd/coral-h-new-colors.jpg?iar=1&sc=1&thn=1&w=425&rev=6dd0daf9fe0d447abba8ebf3faa74f3a&hash=9C803B465B32BC5406FB5B933F93F889",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34751-heath-brook/974870000-ridge-at-heath-brook-ph2/2767/0089-4217-sw-52nd-lane-rd/coral-h-new-colors.jpg?iar=1&sc=1&thn=1&w=425&rev=6dd0daf9fe0d447abba8ebf3faa74f3a&hash=9C803B465B32BC5406FB5B933F93F889"
+          ]
+        },
+        {
+          "lot": "126",
+          "address": "4225 SW 52Nd Lane Rd",
+          "plan": "",
+          "price": 419080,
+          "priceLabel": "$419,080",
+          "beds": 4,
+          "homeSlug": "4225-sw-52nd-lane-rd",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ridge-at-heath-brook/qmis/4225-sw-52nd-lane-rd",
+          "baths": "3",
+          "sqft": "3,313",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34751-heath-brook/974870000-ridge-at-heath-brook-ph2/3129/0088-4225-sw-52nd-lane-rd/holden-g-new-colors.jpg?iar=1&sc=1&thn=1&w=425&rev=945b2f487ed44e1da6d19b7e28c3cae5&hash=645A87459FB9D97FC8CF3B7BF0E9FCF9",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34751-heath-brook/974870000-ridge-at-heath-brook-ph2/3129/0088-4225-sw-52nd-lane-rd/holden-g-new-colors.jpg?iar=1&sc=1&thn=1&w=425&rev=945b2f487ed44e1da6d19b7e28c3cae5&hash=645A87459FB9D97FC8CF3B7BF0E9FCF9"
+          ]
+        },
+        {
+          "lot": "383",
+          "address": "5235 SW 40Th Cir",
+          "plan": "",
+          "price": 422990,
+          "priceLabel": "$422,990",
+          "beds": 4,
+          "homeSlug": "5235-sw-40th-cir",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ridge-at-heath-brook/qmis/5235-sw-40th-cir",
+          "baths": "3",
+          "sqft": "3,313",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34751-heath-brook/974870000-ridge-at-heath-brook-ph2/3129/0138-5235-sw-40th-cir/holden-h-new-colors.jpg?iar=1&sc=1&thn=1&w=425&rev=2af492876ea948849069c5e446b5dbdb&hash=DD18CC72AC00AFD85FD23C2CE135C329",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34751-heath-brook/974870000-ridge-at-heath-brook-ph2/3129/0138-5235-sw-40th-cir/holden-h-new-colors.jpg?iar=1&sc=1&thn=1&w=425&rev=2af492876ea948849069c5e446b5dbdb&hash=DD18CC72AC00AFD85FD23C2CE135C329"
+          ]
+        },
+        {
+          "lot": "205",
+          "address": "5237 SW 41st Court",
+          "plan": "",
+          "price": 351070,
+          "priceLabel": "$351,070",
+          "beds": 5,
+          "homeSlug": "5237-sw-41st-court",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ridge-at-heath-brook/qmis/5237-sw-41st-court",
+          "baths": "3",
+          "sqft": "2,605",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34751-heath-brook/347510000-ridge-at-heath-brook-exp/4ehb/0143-5237-sw-41st-court/hayden-k-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=38a66920d9d84dbd94d76f00671b0c7a&hash=F1B507193ADC81E3B443F179B2363665",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34751-heath-brook/347510000-ridge-at-heath-brook-exp/4ehb/0143-5237-sw-41st-court/hayden-k-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=38a66920d9d84dbd94d76f00671b0c7a&hash=F1B507193ADC81E3B443F179B2363665"
           ]
         },
         {
@@ -2196,6 +2182,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34751-heath-brook/974870000-ridge-at-heath-brook-ph2/2767/0134-5249-sw-40th-cir/coral-h-new-colors.jpg?iar=1&sc=1&thn=1&w=425&rev=f781665d59aa4a98afff5b62be53ad26&hash=A09F865DFAC33894077DE49A6B49612F",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34751-heath-brook/974870000-ridge-at-heath-brook-ph2/2767/0134-5249-sw-40th-cir/coral-h-new-colors.jpg?iar=1&sc=1&thn=1&w=425&rev=f781665d59aa4a98afff5b62be53ad26&hash=A09F865DFAC33894077DE49A6B49612F"
+          ]
+        },
+        {
+          "lot": "204",
+          "address": "5253 SW 41st Court",
+          "plan": "",
+          "price": 323069,
+          "priceLabel": "$323,069",
+          "beds": 4,
+          "homeSlug": "5253-sw-41st-court",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ridge-at-heath-brook/qmis/5253-sw-41st-court",
+          "baths": "2",
+          "sqft": "1,828",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34751-heath-brook/347510000-ridge-at-heath-brook-exp/4ebb/0142-5253-sw-41st-court/cali-d-siding-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=6b784b90a75b4c9a810c0f2851e36e42&hash=906C61F3BBB024BAC779E6A557D2A360",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34751-heath-brook/347510000-ridge-at-heath-brook-exp/4ebb/0142-5253-sw-41st-court/cali-d-siding-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=6b784b90a75b4c9a810c0f2851e36e42&hash=906C61F3BBB024BAC779E6A557D2A360"
           ]
         }
       ],
@@ -2311,7 +2315,7 @@
       "slug": "tartan-farms-at-winding-oaks",
       "name": "Tartan Farms at Winding Oaks",
       "address": "4428 SW 69th Street, Ocala, FL 34474",
-      "availableCount": 6,
+      "availableCount": 5,
       "lowestPrice": 277990,
       "highestPrice": 405990,
       "beds": [
@@ -2391,24 +2395,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34791-winding-oaks/975060000-winding-oaks-50s-drh/2767/0015-6977-sw-44th-circle/coral_ele_g_cs_7_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=4017ae1d50a644418e7f26464fe2ab02&hash=603FE745875072CBF515AC8D33F2964B",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34791-winding-oaks/975060000-winding-oaks-50s-drh/2767/0015-6977-sw-44th-circle/coral_ele_g_cs_7_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=4017ae1d50a644418e7f26464fe2ab02&hash=603FE745875072CBF515AC8D33F2964B"
-          ]
-        },
-        {
-          "lot": "14",
-          "address": "6983 SW 44th Circle",
-          "plan": "Holden",
-          "price": 399990,
-          "priceLabel": "$399,990",
-          "beds": 4,
-          "homeSlug": "6983-sw-44th-circle",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/tartan-farms-at-winding-oaks/qmis/6983-sw-44th-circle",
-          "baths": "3",
-          "sqft": "3,313",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34791-winding-oaks/975060000-winding-oaks-50s-drh/3129/0014-6983-sw-44th-circle/holden_ele_g_with_stone_cs_6_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=37934cda65e44a57b5cc5f1be991a4ea&hash=E56B3ABEAD9B90C117857AA3B13B9998",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34791-winding-oaks/975060000-winding-oaks-50s-drh/3129/0014-6983-sw-44th-circle/holden_ele_g_with_stone_cs_6_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=37934cda65e44a57b5cc5f1be991a4ea&hash=E56B3ABEAD9B90C117857AA3B13B9998"
           ]
         },
         {
