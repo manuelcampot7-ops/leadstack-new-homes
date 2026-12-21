@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-import {pageState, communityUrls, communitiesFromPage} from '../lennar-public.mjs';
+import {pageState, communityUrls, communityUrlsFromSitemap, discoverCommunityUrls, communitiesFromPage} from '../lennar-public.mjs';
 const fixture = () => ({ROOT_QUERY:{},
  'CityType:c':{name:'Haines City'},
  'CommunityType:c':{id:'c',name:'Majors Collection',status:'ACTIVE',address:'2506 Aveeno Way',zipCode:'33844',stateCode:'FL',city:{__ref:'CityType:c'},url:'/new-homes/florida/orlando/haines-city/scenic-terrace/majors-collection',latitude:28.06593,longitude:-81.621917,plans:[{__ref:'PlanType:p'}]},
@@ -25,6 +25,39 @@ test('schema failures throw rather than erase inventory',()=>{
 test('recognizes canonical market slugs and excludes upcoming communities',()=>{
  const s={'MpcType:x':{status:'ACTIVE',url:'/new-homes/florida/tampa-manatee/land-o-lakes/angeline'},'MpcType:y':{status:'COMING_SOON',url:'/new-homes/florida/tampa-manatee/land-o-lakes/other'}};
  assert.equal(communityUrls(s,'tampa').length,1);
+});
+test('market-page stubs without url or status are not treated as listings',()=>{
+ const s={'MpcType:m_1':{__typename:'MpcType',id:'m_1'},'CommunityType:c_1':{__typename:'CommunityType',id:'c_1'}};
+ assert.equal(communityUrls(s,'orlando').length,0);
+});
+test('coming-soon-only community records are empty rather than a parse failure',()=>{
+ const s=fixture();s['CommunityType:c'].status='COMING_SOON';assert.equal(parse(s).length,0);
+});
+test('public sitemap yields market listing pages and skips promo, plans and homesites',()=>{
+ const xml=`<?xml version="1.0"?>
+ <urlset>
+  <loc>https://www.lennar.com/new-homes/florida/orlando</loc>
+  <loc>https://www.lennar.com/new-homes/florida/orlando/clermont</loc>
+  <loc>https://www.lennar.com/new-homes/florida/orlando/clermont/wellness-ridge</loc>
+  <loc>https://www.lennar.com/new-homes/florida/orlando/clermont/wellness-ridge/overlook-townhomes</loc>
+  <loc>https://www.lennar.com/new-homes/florida/orlando/clermont/wellness-ridge/overlook-townhomes/minori</loc>
+  <loc>https://www.lennar.com/new-homes/florida/orlando/clermont/wellness-ridge/overlook-townhomes/minori/11137721442</loc>
+  <loc>https://www.lennar.com/new-homes/florida/orlando/winter-haven/the-park</loc>
+  <loc>https://www.lennar.com/new-homes/florida/orlando/promo/olhlen_offer</loc>
+  <loc>https://www.lennar.com/new-homes/florida/orlando/event/open-house</loc>
+  <loc>https://www.lennar.com/new-homes/florida/tampa-manatee/dade-city/hilltop-point</loc>
+ </urlset>`;
+ const orlando=communityUrlsFromSitemap(xml,'orlando');
+ assert.deepEqual(orlando.sort(),[
+  'https://www.lennar.com/new-homes/florida/orlando/clermont/wellness-ridge',
+  'https://www.lennar.com/new-homes/florida/orlando/winter-haven/the-park',
+ ].sort());
+ assert.equal(communityUrlsFromSitemap(xml,'tampa').length,1);
+});
+test('discovery prefers sitemap listings when Apollo market data is stubbed',()=>{
+ const stubs={'CommunityType:c_1':{__typename:'CommunityType',id:'c_1'},ROOT_QUERY:{}};
+ const xml='<urlset><loc>https://www.lennar.com/new-homes/florida/ocala/alachua/tara-baywood</loc></urlset>';
+ assert.deepEqual(discoverCommunityUrls(stubs,xml,'ocala'),['https://www.lennar.com/new-homes/florida/ocala/alachua/tara-baywood']);
 });
 test('live snapshot integrity: unique homes, real coordinates and correct builders',async()=>{
  const inventory=JSON.parse(await readFile('map-inventory.json','utf8'));

@@ -40,4 +40,6 @@ jobs:
           git push
       - name: Report a retained Lennar feed
         if: steps.lennar.outcome == 'failure'
-        run: exit 1
+        run: |
+          echo "::error::Lennar scrape failed and the previous feed was retained. See the Scrape Lennar step."
+          exit 1
