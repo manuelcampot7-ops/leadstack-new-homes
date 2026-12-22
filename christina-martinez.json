@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-21T21:55:07.593Z",
+  "updatedAt": "2026-12-22T20:05:58.293Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-21T21:55:07.593Z",
-  "photoCount": 79,
+  "publicUpdatedAt": "2026-12-22T20:05:58.293Z",
+  "photoCount": 86,
   "communities": [
     {
       "slug": "autumn-glen",
       "name": "Autumn Glen",
       "address": "11466 SE 72nd Avenue, Belleview, FL 34420",
-      "availableCount": 3,
+      "availableCount": 5,
       "lowestPrice": 279990,
-      "highestPrice": 334990,
+      "highestPrice": 349990,
       "beds": [
         4,
         5
@@ -39,6 +39,24 @@
           "incentiveLabel": "(10,580)"
         },
         {
+          "lot": "1",
+          "address": "11282 SE 70th Court",
+          "plan": "",
+          "price": 294990,
+          "priceLabel": "$294,990",
+          "beds": 4,
+          "homeSlug": "11282-se-70th-court",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/belleview/autumn-glen/qmis/11282-se-70th-court",
+          "baths": "2",
+          "sqft": "1,828",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34738-autumn-glen/347380000-autumn-glen/4ebb/0165-11282-se-70th-court/cali-c-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=74c88cc91ed549b58c6d3247c4dd1a99&hash=ABB0E01B657A45E933BB0E64EBD5BB3E",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34738-autumn-glen/347380000-autumn-glen/4ebb/0165-11282-se-70th-court/cali-c-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=74c88cc91ed549b58c6d3247c4dd1a99&hash=ABB0E01B657A45E933BB0E64EBD5BB3E"
+          ]
+        },
+        {
           "lot": "75",
           "address": "7090 SE 112th Lane",
           "plan": "",
@@ -54,6 +72,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34738-autumn-glen/347380000-autumn-glen/4ebb/0239-7090-se-112th-lane/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=018a05b4d25e4ef283a316675631feb3&hash=192DDC69AA0D2AC9DC24D039E6A02298",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34738-autumn-glen/347380000-autumn-glen/4ebb/0239-7090-se-112th-lane/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=018a05b4d25e4ef283a316675631feb3&hash=192DDC69AA0D2AC9DC24D039E6A02298"
+          ]
+        },
+        {
+          "lot": "29",
+          "address": "11452 SE 72nd Ave",
+          "plan": "",
+          "price": 349990,
+          "priceLabel": "$349,990",
+          "beds": 5,
+          "homeSlug": "11452-se-72nd-ave",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/belleview/autumn-glen/qmis/11452-se-72nd-ave",
+          "baths": "3",
+          "sqft": "2,605",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34738-autumn-glen/347380000-autumn-glen/4ehb/0193-11452-se-72nd-ave/hayden-k-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=191f22baaf6941eea1448d9f79ed9a39&hash=E39C385D0AF228ECA7FC850516133973",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34738-autumn-glen/347380000-autumn-glen/4ehb/0193-11452-se-72nd-ave/hayden-k-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=191f22baaf6941eea1448d9f79ed9a39&hash=E39C385D0AF228ECA7FC850516133973"
           ]
         },
         {
@@ -1088,9 +1124,9 @@
       "slug": "mockingbird-reserve-at-winding-oaks",
       "name": "Mockingbird Reserve at Winding Oaks",
       "address": "4542 SW 71st Lane Road, Ocala, FL 34474",
-      "availableCount": 11,
+      "availableCount": 14,
       "lowestPrice": 235990,
-      "highestPrice": 330990,
+      "highestPrice": 336460,
       "beds": [
         2,
         3
@@ -1115,6 +1151,42 @@
           ],
           "incentive": 10000,
           "incentiveLabel": "(10,000)"
+        },
+        {
+          "lot": "45",
+          "address": "4615 SW 71st Lane Road",
+          "plan": "",
+          "price": 287990,
+          "priceLabel": "$287,990",
+          "beds": 2,
+          "homeSlug": "4615-sw-71st-lane-road",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/mockingbird-reserve-at-winding-oaks/qmis/4615-sw-71st-lane-road",
+          "baths": "2",
+          "sqft": "1,614",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97500-winding-oaks/975020000-winding-oaks-40s-fre/a3jb/0023-4615-sw-71st-lane-road/jennings_ele_c_cs6_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=78ae09be622b4214ba9c37368b8d5f9a&hash=0A3F07E7849ABCCFD06136472C2AEA5C",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97500-winding-oaks/975020000-winding-oaks-40s-fre/a3jb/0023-4615-sw-71st-lane-road/jennings_ele_c_cs6_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=78ae09be622b4214ba9c37368b8d5f9a&hash=0A3F07E7849ABCCFD06136472C2AEA5C"
+          ]
+        },
+        {
+          "lot": "44",
+          "address": "4619 SW 71st Lane Road",
+          "plan": "",
+          "price": 275990,
+          "priceLabel": "$275,990",
+          "beds": 3,
+          "homeSlug": "4619-sw-71st-lane-road",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/mockingbird-reserve-at-winding-oaks/qmis/4619-sw-71st-lane-road",
+          "baths": "2",
+          "sqft": "1,504",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97500-winding-oaks/975020000-winding-oaks-40s-fre/a3ab/0022-4619-sw-71st-lane-road/astor-b-8ft-8inch-stone-siding-carriage-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=83259162024f4e7e9421b1256c44d267&hash=CB16263BDC975F241F1439586045F141",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97500-winding-oaks/975020000-winding-oaks-40s-fre/a3ab/0022-4619-sw-71st-lane-road/astor-b-8ft-8inch-stone-siding-carriage-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=83259162024f4e7e9421b1256c44d267&hash=CB16263BDC975F241F1439586045F141"
+          ]
         },
         {
           "lot": "93",
@@ -1294,6 +1366,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97500-winding-oaks/975040000-winding-oaks-50s-fre/a4ab/0008-7452-sw-46th-avenue/avon_ele_b_cs_3_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=e2f54e63bb03404b9bc87afb2020f7e9&hash=9D2EEE9C7DA38F1A0CE21F0E4C2A3C56",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97500-winding-oaks/975040000-winding-oaks-50s-fre/a4ab/0008-7452-sw-46th-avenue/avon_ele_b_cs_3_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=e2f54e63bb03404b9bc87afb2020f7e9&hash=9D2EEE9C7DA38F1A0CE21F0E4C2A3C56"
+          ]
+        },
+        {
+          "lot": "6",
+          "address": "7528 SW 46th Avenue",
+          "plan": "",
+          "price": 336460,
+          "priceLabel": "$336,460",
+          "beds": 2,
+          "homeSlug": "7528-sw-46th-avenue",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/mockingbird-reserve-at-winding-oaks/qmis/7528-sw-46th-avenue",
+          "baths": "2",
+          "sqft": "1,816",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97500-winding-oaks/975040000-winding-oaks-50s-fre/a4cb/0001-7528-sw-46th-avenue/clifton_ele_e_cs9_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=b2a5d78961e84a71a0f36449acbc441f&hash=05C815C80ABD5CBDF0BEE653A0A6B8C2",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97500-winding-oaks/975040000-winding-oaks-50s-fre/a4cb/0001-7528-sw-46th-avenue/clifton_ele_e_cs9_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=b2a5d78961e84a71a0f36449acbc441f&hash=05C815C80ABD5CBDF0BEE653A0A6B8C2"
           ]
         }
       ],
@@ -2315,12 +2405,13 @@
       "slug": "tartan-farms-at-winding-oaks",
       "name": "Tartan Farms at Winding Oaks",
       "address": "4428 SW 69th Street, Ocala, FL 34474",
-      "availableCount": 5,
+      "availableCount": 7,
       "lowestPrice": 277990,
       "highestPrice": 405990,
       "beds": [
         3,
-        4
+        4,
+        5
       ],
       "lots": [
         {
@@ -2359,6 +2450,42 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34791-winding-oaks/975010000-winding-oaks-50s-exp/4eab/0026-4422-sw-67th-ln/aria-c-8ft-stone-siding-carriage-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=644ebdbe3e0040599795d22699039204&hash=B151539EA7AFADA0B928EADF094D33DC",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34791-winding-oaks/975010000-winding-oaks-50s-exp/4eab/0026-4422-sw-67th-ln/aria-c-8ft-stone-siding-carriage-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=644ebdbe3e0040599795d22699039204&hash=B151539EA7AFADA0B928EADF094D33DC"
+          ]
+        },
+        {
+          "lot": "109",
+          "address": "6800 SW 45th Ave",
+          "plan": "",
+          "price": 287070,
+          "priceLabel": "$287,070",
+          "beds": 4,
+          "homeSlug": "6800-sw-45th-ave",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/tartan-farms-at-winding-oaks/qmis/6800-sw-45th-ave",
+          "baths": "2",
+          "sqft": "1,665",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34791-winding-oaks/347910000-winding-oaks-ph4a-40s-exp/3emb/0037-6800-sw-45th-ave/harper-c-8ft-stone-carriage-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=75b896688926469b95d574889ffa5522&hash=06F93BEB965E9F6BF26E3BAF2FBFEB2D",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34791-winding-oaks/347910000-winding-oaks-ph4a-40s-exp/3emb/0037-6800-sw-45th-ave/harper-c-8ft-stone-carriage-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=75b896688926469b95d574889ffa5522&hash=06F93BEB965E9F6BF26E3BAF2FBFEB2D"
+          ]
+        },
+        {
+          "lot": "108",
+          "address": "6812 SW 45th Ave",
+          "plan": "",
+          "price": 329070,
+          "priceLabel": "$329,070",
+          "beds": 5,
+          "homeSlug": "6812-sw-45th-ave",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/tartan-farms-at-winding-oaks/qmis/6812-sw-45th-ave",
+          "baths": "3",
+          "sqft": "2,447",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34791-winding-oaks/347910000-winding-oaks-ph4a-40s-exp/3efb/0036-6812-sw-45th-ave/robie-g-8ft-stone-carriage-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=d669b29a140f4167b02d1f14dc0c19a7&hash=0D6D816409F4FD5215F0927B5FC39455",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34791-winding-oaks/347910000-winding-oaks-ph4a-40s-exp/3efb/0036-6812-sw-45th-ave/robie-g-8ft-stone-carriage-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=d669b29a140f4167b02d1f14dc0c19a7&hash=0D6D816409F4FD5215F0927B5FC39455"
           ]
         },
         {

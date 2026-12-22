@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-21T21:59:37.072Z",
+  "updatedAt": "2026-12-22T20:10:27.058Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-21T21:59:37.072Z",
-  "photoCount": 382,
+  "publicUpdatedAt": "2026-12-22T20:10:27.058Z",
+  "photoCount": 390,
   "communities": [
     {
       "slug": "annabelle-estates",
@@ -1680,9 +1680,9 @@
       "slug": "buchanan-trails",
       "name": "Buchanan Trails",
       "address": "1889 NW 136th Blvd, Newberry, FL 32669",
-      "availableCount": 5,
+      "availableCount": 4,
       "lowestPrice": 419990,
-      "highestPrice": 508135,
+      "highestPrice": 462990,
       "beds": [
         4
       ],
@@ -1723,24 +1723,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34702-buchanan-trails/974670000-buchanan-trails-60s-drh/2558/0048-12792-nw-17th-place/hawthorne-ks-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=d1c040505acc4b33adaca63880501023&hash=332A47B316FE40268BAD50061C999A26",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34702-buchanan-trails/974670000-buchanan-trails-60s-drh/2558/0048-12792-nw-17th-place/hawthorne-ks-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=d1c040505acc4b33adaca63880501023&hash=332A47B316FE40268BAD50061C999A26"
-          ]
-        },
-        {
-          "lot": "145",
-          "address": "1409 NW 126Th St",
-          "plan": "",
-          "price": 508135,
-          "priceLabel": "$508,135",
-          "beds": 4,
-          "homeSlug": "1409-nw-126th-st",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/newberry/buchanan-trails/qmis/1409-nw-126th-st",
-          "baths": "3.5",
-          "sqft": "2,768",
-          "story": "1",
-          "garage": "3",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34702-buchanan-trails/974670000-buchanan-trails-60s-drh/2795/0081-1409-nw-126th-st/camden-fs-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=d64b3fa460614f72ae96ccdad713726f&hash=85368D83DB2F26327AD6E7B737470C3B",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34702-buchanan-trails/974670000-buchanan-trails-60s-drh/2795/0081-1409-nw-126th-st/camden-fs-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=d64b3fa460614f72ae96ccdad713726f&hash=85368D83DB2F26327AD6E7B737470C3B"
           ]
         },
         {
@@ -2537,7 +2519,7 @@
       "slug": "concorde",
       "name": "Concorde",
       "address": "3616 Botanical Way, Sanford, FL 32773",
-      "availableCount": 7,
+      "availableCount": 8,
       "lowestPrice": 404990,
       "highestPrice": 541990,
       "beds": [
@@ -2634,6 +2616,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/38433-concorde-45s/384330000-concorde-45s/3efb/0170-1335-grand-flora-lane/1_1_robieexterior_elevation_h.jpg?iar=1&sc=1&thn=1&w=425&rev=e7ce051c0ea14675b5e425a1246bde4a&hash=C71151323A2AFA8C738A9BEE44F68601",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/38433-concorde-45s/384330000-concorde-45s/3efb/0170-1335-grand-flora-lane/1_1_robieexterior_elevation_h.jpg?iar=1&sc=1&thn=1&w=425&rev=e7ce051c0ea14675b5e425a1246bde4a&hash=C71151323A2AFA8C738A9BEE44F68601"
+          ]
+        },
+        {
+          "lot": "358",
+          "address": "1339 Grand Flora Lane",
+          "plan": "",
+          "price": 488990,
+          "priceLabel": "$488,990",
+          "beds": 5,
+          "homeSlug": "1339-grand-flora-lane",
+          "sourceUrl": "https://www.drhorton.com/florida/seminole-county/sanford/concorde/qmis/1339-grand-flora-lane",
+          "baths": "3",
+          "sqft": "2,447",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/38433-concorde-45s/384330000-concorde-45s/3efb/0171-1339-grand-flora-lane/1_1_robie_elevationg2.jpg?iar=1&sc=1&thn=1&w=425&rev=6909ac5183104fb5a590269b2eebf620&hash=7D36CA1D68E9B18DDE72A5C9A32726E2",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/38433-concorde-45s/384330000-concorde-45s/3efb/0171-1339-grand-flora-lane/1_1_robie_elevationg2.jpg?iar=1&sc=1&thn=1&w=425&rev=6909ac5183104fb5a590269b2eebf620&hash=7D36CA1D68E9B18DDE72A5C9A32726E2"
           ]
         },
         {
@@ -3031,8 +3031,8 @@
       "slug": "crosswinds",
       "name": "Crosswinds",
       "address": "3614 Roden Road, Haines City, FL 33844",
-      "availableCount": 5,
-      "lowestPrice": 323990,
+      "availableCount": 7,
+      "lowestPrice": 311990,
       "highestPrice": 388490,
       "beds": [
         3,
@@ -3074,6 +3074,38 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38933-crosswinds/389350000-crosswinds-sf-50s/e409/0060-3565-roden-road/riviera_a_stone_mls.jpg?iar=1&sc=1&thn=1&w=425&rev=b78b1fe9887944469258d20419590783&hash=3F8B2090BA6A000D281A58D563367A89",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38933-crosswinds/389350000-crosswinds-sf-50s/e409/0060-3565-roden-road/riviera_a_stone_mls.jpg?iar=1&sc=1&thn=1&w=425&rev=b78b1fe9887944469258d20419590783&hash=3F8B2090BA6A000D281A58D563367A89"
+          ]
+        },
+        {
+          "lot": "276",
+          "address": "4869 Katrina Drive",
+          "plan": "",
+          "price": 311990,
+          "priceLabel": "$311,990",
+          "beds": 3,
+          "homeSlug": "4869-katrina-drive",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/haines-city/crosswinds/qmis/4869-katrina-drive",
+          "baths": "2",
+          "sqft": "1,504",
+          "story": "1",
+          "garage": "2"
+        },
+        {
+          "lot": "264",
+          "address": "4917 Katrina Drive",
+          "plan": "",
+          "price": 311990,
+          "priceLabel": "$311,990",
+          "beds": 3,
+          "homeSlug": "4917-katrina-drive",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/haines-city/crosswinds/qmis/4917-katrina-drive",
+          "baths": "2",
+          "sqft": "1,504",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38933-crosswinds/389330000-crosswinds-sf-40s/3eab/0060-4917-katrina-drive/allex_ele_j_cs2.jpg?iar=1&sc=1&thn=1&w=425&rev=400c8dfb9acd40ecae24fe4e25609b47&hash=5C17318788EFA019A98403AA1F120B53",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38933-crosswinds/389330000-crosswinds-sf-40s/3eab/0060-4917-katrina-drive/allex_ele_j_cs2.jpg?iar=1&sc=1&thn=1&w=425&rev=400c8dfb9acd40ecae24fe4e25609b47&hash=5C17318788EFA019A98403AA1F120B53"
           ]
         },
         {
@@ -3135,13 +3167,7 @@
         {
           "slug": "3eab",
           "name": "Allex",
-          "startingLabel": "Starting in the $300s",
           "sourceUrl": "https://www.drhorton.com/florida/polk-county/haines-city/crosswinds/floor-plans/3eab",
-          "beds": 3,
-          "baths": "2",
-          "sqft": "1,504",
-          "story": "1",
-          "garage": "2",
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38933-crosswinds/389350000-crosswinds-sf-50s/3eab/allex_c.jpg?as=1&w=425&rev=0ca1dd834ed74a02998786adc0d87368&hash=3EC7E3D765BF6908EE00D5F57890AEFD",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38933-crosswinds/389350000-crosswinds-sf-50s/3eab/allex_c.jpg?as=1&w=425&rev=0ca1dd834ed74a02998786adc0d87368&hash=3EC7E3D765BF6908EE00D5F57890AEFD"
@@ -6459,9 +6485,9 @@
           "sqft": "2,490",
           "story": "1",
           "garage": "3",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/384200000-harmony-west---60s/e502/1_1_covington_l.jpg?as=1&w=425&rev=d29e883e279446679b79af2fe90e7de4&hash=1A42AD5CF19E63338F6855F30C947DD3",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/384200000-harmony-west---60s/e502/1_1_covington_exterior_g.jpg?as=1&w=425&rev=4bfe01a14ff548e6a19f265ae05a767c&hash=E1DF75E2C1948325915D4F59FC15BDE8",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/384200000-harmony-west---60s/e502/1_1_covington_l.jpg?as=1&w=425&rev=d29e883e279446679b79af2fe90e7de4&hash=1A42AD5CF19E63338F6855F30C947DD3"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/384200000-harmony-west---60s/e502/1_1_covington_exterior_g.jpg?as=1&w=425&rev=4bfe01a14ff548e6a19f265ae05a767c&hash=E1DF75E2C1948325915D4F59FC15BDE8"
           ]
         },
         {
@@ -6474,9 +6500,9 @@
           "sqft": "2,336",
           "story": "1",
           "garage": "3",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/384200000-harmony-west---60s/e501/1_1_denham_withstoneexterior.jpg?as=1&w=425&rev=159046175cd74dfa845c18b3f16196d4&hash=8124BDC84B6B616A17003856B34A2BE2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/384200000-harmony-west---60s/e501/1_1_denham_exterior_h.jpg?as=1&w=425&rev=4860b49ee1c04eebbe6ca14da57e1fce&hash=9BCF2E1FAB06ABDE4089CCF50915B92E",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/384200000-harmony-west---60s/e501/1_1_denham_withstoneexterior.jpg?as=1&w=425&rev=159046175cd74dfa845c18b3f16196d4&hash=8124BDC84B6B616A17003856B34A2BE2"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/384200000-harmony-west---60s/e501/1_1_denham_exterior_h.jpg?as=1&w=425&rev=4860b49ee1c04eebbe6ca14da57e1fce&hash=9BCF2E1FAB06ABDE4089CCF50915B92E"
           ]
         },
         {
@@ -6519,9 +6545,9 @@
           "sqft": "2,601",
           "story": "2",
           "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/384190000-harmony-west---50s/4ehb/1_1_haydenexterior_h.jpg?as=1&w=425&rev=c444d11d38eb4197aec6540eb835006e&hash=58E202BAA9CBDB70C524310E34693EC6",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/384190000-harmony-west---50s/4ehb/1_1_hayden_exterior_h1.jpg?as=1&w=425&rev=8b83b60e74554d15a573728725c9d16e&hash=F4B4E8CB7D5FD0C804B9A52FE345B222",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/384190000-harmony-west---50s/4ehb/1_1_haydenexterior_h.jpg?as=1&w=425&rev=c444d11d38eb4197aec6540eb835006e&hash=58E202BAA9CBDB70C524310E34693EC6"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/384190000-harmony-west---50s/4ehb/1_1_hayden_exterior_h1.jpg?as=1&w=425&rev=8b83b60e74554d15a573728725c9d16e&hash=F4B4E8CB7D5FD0C804B9A52FE345B222"
           ]
         },
         {
@@ -6534,9 +6560,9 @@
           "sqft": "2,077",
           "story": "1",
           "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/384190000-harmony-west---50s/e402/1-1-lakesideexterior-elevationg.jpg?as=1&w=425&rev=dfa8a298c9b347a5b99b7148a7be92d2&hash=7709978DB1AE416A88551DCC54CC2E9C",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/384190000-harmony-west---50s/e402/1_1_lakeside_exterior_h1.jpg?as=1&w=425&rev=714b2f7afb5a4f1599e2413835f023a2&hash=62206E72A977BFE22FF7DE87E2287191",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/384190000-harmony-west---50s/e402/1-1-lakesideexterior-elevationg.jpg?as=1&w=425&rev=dfa8a298c9b347a5b99b7148a7be92d2&hash=7709978DB1AE416A88551DCC54CC2E9C"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/384190000-harmony-west---50s/e402/1_1_lakeside_exterior_h1.jpg?as=1&w=425&rev=714b2f7afb5a4f1599e2413835f023a2&hash=62206E72A977BFE22FF7DE87E2287191"
           ]
         },
         {
@@ -8529,7 +8555,7 @@
       "slug": "lecanto-preserve",
       "name": "Lecanto Preserve",
       "address": "3531 W Falcon Path Lane, Lecanto, FL 34461",
-      "availableCount": 7,
+      "availableCount": 9,
       "lowestPrice": 263990,
       "highestPrice": 312445,
       "beds": [
@@ -8665,6 +8691,42 @@
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34703-lecanto-preserve/975160000-lecanto-preserve-40s-exp/3efb/0013-3570-w-deer-path-ln/robie-h-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=e5250ce60558469981ab6103255ad303&hash=8B43C28F1C50E03290FBAF954B8D87FB"
           ]
+        },
+        {
+          "lot": "12",
+          "address": "3573 W Deer Path Ln",
+          "plan": "",
+          "price": 280165,
+          "priceLabel": "$280,165",
+          "beds": 3,
+          "homeSlug": "3573-w-deer-path-ln",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/lecanto/lecanto-preserve/qmis/3573-w-deer-path-ln",
+          "baths": "2",
+          "sqft": "1,672",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34703-lecanto-preserve/347030000-lecanto-preserve-50s-exp/4eab/0117-3573-w-deer-path-ln/aria-c-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=3663582e8d6245bd82d06410076779a4&hash=F7F69421C7CBB8639ACED7383926112A",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34703-lecanto-preserve/347030000-lecanto-preserve-50s-exp/4eab/0117-3573-w-deer-path-ln/aria-c-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=3663582e8d6245bd82d06410076779a4&hash=F7F69421C7CBB8639ACED7383926112A"
+          ]
+        },
+        {
+          "lot": "3",
+          "address": "3578 W Deer Path Ln",
+          "plan": "",
+          "price": 266070,
+          "priceLabel": "$266,070",
+          "beds": 3,
+          "homeSlug": "3578-w-deer-path-ln",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/lecanto/lecanto-preserve/qmis/3578-w-deer-path-ln",
+          "baths": "2",
+          "sqft": "1,504",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34703-lecanto-preserve/975160000-lecanto-preserve-40s-exp/3eab/0012-3578-w-deer-path-ln/allex-c-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=3c09290009ef40e582022989650146e8&hash=C08F490C62074BE1ED348B3128DEE00A",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34703-lecanto-preserve/975160000-lecanto-preserve-40s-exp/3eab/0012-3578-w-deer-path-ln/allex-c-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=3c09290009ef40e582022989650146e8&hash=C08F490C62074BE1ED348B3128DEE00A"
+          ]
         }
       ],
       "models": [
@@ -8779,13 +8841,32 @@
       "slug": "leomas-landing-ph2--ph3",
       "name": "Leomas Landing",
       "address": "713 Greenway Boulevard, Lake Wales, FL 33859",
-      "availableCount": 1,
-      "lowestPrice": 278990,
+      "availableCount": 2,
+      "lowestPrice": 246990,
       "highestPrice": 278990,
       "beds": [
+        4,
         5
       ],
       "lots": [
+        {
+          "lot": "113",
+          "address": "1142 Amber Waves Court",
+          "plan": "",
+          "price": 246990,
+          "priceLabel": "$246,990",
+          "beds": 4,
+          "homeSlug": "1142-amber-waves-court",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lake-wales/leomas-landing-ph2--ph3/qmis/1142-amber-waves-court",
+          "baths": "2",
+          "sqft": "1,560",
+          "story": "1",
+          "garage": "1",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38994-leomas-landing-ph2--ph3/389940000-leomas-landing-ph2--ph3-40s/e312/0012-1142-amber-waves-court/cameron_ele_a_cs3.jpg?iar=1&sc=1&thn=1&w=425&rev=d2de84ffbd3545b09cc67527725f287e&hash=E5098D28506EFC35E24A8508594A91F3",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38994-leomas-landing-ph2--ph3/389940000-leomas-landing-ph2--ph3-40s/e312/0012-1142-amber-waves-court/cameron_ele_a_cs3.jpg?iar=1&sc=1&thn=1&w=425&rev=d2de84ffbd3545b09cc67527725f287e&hash=E5098D28506EFC35E24A8508594A91F3"
+          ]
+        },
         {
           "lot": "155",
           "address": "730 Greenway Boulevard",
@@ -10792,10 +10873,11 @@
       "slug": "sunset-hills",
       "name": "Sunset Hills",
       "address": "9806 SE 161st Lane Road, Summerfield, FL 34491",
-      "availableCount": 2,
+      "availableCount": 6,
       "lowestPrice": 267990,
       "highestPrice": 347070,
       "beds": [
+        3,
         4,
         5
       ],
@@ -10816,6 +10898,78 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97463-sunset-hills/974630000-sunset-hills/4ehb/0207-15994-se-101st-circle/hayden-k-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=6b8a34affa8b491bbf6654de558b03b7&hash=B5812FBAEDEB2BC4797E797849130484",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97463-sunset-hills/974630000-sunset-hills/4ehb/0207-15994-se-101st-circle/hayden-k-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=6b8a34affa8b491bbf6654de558b03b7&hash=B5812FBAEDEB2BC4797E797849130484"
+          ]
+        },
+        {
+          "lot": "123",
+          "address": "10153 SE 159th Place",
+          "plan": "",
+          "price": 345070,
+          "priceLabel": "$345,070",
+          "beds": 5,
+          "homeSlug": "10153-se-159th-place",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/summerfield/sunset-hills/qmis/10153-se-159th-place",
+          "baths": "3",
+          "sqft": "2,605",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97463-sunset-hills/974630000-sunset-hills/4ehb/0236-10153-se-159th-place/hayden-k-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=f090ff841506458aaeef34d18a805ac7&hash=B9E9F75420EEC926B838FAD97C7B3C4E",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97463-sunset-hills/974630000-sunset-hills/4ehb/0236-10153-se-159th-place/hayden-k-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=f090ff841506458aaeef34d18a805ac7&hash=B9E9F75420EEC926B838FAD97C7B3C4E"
+          ]
+        },
+        {
+          "lot": "124",
+          "address": "10161 SE 159th Place",
+          "plan": "",
+          "price": 285070,
+          "priceLabel": "$285,070",
+          "beds": 4,
+          "homeSlug": "10161-se-159th-place",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/summerfield/sunset-hills/qmis/10161-se-159th-place",
+          "baths": "2",
+          "sqft": "1,574",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97463-sunset-hills/974630000-sunset-hills/e410/0237-10161-se-159th-place/fletcher_ele_a.jpg?iar=1&sc=1&thn=1&w=425&rev=78361738811847e9bae4a6f8839064f9&hash=92365C4B63E18A490AAE0A5ADA07503B",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97463-sunset-hills/974630000-sunset-hills/e410/0237-10161-se-159th-place/fletcher_ele_a.jpg?iar=1&sc=1&thn=1&w=425&rev=78361738811847e9bae4a6f8839064f9&hash=92365C4B63E18A490AAE0A5ADA07503B"
+          ]
+        },
+        {
+          "lot": "125",
+          "address": "10169 SE 159th Place",
+          "plan": "",
+          "price": 276070,
+          "priceLabel": "$276,070",
+          "beds": 3,
+          "homeSlug": "10169-se-159th-place",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/summerfield/sunset-hills/qmis/10169-se-159th-place",
+          "baths": "2",
+          "sqft": "1,328",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97463-sunset-hills/974630000-sunset-hills/e406/0238-10169-se-159th-place/archer-b-8ft-siding-gen3-elev_ind_2.jpg?iar=1&sc=1&thn=1&w=425&rev=df37232234af4f90827867f1090596ce&hash=E7DD6BC8F0B6836CBF7B8D22261BB5E2",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97463-sunset-hills/974630000-sunset-hills/e406/0238-10169-se-159th-place/archer-b-8ft-siding-gen3-elev_ind_2.jpg?iar=1&sc=1&thn=1&w=425&rev=df37232234af4f90827867f1090596ce&hash=E7DD6BC8F0B6836CBF7B8D22261BB5E2"
+          ]
+        },
+        {
+          "lot": "126",
+          "address": "10177 SE 159th Place",
+          "plan": "",
+          "price": 286070,
+          "priceLabel": "$286,070",
+          "beds": 4,
+          "homeSlug": "10177-se-159th-place",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/summerfield/sunset-hills/qmis/10177-se-159th-place",
+          "baths": "2",
+          "sqft": "1,574",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97463-sunset-hills/974630000-sunset-hills/e410/0239-10177-se-159th-place/fletcher_ele_c.jpg?iar=1&sc=1&thn=1&w=425&rev=a3d3df2ce89944a686fb1e0c5d669c36&hash=90A185414FA51FDCEBB672DCC34140C9",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97463-sunset-hills/974630000-sunset-hills/e410/0239-10177-se-159th-place/fletcher_ele_c.jpg?iar=1&sc=1&thn=1&w=425&rev=a3d3df2ce89944a686fb1e0c5d669c36&hash=90A185414FA51FDCEBB672DCC34140C9"
           ]
         },
         {

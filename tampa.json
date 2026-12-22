@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-21T22:02:08.980Z",
+  "updatedAt": "2026-12-22T20:12:51.346Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-21T22:02:08.980Z",
-  "photoCount": 237,
+  "publicUpdatedAt": "2026-12-22T20:12:51.346Z",
+  "photoCount": 235,
   "communities": [
     {
       "slug": "abbott-park-aa",
@@ -607,8 +607,8 @@
           "lot": "304",
           "address": "11115 Treasure Swale Way",
           "plan": "",
-          "price": 303750,
-          "priceLabel": "$303,750",
+          "price": 295000,
+          "priceLabel": "$295,000",
           "beds": 3,
           "homeSlug": "11115-treasure-swale-way",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/land-o-lakes/angeline-townhomes/qmis/11115-treasure-swale-way",
@@ -735,21 +735,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39465-angeline/394650000-angeline-ths/t20a/pearson_townhomes_ele_f_6_unit_1.jpg?as=1&w=425&rev=9720d72a1879493cafc3dfb409d2a247&hash=9824187D4F8EE60D7EBFF7A23904FBC0",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39465-angeline/394650000-angeline-ths/t20a/pearson_townhomes_ele_f_6_unit_1.jpg?as=1&w=425&rev=9720d72a1879493cafc3dfb409d2a247&hash=9824187D4F8EE60D7EBFF7A23904FBC0"
-          ]
-        },
-        {
-          "slug": "t20b",
-          "name": "Pearson B",
-          "startingLabel": "Starting in the $265s",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/land-o-lakes/angeline-townhomes/floor-plans/t20b",
-          "beds": 3,
-          "baths": "2.5",
-          "sqft": "1,464",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39465-angeline/394650000-angeline-ths/t20b/pearson_townhomes_ele_f_6_unit_1.jpg?as=1&w=425&rev=4bd913453b1c4c05a61dfb4bb90997ad&hash=B13B645AE2F1CD3D127F8DA7F5BC7F54",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39465-angeline/394650000-angeline-ths/t20b/pearson_townhomes_ele_f_6_unit_1.jpg?as=1&w=425&rev=4bd913453b1c4c05a61dfb4bb90997ad&hash=B13B645AE2F1CD3D127F8DA7F5BC7F54"
           ]
         },
         {
@@ -2014,7 +1999,7 @@
       "slug": "brookside",
       "name": "Brookside",
       "address": "1474 Sourwood Dr, Ruskin, FL 33570",
-      "availableCount": 9,
+      "availableCount": 7,
       "lowestPrice": 340000,
       "highestPrice": 410000,
       "beds": [
@@ -2022,26 +2007,6 @@
         5
       ],
       "lots": [
-        {
-          "lot": "155",
-          "address": "1209 12th St SE",
-          "plan": "",
-          "price": 340000,
-          "priceLabel": "$340,000",
-          "beds": 4,
-          "homeSlug": "1209-12th-st-se",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/ruskin/brookside/qmis/1209-12th-st-se",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39276-brookside/392760000-brookside/4ebb/0880-1209-12th-st-se/fl_tampanorth_drhorton_calic_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=e3c856bbe57e4681897e82a1c2f3f230&hash=ABEB3380A41CDCD0490B6C4E8D87E9B4",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39276-brookside/392760000-brookside/4ebb/0880-1209-12th-st-se/fl_tampanorth_drhorton_calic_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=e3c856bbe57e4681897e82a1c2f3f230&hash=ABEB3380A41CDCD0490B6C4E8D87E9B4"
-          ],
-          "incentive": 20862,
-          "incentiveLabel": "(20,862)"
-        },
         {
           "lot": "115",
           "address": "1233 Colding Dr",
@@ -2130,24 +2095,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39276-brookside/392760000-brookside/5emb/0765-1231-colding-dr/fl_tampannorth_drhorton_madisonl.jpg?iar=1&sc=1&thn=1&w=425&rev=dbd7c9524c964945a5f4015c7844b987&hash=A3B66BCFA84F0658B744FFC478CF3F9B",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39276-brookside/392760000-brookside/5emb/0765-1231-colding-dr/fl_tampannorth_drhorton_madisonl.jpg?iar=1&sc=1&thn=1&w=425&rev=dbd7c9524c964945a5f4015c7844b987&hash=A3B66BCFA84F0658B744FFC478CF3F9B"
-          ]
-        },
-        {
-          "lot": "13",
-          "address": "1258 16th Ave SE",
-          "plan": "",
-          "price": 385000,
-          "priceLabel": "$385,000",
-          "beds": 4,
-          "homeSlug": "1258-16th-ave-se",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/ruskin/brookside/qmis/1258-16th-ave-se",
-          "baths": "3",
-          "sqft": "2,020",
-          "story": "1",
-          "garage": "3",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39276-brookside/392760000-brookside/5emb/0803-1258-16th-ave-se/fl_tampannorth_drhorton_madisonl.jpg?iar=1&sc=1&thn=1&w=425&rev=9fc39fbf7cfe413d99cbf84568f749c3&hash=79F27B7B3CC1B2C8EB9F6A87BDD1A48B",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39276-brookside/392760000-brookside/5emb/0803-1258-16th-ave-se/fl_tampannorth_drhorton_madisonl.jpg?iar=1&sc=1&thn=1&w=425&rev=9fc39fbf7cfe413d99cbf84568f749c3&hash=79F27B7B3CC1B2C8EB9F6A87BDD1A48B"
           ]
         },
         {
@@ -3488,8 +3435,8 @@
           "lot": "3",
           "address": "1458 Macy Drive",
           "plan": "",
-          "price": 635000,
-          "priceLabel": "$635,000",
+          "price": 642300,
+          "priceLabel": "$642,300",
           "beds": 4,
           "homeSlug": "1458-macy-drive",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/zephyrhills/hammock-at-two-rivers/qmis/1458-macy-drive",
@@ -7780,7 +7727,7 @@
       "address": "2412 Sterling Forest Court, Wesley Chapel, FL 33543",
       "availableCount": 11,
       "lowestPrice": 400000,
-      "highestPrice": 633390,
+      "highestPrice": 633740,
       "beds": [
         3,
         4,
@@ -7867,8 +7814,8 @@
           "lot": "9",
           "address": "32630 Duluth Dr",
           "plan": "",
-          "price": 633390,
-          "priceLabel": "$633,390",
+          "price": 633740,
+          "priceLabel": "$633,740",
           "beds": 4,
           "homeSlug": "32630-duluth-drive",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/wesley-chapel/woodcreek/qmis/32630-duluth-drive",
