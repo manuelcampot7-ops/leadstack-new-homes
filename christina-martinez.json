@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-22T20:05:58.293Z",
+  "updatedAt": "2026-12-23T19:46:50.315Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-22T20:05:58.293Z",
-  "photoCount": 86,
+  "publicUpdatedAt": "2026-12-23T19:46:50.315Z",
+  "photoCount": 88,
   "communities": [
     {
       "slug": "autumn-glen",
@@ -1746,9 +1746,9 @@
       "slug": "ocala-preserve",
       "name": "Ocala Preserve",
       "address": "5204 NW 41st Loop, Ocala, FL 34482",
-      "availableCount": 9,
+      "availableCount": 11,
       "lowestPrice": 233990,
-      "highestPrice": 366275,
+      "highestPrice": 399990,
       "beds": [
         2,
         3,
@@ -1774,6 +1774,42 @@
           ],
           "incentive": 28285,
           "incentiveLabel": "(28,285)"
+        },
+        {
+          "lot": "815",
+          "address": "4011 NW 44th Circle",
+          "plan": "",
+          "price": 249155,
+          "priceLabel": "$249,155",
+          "beds": 2,
+          "homeSlug": "4011-nw-44th-circle",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-preserve/qmis/4011-nw-44th-circle",
+          "baths": "2",
+          "sqft": "1,614",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/347050000-ocala-preserve-40-aa/a3jb/0073-4011-nw-44th-circle/jennings_c-no-hardware.jpg?iar=1&sc=1&thn=1&w=425&rev=217d6f2e30e44bc58cece0e3bc3d2676&hash=D62F4D71FFB7D2A702B0E293EC4E04E0",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/347050000-ocala-preserve-40-aa/a3jb/0073-4011-nw-44th-circle/jennings_c-no-hardware.jpg?iar=1&sc=1&thn=1&w=425&rev=217d6f2e30e44bc58cece0e3bc3d2676&hash=D62F4D71FFB7D2A702B0E293EC4E04E0"
+          ]
+        },
+        {
+          "lot": "20",
+          "address": "4487 NW 39th Street Rd",
+          "plan": "",
+          "price": 399990,
+          "priceLabel": "$399,990",
+          "beds": 4,
+          "homeSlug": "4487-nw-39th-street-rd",
+          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-preserve/qmis/4487-nw-39th-street-rd",
+          "baths": "3",
+          "sqft": "2,756",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/975200000-ocala-preserve-50s-tradition/2767/0008-4487-nw-39th-street-rd/coral-g-new-colors.jpg?iar=1&sc=1&thn=1&w=425&rev=392cf41085a140d3b78305c4d14a8b55&hash=6873EE50AE3AFE4FF869CF8FD37AED0B",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34705-ocala-preserve/975200000-ocala-preserve-50s-tradition/2767/0008-4487-nw-39th-street-rd/coral-g-new-colors.jpg?iar=1&sc=1&thn=1&w=425&rev=392cf41085a140d3b78305c4d14a8b55&hash=6873EE50AE3AFE4FF869CF8FD37AED0B"
+          ]
         },
         {
           "lot": "21",
