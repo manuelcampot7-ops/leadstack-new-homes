@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-23T19:53:23.042Z",
+  "updatedAt": "2026-12-24T19:49:48.152Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-23T19:53:23.042Z",
-  "photoCount": 235,
+  "publicUpdatedAt": "2026-12-24T19:49:48.152Z",
+  "photoCount": 233,
   "communities": [
     {
       "slug": "abbott-park-aa",
@@ -448,7 +448,7 @@
       "slug": "angeline-townhomes",
       "name": "Angeline Townhomes",
       "address": "10998 Crescent Deer Dr, Land O Lakes, FL 34638",
-      "availableCount": 12,
+      "availableCount": 13,
       "lowestPrice": 250000,
       "highestPrice": 305000,
       "beds": [
@@ -673,6 +673,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39465-angeline/394650000-angeline-ths/1673/0035-11129-treasure-swale-way/1-addington-ballantyne-front.jpg?iar=1&sc=1&thn=1&w=425&rev=7c28384f16e7400aa34b2e215eb3f164&hash=56FACFFC0279738BC990E725BADB7129",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39465-angeline/394650000-angeline-ths/1673/0035-11129-treasure-swale-way/1-addington-ballantyne-front.jpg?iar=1&sc=1&thn=1&w=425&rev=7c28384f16e7400aa34b2e215eb3f164&hash=56FACFFC0279738BC990E725BADB7129"
+          ]
+        },
+        {
+          "lot": "312",
+          "address": "11157 Treasure Swale Way",
+          "plan": "",
+          "price": 301300,
+          "priceLabel": "$301,300",
+          "beds": 3,
+          "homeSlug": "11157-treasure-swale-way",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/land-o-lakes/angeline-townhomes/qmis/11157-treasure-swale-way",
+          "baths": "2.5",
+          "sqft": "1,673",
+          "story": "2",
+          "garage": "1",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39465-angeline/394650000-angeline-ths/1673/0040-11157-treasure-swale-way/1-addington-ballantyne-front.jpg?iar=1&sc=1&thn=1&w=425&rev=3957b53beed54b4992bb51ef20362faf&hash=78CE611823A281D4B51495160607D583",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39465-angeline/394650000-angeline-ths/1673/0040-11157-treasure-swale-way/1-addington-ballantyne-front.jpg?iar=1&sc=1&thn=1&w=425&rev=3957b53beed54b4992bb51ef20362faf&hash=78CE611823A281D4B51495160607D583"
           ]
         }
       ],
@@ -3064,7 +3082,7 @@
           "priceLabel": "$465,000",
           "beds": 4,
           "homeSlug": "3519-harvest-gardens-loop",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/qmis/3519-harvest-gardens-loop",
+          "sourceUrl": "",
           "baths": "3",
           "sqft": "3,313",
           "story": "2",
@@ -4125,8 +4143,8 @@
       "slug": "two-rivers",
       "name": "Northwater at Two Rivers",
       "address": "35871 Sunflower Hill Drive, Zephyrhills, FL 33541",
-      "availableCount": 7,
-      "lowestPrice": 340000,
+      "availableCount": 6,
+      "lowestPrice": 344000,
       "highestPrice": 400000,
       "beds": [
         3,
@@ -4149,24 +4167,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39415-two-rivers/394690000-two-rivers-40s-exp/e302/0120-35457-kinsey-point/fl_tampanorth_drhorton_allexii_c_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=09c2eb5ff2a247b7b2f07cae2834eb35&hash=7829D4AE0CAA44C2A00F49E5D8046F1F",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39415-two-rivers/394690000-two-rivers-40s-exp/e302/0120-35457-kinsey-point/fl_tampanorth_drhorton_allexii_c_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=09c2eb5ff2a247b7b2f07cae2834eb35&hash=7829D4AE0CAA44C2A00F49E5D8046F1F"
-          ]
-        },
-        {
-          "lot": "22",
-          "address": "35468 Sunflower Hill Dr",
-          "plan": "",
-          "price": 340000,
-          "priceLabel": "$340,000",
-          "beds": 3,
-          "homeSlug": "35468-sunflower-hill-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/zephyrhills/two-rivers/qmis/35468-sunflower-hill-drive",
-          "baths": "2",
-          "sqft": "1,560",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39415-two-rivers/394690000-two-rivers-40s-exp/e302/0123-35468-sunflower-hill-drive/fl_tampanorth_drhorton_allexii_d_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=91c00e667bf845698ffccccc3447ee3a&hash=B3928D30850BE330FB28D62765EC3EA0",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39415-two-rivers/394690000-two-rivers-40s-exp/e302/0123-35468-sunflower-hill-drive/fl_tampanorth_drhorton_allexii_d_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=91c00e667bf845698ffccccc3447ee3a&hash=B3928D30850BE330FB28D62765EC3EA0"
           ]
         },
         {
@@ -7607,9 +7607,9 @@
       "slug": "westwood",
       "name": "Westwood",
       "address": "Westwood",
-      "availableCount": 3,
+      "availableCount": 2,
       "lowestPrice": 270000,
-      "highestPrice": 310000,
+      "highestPrice": 285000,
       "beds": [
         3
       ],
@@ -7633,26 +7633,6 @@
           ],
           "incentive": 35990,
           "incentiveLabel": "(35,990)"
-        },
-        {
-          "lot": "256",
-          "address": "17314 Spanish Oak Lp",
-          "plan": "",
-          "price": 310000,
-          "priceLabel": "$310,000",
-          "beds": 3,
-          "homeSlug": "17314-spanish-oak-loop",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/land-o-lakes/westwood/qmis/17314-spanish-oak-loop",
-          "baths": "2.5",
-          "sqft": "1,758",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39448-westwood/394480000-westwood/1759/0256-17314-spanish-oak-loop/fl_tampanorth_drhorton_westwood_greenscheme1.jpg?iar=1&sc=1&thn=1&w=425&rev=112517a130ad4c59b51688c7ece25938&hash=70F2F5099C4873C122B84F49AA73EAA0",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39448-westwood/394480000-westwood/1759/0256-17314-spanish-oak-loop/fl_tampanorth_drhorton_westwood_greenscheme1.jpg?iar=1&sc=1&thn=1&w=425&rev=112517a130ad4c59b51688c7ece25938&hash=70F2F5099C4873C122B84F49AA73EAA0"
-          ],
-          "incentive": 29990,
-          "incentiveLabel": "(29,990)"
         },
         {
           "lot": "164",
@@ -7740,7 +7720,7 @@
       "slug": "woodcreek",
       "name": "Woodcreek",
       "address": "2412 Sterling Forest Court, Wesley Chapel, FL 33543",
-      "availableCount": 11,
+      "availableCount": 10,
       "lowestPrice": 400000,
       "highestPrice": 633740,
       "beds": [
@@ -7749,26 +7729,6 @@
         5
       ],
       "lots": [
-        {
-          "lot": "5",
-          "address": "32645 Duluth Dr",
-          "plan": "",
-          "price": 515000,
-          "priceLabel": "$515,000",
-          "beds": 4,
-          "homeSlug": "32645-duluth-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/wesley-chapel/woodcreek/qmis/32645-duluth-drive",
-          "baths": "3.5",
-          "sqft": "2,794",
-          "story": "1",
-          "garage": "3",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39323-woodcreek/393250000-woodcreek-60s-trdtn/2795/0088-32645-duluth-drive/fl_tampanorth_drhorton_camdenf_shingle_no-cl.jpg?iar=1&sc=1&thn=1&w=425&rev=322a7df5d6854b368e9b63d3dc0e15ce&hash=B50E67BBE3C37DFE1915DDC73BE10F93",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39323-woodcreek/393250000-woodcreek-60s-trdtn/2795/0088-32645-duluth-drive/fl_tampanorth_drhorton_camdenf_shingle_no-cl.jpg?iar=1&sc=1&thn=1&w=425&rev=322a7df5d6854b368e9b63d3dc0e15ce&hash=B50E67BBE3C37DFE1915DDC73BE10F93"
-          ],
-          "incentive": 90490,
-          "incentiveLabel": "(90,490)"
-        },
         {
           "lot": "8",
           "address": "32765 Weathered Oak Dr",

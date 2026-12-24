@@ -1,28 +1,28 @@
 {
-  "updatedAt": "2026-12-23T19:53:23.123Z",
+  "updatedAt": "2026-12-24T19:49:48.229Z",
   "source": "lennar-public",
   "builder": "lennar",
   "sourceRuns": {
     "orlando": {
-      "checkedAt": "2026-12-23T19:53:23.123Z",
+      "checkedAt": "2026-12-24T19:49:48.229Z",
       "status": "failed-retained",
       "error": "No active community URLs",
       "retainedCommunities": 51
     },
     "tampa": {
-      "checkedAt": "2026-12-23T19:53:23.123Z",
+      "checkedAt": "2026-12-24T19:49:48.229Z",
       "status": "failed-retained",
       "error": "No active community URLs",
       "retainedCommunities": 86
     },
     "ocala": {
-      "checkedAt": "2026-12-23T19:53:23.123Z",
+      "checkedAt": "2026-12-24T19:49:48.229Z",
       "status": "failed-retained",
       "error": "No active community URLs",
       "retainedCommunities": 21
     },
     "jacksonville": {
-      "checkedAt": "2026-12-23T19:53:23.123Z",
+      "checkedAt": "2026-12-24T19:49:48.229Z",
       "status": "failed-retained",
       "error": "No active community URLs",
       "retainedCommunities": 27

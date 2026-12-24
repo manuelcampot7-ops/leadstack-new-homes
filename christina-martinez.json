@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-23T19:46:50.315Z",
+  "updatedAt": "2026-12-24T19:43:43.780Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-23T19:46:50.315Z",
-  "photoCount": 88,
+  "publicUpdatedAt": "2026-12-24T19:43:43.780Z",
+  "photoCount": 83,
   "communities": [
     {
       "slug": "autumn-glen",
@@ -787,49 +787,13 @@
       "slug": "marion-oaks-spot-lots",
       "name": "Marion County Spot Lots",
       "address": "272 Marion Oaks Course, Ocala, FL 34473",
-      "availableCount": 6,
+      "availableCount": 4,
       "lowestPrice": 319990,
       "highestPrice": 331070,
       "beds": [
         4
       ],
       "lots": [
-        {
-          "lot": "25",
-          "address": "2511 SW 153rd Place Rd",
-          "plan": "",
-          "price": 329070,
-          "priceLabel": "$329,070",
-          "beds": 4,
-          "homeSlug": "2511-sw-153rd-place-rd",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/marion-spot-lots/qmis/2511-sw-153rd-place-rd",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0377-2511-sw-153rd-place-rd/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=d1f8ceea993b4320bf61152cf68186ae&hash=9431079BFB3578A1134DE98D7CD944E7",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0377-2511-sw-153rd-place-rd/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=d1f8ceea993b4320bf61152cf68186ae&hash=9431079BFB3578A1134DE98D7CD944E7"
-          ]
-        },
-        {
-          "lot": "23",
-          "address": "13765 SW 32nd Terrace Rd",
-          "plan": "",
-          "price": 331070,
-          "priceLabel": "$331,070",
-          "beds": 4,
-          "homeSlug": "13765-sw-32nd-terrace-rd",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/marion-spot-lots/qmis/13765-sw-32nd-terrace-rd",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0372-13765-sw-32nd-terrace-rd/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=c2cc69a2991543f28c833d43ff687246&hash=61FFA39C2DD729D22BE2B7E72F901285",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0372-13765-sw-32nd-terrace-rd/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=c2cc69a2991543f28c833d43ff687246&hash=61FFA39C2DD729D22BE2B7E72F901285"
-          ]
-        },
         {
           "lot": "11",
           "address": "16859 SW 25th Terr Rd",
@@ -970,13 +934,12 @@
       "slug": "mcginley-landing",
       "name": "McGinley Landing",
       "address": "13226 SW 56th Court Road, Ocala, FL 34473",
-      "availableCount": 5,
+      "availableCount": 4,
       "lowestPrice": 265990,
-      "highestPrice": 319965,
+      "highestPrice": 277990,
       "beds": [
         3,
-        4,
-        5
+        4
       ],
       "lots": [
         {
@@ -998,24 +961,6 @@
           ],
           "incentive": 13975,
           "incentiveLabel": "(13,975)"
-        },
-        {
-          "lot": "122",
-          "address": "5659 SW 130th Lane",
-          "plan": "",
-          "price": 319965,
-          "priceLabel": "$319,965",
-          "beds": 5,
-          "homeSlug": "5659-sw-130th-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/mcginley-landing/qmis/5659-sw-130th-lane",
-          "baths": "3",
-          "sqft": "2,077",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97484-mcginley-landing/974840000-mcginley-landing/e402/0122-5659-sw-130th-lane/lakeside-g-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=4f96b4d17ba64d93afb0251f931b0b8a&hash=6C8D16385016FB5774B9E4EC69CE1E21",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97484-mcginley-landing/974840000-mcginley-landing/e402/0122-5659-sw-130th-lane/lakeside-g-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=4f96b4d17ba64d93afb0251f931b0b8a&hash=6C8D16385016FB5774B9E4EC69CE1E21"
-          ]
         },
         {
           "lot": "123",
@@ -1514,7 +1459,7 @@
       "slug": "ocala-crossings-south",
       "name": "Ocala Crossings South",
       "address": "8717 SW 46th Terrace, Ocala, FL 34476",
-      "availableCount": 6,
+      "availableCount": 5,
       "lowestPrice": 288990,
       "highestPrice": 345070,
       "beds": [
@@ -1523,26 +1468,6 @@
         5
       ],
       "lots": [
-        {
-          "lot": "9",
-          "address": "8935 SW 46Th Avenue",
-          "plan": "",
-          "price": 337990,
-          "priceLabel": "$337,990",
-          "beds": 5,
-          "homeSlug": "8935-sw-46th-avenue",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-crossings-south/qmis/8935-sw-46th-avenue",
-          "baths": "3",
-          "sqft": "2,605",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/974410000-ocala-crossings-50-exp/4ehb/0224-8935-sw-46th-avenue/hayden-j-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=7b88ceddae674d8f9a62c79f67aa0af8&hash=CBDA62025E3DC8056751925767ED6D3B",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/974410000-ocala-crossings-50-exp/4ehb/0224-8935-sw-46th-avenue/hayden-j-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=7b88ceddae674d8f9a62c79f67aa0af8&hash=CBDA62025E3DC8056751925767ED6D3B"
-          ],
-          "incentive": 5080,
-          "incentiveLabel": "(5,080)"
-        },
         {
           "lot": "6",
           "address": "4596 SW 89Th Lane",
@@ -2775,8 +2700,8 @@
       "slug": "the-towns-at-laurel-commons",
       "name": "The Towns at Laurel Commons",
       "address": "8256 SW 67th Avenue, Ocala, FL 34476",
-      "availableCount": 8,
-      "lowestPrice": 213990,
+      "availableCount": 7,
+      "lowestPrice": 214990,
       "highestPrice": 235990,
       "beds": [
         3
@@ -2801,24 +2726,6 @@
           ],
           "incentive": 2080,
           "incentiveLabel": "(2,080)"
-        },
-        {
-          "lot": "158",
-          "address": "6576 SW 82nd Loop",
-          "plan": "",
-          "price": 213990,
-          "priceLabel": "$213,990",
-          "beds": 3,
-          "homeSlug": "6576-sw-82nd-loop",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/the-towns-at-laurel-commons/qmis/6576-sw-82nd-loop",
-          "baths": "2.5",
-          "sqft": "1,458",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34792-laurel-commons/347920000-laurel-commons/t20b/0158-6576-sw-82nd-loop/pearson_6_unit_th_sch2_with_cl_gen3_elev_day_web_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=4f6bdfe3e1f34b32966ebff06333f9d3&hash=BC6EA7F43360E0D98CD994597E8DC22F",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34792-laurel-commons/347920000-laurel-commons/t20b/0158-6576-sw-82nd-loop/pearson_6_unit_th_sch2_with_cl_gen3_elev_day_web_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=4f6bdfe3e1f34b32966ebff06333f9d3&hash=BC6EA7F43360E0D98CD994597E8DC22F"
-          ]
         },
         {
           "lot": "180",

@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-23T19:51:05.395Z",
+  "updatedAt": "2026-12-24T19:47:39.673Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-23T19:51:05.395Z",
-  "photoCount": 393,
+  "publicUpdatedAt": "2026-12-24T19:47:39.673Z",
+  "photoCount": 405,
   "communities": [
     {
       "slug": "annabelle-estates",
@@ -2820,7 +2820,7 @@
       "slug": "crossroads-at-kelly-park",
       "name": "Crossroads at Kelly Park",
       "address": "5270 Marshelder Street, Apopka, FL 32712",
-      "availableCount": 6,
+      "availableCount": 10,
       "lowestPrice": 394997,
       "highestPrice": 512990,
       "beds": [
@@ -2864,6 +2864,42 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38468-crossroads-at-kelly-park/384680000-crossroads-at-kelly-park-52s/4ebb/0120-4947-nickerbean-st/1_1_cali_exterior_m.jpg?iar=1&sc=1&thn=1&w=425&rev=afca09428e0043bca8feeb768fdcdbe8&hash=D33D76C2FAE6883CEB3EB498F4A8F1AF",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38468-crossroads-at-kelly-park/384680000-crossroads-at-kelly-park-52s/4ebb/0120-4947-nickerbean-st/1_1_cali_exterior_m.jpg?iar=1&sc=1&thn=1&w=425&rev=afca09428e0043bca8feeb768fdcdbe8&hash=D33D76C2FAE6883CEB3EB498F4A8F1AF"
+          ]
+        },
+        {
+          "lot": "508",
+          "address": "4950 Nickerbean St",
+          "plan": "",
+          "price": 481990,
+          "priceLabel": "$481,990",
+          "beds": 5,
+          "homeSlug": "4950-nickerbean-st",
+          "sourceUrl": "https://www.drhorton.com/florida/orange-county/apopka/crossroads-at-kelly-park/qmis/4950-nickerbean-st",
+          "baths": "3",
+          "sqft": "2,077",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38468-crossroads-at-kelly-park/384680000-crossroads-at-kelly-park-52s/e402/0100-4950-nickerbean-st/1_1_lakeside_exterior_h2.jpg?iar=1&sc=1&thn=1&w=425&rev=afcdebd0d6444499b2fab1fbfbb99de4&hash=A10733491CE29C4E4015CBE86CA6FE31",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38468-crossroads-at-kelly-park/384680000-crossroads-at-kelly-park-52s/e402/0100-4950-nickerbean-st/1_1_lakeside_exterior_h2.jpg?iar=1&sc=1&thn=1&w=425&rev=afcdebd0d6444499b2fab1fbfbb99de4&hash=A10733491CE29C4E4015CBE86CA6FE31"
+          ]
+        },
+        {
+          "lot": "506",
+          "address": "4974 Nickerbean St",
+          "plan": "",
+          "price": 509990,
+          "priceLabel": "$509,990",
+          "beds": 5,
+          "homeSlug": "4974-nickerbean-st",
+          "sourceUrl": "https://www.drhorton.com/florida/orange-county/apopka/crossroads-at-kelly-park/qmis/4974-nickerbean-st",
+          "baths": "3",
+          "sqft": "2,663",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38468-crossroads-at-kelly-park/384680000-crossroads-at-kelly-park-52s/4ezb/0098-4974-nickerbean-st/1_1_parker_exterior_elevationh.jpg?iar=1&sc=1&thn=1&w=425&rev=03a88cf6d0e94eb0802122ff13882b79&hash=C9D12B1882DDFCE222FCD11BD83F3FDE",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38468-crossroads-at-kelly-park/384680000-crossroads-at-kelly-park-52s/4ezb/0098-4974-nickerbean-st/1_1_parker_exterior_elevationh.jpg?iar=1&sc=1&thn=1&w=425&rev=03a88cf6d0e94eb0802122ff13882b79&hash=C9D12B1882DDFCE222FCD11BD83F3FDE"
           ]
         },
         {
@@ -2918,6 +2954,42 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38468-crossroads-at-kelly-park/384680000-crossroads-at-kelly-park-52s/4ebb/0049-5307-nickerbean-street/1_1_cali_exterior_m.jpg?iar=1&sc=1&thn=1&w=425&rev=fa06ecb1ed8d43ceaba3c1c3ee3031c6&hash=0C69550687311811EFEC0231714B685C",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38468-crossroads-at-kelly-park/384680000-crossroads-at-kelly-park-52s/4ebb/0049-5307-nickerbean-street/1_1_cali_exterior_m.jpg?iar=1&sc=1&thn=1&w=425&rev=fa06ecb1ed8d43ceaba3c1c3ee3031c6&hash=0C69550687311811EFEC0231714B685C"
+          ]
+        },
+        {
+          "lot": "562",
+          "address": "6654 Scrub Hickory Ave",
+          "plan": "",
+          "price": 444995,
+          "priceLabel": "$444,995",
+          "beds": 4,
+          "homeSlug": "6654-scrub-hickory-ave",
+          "sourceUrl": "https://www.drhorton.com/florida/orange-county/apopka/crossroads-at-kelly-park/qmis/6654-scrub-hickory-ave",
+          "baths": "2",
+          "sqft": "1,828",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38468-crossroads-at-kelly-park/384680000-crossroads-at-kelly-park-52s/4ebb/0154-6654-scrub-hickory-ave/1_1_cali_elevation_d3.jpg?iar=1&sc=1&thn=1&w=425&rev=3d87599f425343fc9e40f9673c673fd3&hash=6A1F10ECAAE97E72BD86DF66DBC4D8A6",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38468-crossroads-at-kelly-park/384680000-crossroads-at-kelly-park-52s/4ebb/0154-6654-scrub-hickory-ave/1_1_cali_elevation_d3.jpg?iar=1&sc=1&thn=1&w=425&rev=3d87599f425343fc9e40f9673c673fd3&hash=6A1F10ECAAE97E72BD86DF66DBC4D8A6"
+          ]
+        },
+        {
+          "lot": "561",
+          "address": "6666 Scrub Hickory Ave",
+          "plan": "",
+          "price": 463990,
+          "priceLabel": "$463,990",
+          "beds": 5,
+          "homeSlug": "6666-scrub-hickory-ave",
+          "sourceUrl": "https://www.drhorton.com/florida/orange-county/apopka/crossroads-at-kelly-park/qmis/6666-scrub-hickory-ave",
+          "baths": "3",
+          "sqft": "2,077",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38468-crossroads-at-kelly-park/384680000-crossroads-at-kelly-park-52s/e402/0153-6666-scrub-hickory-ave/1_1_lakeside_exterior_stone_g.jpg?iar=1&sc=1&thn=1&w=425&rev=c81956c72fc64d0c9da99e45c869c13e&hash=C15F7C475799940D5F99615C320B8F61",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38468-crossroads-at-kelly-park/384680000-crossroads-at-kelly-park-52s/e402/0153-6666-scrub-hickory-ave/1_1_lakeside_exterior_stone_g.jpg?iar=1&sc=1&thn=1&w=425&rev=c81956c72fc64d0c9da99e45c869c13e&hash=C15F7C475799940D5F99615C320B8F61"
           ]
         },
         {
@@ -4679,7 +4751,7 @@
       "slug": "fish-lake-cove",
       "name": "Fish Lake Cove",
       "address": "978 Pinewood Street, Kissimmee, FL 34744",
-      "availableCount": 3,
+      "availableCount": 4,
       "lowestPrice": 325000,
       "highestPrice": 342990,
       "beds": [
@@ -4725,6 +4797,24 @@
           ]
         },
         {
+          "lot": "28",
+          "address": "2233 Rita Ln",
+          "plan": "",
+          "price": 325000,
+          "priceLabel": "$325,000",
+          "beds": 3,
+          "homeSlug": "2233-rita-ln",
+          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/kissimmee/fish-lake-cove/qmis/2233-rita-ln",
+          "baths": "2.5",
+          "sqft": "1,489",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38530-fish-lake-cove/385300000-fish-lake-cove-rl-ths/1489/0028-2233-rita-ln/1_1_sterling_fish_lakeexterior.jpg?iar=1&sc=1&thn=1&w=425&rev=c5f3ad8cceb64b11a82bba28c42622d4&hash=700AE1D6174A67979E69B1BE9129A89F",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38530-fish-lake-cove/385300000-fish-lake-cove-rl-ths/1489/0028-2233-rita-ln/1_1_sterling_fish_lakeexterior.jpg?iar=1&sc=1&thn=1&w=425&rev=c5f3ad8cceb64b11a82bba28c42622d4&hash=700AE1D6174A67979E69B1BE9129A89F"
+          ]
+        },
+        {
           "lot": "27",
           "address": "2235 Rita Ln",
           "plan": "",
@@ -4736,7 +4826,11 @@
           "baths": "2.5",
           "sqft": "1,489",
           "story": "2",
-          "garage": "2"
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38530-fish-lake-cove/385300000-fish-lake-cove-rl-ths/1489/0027-2235-rita-ln/1_1_sterling_fish_lakeexterior.jpg?iar=1&sc=1&thn=1&w=425&rev=5eeceea2252849a6a08052537f070f0a&hash=DC1D2C3CC380F5C28EBAD31FB02E1104",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38530-fish-lake-cove/385300000-fish-lake-cove-rl-ths/1489/0027-2235-rita-ln/1_1_sterling_fish_lakeexterior.jpg?iar=1&sc=1&thn=1&w=425&rev=5eeceea2252849a6a08052537f070f0a&hash=DC1D2C3CC380F5C28EBAD31FB02E1104"
+          ]
         }
       ],
       "models": [
@@ -7684,8 +7778,8 @@
           "lot": "95",
           "address": "1904 Southbury Drive",
           "plan": "",
-          "price": 481790,
-          "priceLabel": "$481,790",
+          "price": 479490,
+          "priceLabel": "$479,490",
           "beds": 5,
           "homeSlug": "1904-southbury-drive",
           "sourceUrl": "https://www.drhorton.com/florida/osceola-county/kissimmee/kindred/qmis/1904-southbury-drive",
@@ -10355,12 +10449,13 @@
       "slug": "preston-cove",
       "name": "Preston Cove",
       "address": "288 Conway Ave, Saint Cloud, FL 34771",
-      "availableCount": 6,
+      "availableCount": 12,
       "lowestPrice": 319997,
-      "highestPrice": 443490,
+      "highestPrice": 478485,
       "beds": [
         3,
-        4
+        4,
+        5
       ],
       "lots": [
         {
@@ -10382,6 +10477,24 @@
           ],
           "incentive": 19588,
           "incentiveLabel": "(19,588)"
+        },
+        {
+          "lot": "582",
+          "address": "5686 Banks Pl",
+          "plan": "",
+          "price": 433870,
+          "priceLabel": "$433,870",
+          "beds": 4,
+          "homeSlug": "5686-banks-pl",
+          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/saint-cloud/preston-cove/qmis/5686-banks-pl",
+          "baths": "2",
+          "sqft": "1,828",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385150000-preston-cove-50s/4ebb/0153-5686-banks-pl/1_1_cali_exteriorg.jpg?iar=1&sc=1&thn=1&w=425&rev=fb855106bfec4f21a554ff2218cc707d&hash=16D50844FA4327FCCD24332DE8AE17B3",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385150000-preston-cove-50s/4ebb/0153-5686-banks-pl/1_1_cali_exteriorg.jpg?iar=1&sc=1&thn=1&w=425&rev=fb855106bfec4f21a554ff2218cc707d&hash=16D50844FA4327FCCD24332DE8AE17B3"
+          ]
         },
         {
           "lot": "121",
@@ -10438,6 +10551,78 @@
           ]
         },
         {
+          "lot": "462",
+          "address": "5720 Springer St",
+          "plan": "",
+          "price": 414995,
+          "priceLabel": "$414,995",
+          "beds": 4,
+          "homeSlug": "5720-springer-st",
+          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/saint-cloud/preston-cove/qmis/5720-springer-st",
+          "baths": "2",
+          "sqft": "1,828",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385150000-preston-cove-50s/4ebb/0079-5720-springer-st/1-1-caliexterior-elevationc.jpg?iar=1&sc=1&thn=1&w=425&rev=12306dd0c3a34c1cac0aa33234108368&hash=F2D6D00BC46E1A9F8FCCDD26878FD97E",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385150000-preston-cove-50s/4ebb/0079-5720-springer-st/1-1-caliexterior-elevationc.jpg?iar=1&sc=1&thn=1&w=425&rev=12306dd0c3a34c1cac0aa33234108368&hash=F2D6D00BC46E1A9F8FCCDD26878FD97E"
+          ]
+        },
+        {
+          "lot": "554",
+          "address": "5721 Springer St",
+          "plan": "",
+          "price": 478485,
+          "priceLabel": "$478,485",
+          "beds": 5,
+          "homeSlug": "5721-springer-st",
+          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/saint-cloud/preston-cove/qmis/5721-springer-st",
+          "baths": "3",
+          "sqft": "2,601",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385150000-preston-cove-50s/4ehb/0127-5721-springer-st/1_1_hayden_exterior_h1.jpg?iar=1&sc=1&thn=1&w=425&rev=87ef204d33574476a4c52b5aed0f842c&hash=EFCE4C5E312F42BD5D43A7A529F00947",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385150000-preston-cove-50s/4ehb/0127-5721-springer-st/1_1_hayden_exterior_h1.jpg?iar=1&sc=1&thn=1&w=425&rev=87ef204d33574476a4c52b5aed0f842c&hash=EFCE4C5E312F42BD5D43A7A529F00947"
+          ]
+        },
+        {
+          "lot": "464",
+          "address": "5732 Springer St",
+          "plan": "",
+          "price": 466485,
+          "priceLabel": "$466,485",
+          "beds": 5,
+          "homeSlug": "5732-springer-st",
+          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/saint-cloud/preston-cove/qmis/5732-springer-st",
+          "baths": "3",
+          "sqft": "2,601",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385150000-preston-cove-50s/4ehb/0081-5732-springer-st/1_1_hayden_exterior_h1.jpg?iar=1&sc=1&thn=1&w=425&rev=725c72f899574b47b2e9c8fd45532616&hash=EE7254D592DE21BD4D8F53273E2E0C34",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385150000-preston-cove-50s/4ehb/0081-5732-springer-st/1_1_hayden_exterior_h1.jpg?iar=1&sc=1&thn=1&w=425&rev=725c72f899574b47b2e9c8fd45532616&hash=EE7254D592DE21BD4D8F53273E2E0C34"
+          ]
+        },
+        {
+          "lot": "556",
+          "address": "5733 Springer St",
+          "plan": "",
+          "price": 445490,
+          "priceLabel": "$445,490",
+          "beds": 5,
+          "homeSlug": "5733-springer-st",
+          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/saint-cloud/preston-cove/qmis/5733-springer-st",
+          "baths": "3",
+          "sqft": "2,077",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385150000-preston-cove-50s/e402/0129-5733-springer-st/1_1_lakeside_exterior_stone_g.jpg?iar=1&sc=1&thn=1&w=425&rev=d0ff52b82e824c83a3dde2c49f764ce8&hash=1C48594534EAA4C0037B3EB53BDF781B",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385150000-preston-cove-50s/e402/0129-5733-springer-st/1_1_lakeside_exterior_stone_g.jpg?iar=1&sc=1&thn=1&w=425&rev=d0ff52b82e824c83a3dde2c49f764ce8&hash=1C48594534EAA4C0037B3EB53BDF781B"
+          ]
+        },
+        {
           "lot": "584",
           "address": "5782 Banks Pl",
           "plan": "",
@@ -10471,6 +10656,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385160000-preston-cove-70s/5emb/0022-5788-banks-pl/1_1_madisonexterior_elevationg.jpg?iar=1&sc=1&thn=1&w=425&rev=38085aed592546918083bdeced4a3550&hash=84B41F307E46AC18B615E4A3E16D0B55",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385160000-preston-cove-70s/5emb/0022-5788-banks-pl/1_1_madisonexterior_elevationg.jpg?iar=1&sc=1&thn=1&w=425&rev=38085aed592546918083bdeced4a3550&hash=84B41F307E46AC18B615E4A3E16D0B55"
+          ]
+        },
+        {
+          "lot": "476",
+          "address": "853 Seagrove Trl",
+          "plan": "",
+          "price": 420125,
+          "priceLabel": "$420,125",
+          "beds": 4,
+          "homeSlug": "853-seagrove-trl",
+          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/saint-cloud/preston-cove/qmis/853-seagrove-trl",
+          "baths": "2",
+          "sqft": "1,828",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385150000-preston-cove-50s/4ebb/0049-853-seagrove-trl/1-1-caliexterior-elevationc.jpg?iar=1&sc=1&thn=1&w=425&rev=3a96b10fc5094e7aa8ce8cf20e7f6f45&hash=BEF6449D09B5EAE011294C784A6EC1F9",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38515-preston-cove/385150000-preston-cove-50s/4ebb/0049-853-seagrove-trl/1-1-caliexterior-elevationc.jpg?iar=1&sc=1&thn=1&w=425&rev=3a96b10fc5094e7aa8ce8cf20e7f6f45&hash=BEF6449D09B5EAE011294C784A6EC1F9"
           ]
         }
       ],
@@ -11132,8 +11335,8 @@
       "name": "Tara Esmeralda",
       "address": "1889 NW 136th Blvd, Newberry, FL 32669",
       "availableCount": 1,
-      "lowestPrice": 341070,
-      "highestPrice": 341070,
+      "lowestPrice": 349990,
+      "highestPrice": 349990,
       "beds": [
         3
       ],
@@ -11142,8 +11345,8 @@
           "lot": "27",
           "address": "1353 NW 142Nd Ter",
           "plan": "",
-          "price": 341070,
-          "priceLabel": "$341,070",
+          "price": 349990,
+          "priceLabel": "$349,990",
           "beds": 3,
           "homeSlug": "1353-nw-142nd-ter",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/newberry/tara-esmeralda/qmis/1353-nw-142nd-ter",
