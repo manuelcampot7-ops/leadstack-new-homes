@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-24T19:47:39.673Z",
+  "updatedAt": "2026-12-25T19:34:39.265Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-24T19:47:39.673Z",
+  "publicUpdatedAt": "2026-12-25T19:34:39.265Z",
   "photoCount": 405,
   "communities": [
     {
@@ -11106,7 +11106,7 @@
       "address": "9806 SE 161st Lane Road, Summerfield, FL 34491",
       "availableCount": 6,
       "lowestPrice": 267990,
-      "highestPrice": 347070,
+      "highestPrice": 562060,
       "beds": [
         3,
         4,
@@ -11153,8 +11153,8 @@
           "lot": "124",
           "address": "10161 SE 159th Place",
           "plan": "",
-          "price": 285070,
-          "priceLabel": "$285,070",
+          "price": 562060,
+          "priceLabel": "$562,060",
           "beds": 4,
           "homeSlug": "10161-se-159th-place",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/summerfield/sunset-hills/qmis/10161-se-159th-place",
@@ -14280,7 +14280,7 @@
           "priceLabel": "$406,490",
           "beds": 5,
           "homeSlug": "4751-rolling-lake-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/wynnstone/qmis/4751-rolling-lake-lane",
+          "sourceUrl": "",
           "baths": "3",
           "sqft": "2,447",
           "story": "2",

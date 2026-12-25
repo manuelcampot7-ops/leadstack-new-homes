@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T19:49:48.747Z",
+  "updatedAt": "2026-12-25T19:36:58.317Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
@@ -8,40 +8,40 @@
     "drhorton": [
       {
         "source": "drhorton-public",
-        "checkedAt": "2026-12-24T19:47:39.673Z"
+        "checkedAt": "2026-12-25T19:34:39.265Z"
       },
       {
         "source": "drhorton-public",
-        "checkedAt": "2026-12-24T19:49:48.152Z"
+        "checkedAt": "2026-12-25T19:36:57.010Z"
       },
       {
         "source": "drhorton-public",
-        "checkedAt": "2026-12-24T19:43:43.780Z"
+        "checkedAt": "2026-12-25T19:30:20.920Z"
       }
     ],
     "lennar": {
       "source": "lennar-public",
       "markets": {
         "orlando": {
-          "checkedAt": "2026-12-24T19:49:48.229Z",
+          "checkedAt": "2026-12-25T19:36:57.082Z",
           "status": "failed-retained",
           "error": "No active community URLs",
           "retainedCommunities": 51
         },
         "tampa": {
-          "checkedAt": "2026-12-24T19:49:48.229Z",
+          "checkedAt": "2026-12-25T19:36:57.082Z",
           "status": "failed-retained",
           "error": "No active community URLs",
           "retainedCommunities": 86
         },
         "ocala": {
-          "checkedAt": "2026-12-24T19:49:48.229Z",
+          "checkedAt": "2026-12-25T19:36:57.082Z",
           "status": "failed-retained",
           "error": "No active community URLs",
           "retainedCommunities": 21
         },
         "jacksonville": {
-          "checkedAt": "2026-12-24T19:49:48.229Z",
+          "checkedAt": "2026-12-25T19:36:57.082Z",
           "status": "failed-retained",
           "error": "No active community URLs",
           "retainedCommunities": 27
@@ -309,7 +309,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "lennar-tampa-manatee-dade-city-acacia-fields-classic-collection",
@@ -1536,7 +1536,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "lennar-tampa-manatee-land-o-lakes-angeline-the-estates",
@@ -3481,7 +3481,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "annabelle-estates",
@@ -3710,7 +3710,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "annabelle-estates-townhomes",
@@ -3830,7 +3830,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "two-rivers---archer",
@@ -4537,7 +4537,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "atria-at-ridgewood-lakes",
@@ -4673,7 +4673,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "autumn-glen",
@@ -4903,7 +4903,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:43:43.780Z"
+      "checkedAt": "2026-12-25T19:30:20.920Z"
     },
     {
       "slug": "avalon-park-tavares-50",
@@ -5072,7 +5072,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "avalon-woods",
@@ -5762,7 +5762,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "lennar-jacksonville-st-augustine-jacksonville-avalon-woods",
@@ -6536,7 +6536,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "lennar-tampa-manatee-wimauma-balm-grove-the-estates-east",
@@ -7742,7 +7742,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "boulevard-oaks",
@@ -7998,7 +7998,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "bradbury-creek",
@@ -8376,7 +8376,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "brentwood-townhomes",
@@ -8587,7 +8587,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "lennar-orlando-davenport-brentwood2-ascent-collection",
@@ -9248,7 +9248,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "lennar-orlando-saint-cloud-bridgewalk-estate-collection2",
@@ -9959,7 +9959,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "brookside",
@@ -10362,7 +10362,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "buchanan-trails",
@@ -10770,7 +10770,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "buena-lago",
@@ -11364,7 +11364,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "cascades",
@@ -11880,7 +11880,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "citrus-springs",
@@ -12082,7 +12082,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:43:43.780Z"
+      "checkedAt": "2026-12-25T19:30:20.920Z"
     },
     {
       "slug": "citrus-ridge",
@@ -12191,7 +12191,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "lennar-ocala-dunnellon-citrus-springs",
@@ -12949,7 +12949,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "lennar-tampa-manatee-land-o-lakes-connerton-the-estates",
@@ -14955,7 +14955,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "crosswinds",
@@ -15490,7 +15490,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "lennar-orlando-haines-city-crosswinds-ascent-collection",
@@ -15992,7 +15992,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "lennar-tampa-manatee-palmetto-curiosity-creek-classic-collection",
@@ -17158,7 +17158,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "deltona-new-homes",
@@ -17497,7 +17497,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "derby-creek",
@@ -17734,7 +17734,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:43:43.780Z"
+      "checkedAt": "2026-12-25T19:30:20.920Z"
     },
     {
       "slug": "lennar-jacksonville-st-augustine-jacksonville-diamond-springs-diamond-springs-40s",
@@ -19436,7 +19436,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:43:43.780Z"
+      "checkedAt": "2026-12-25T19:30:20.920Z"
     },
     {
       "slug": "estates-at-northwoods",
@@ -19496,7 +19496,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "evergreen-park",
@@ -19893,7 +19893,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "farm-at-varrea",
@@ -20371,7 +20371,7 @@
           "priceLabel": "$465,000",
           "beds": 4,
           "homeSlug": "3519-harvest-gardens-loop",
-          "sourceUrl": "",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/qmis/3519-harvest-gardens-loop",
           "baths": "3",
           "sqft": "3,313",
           "story": "2",
@@ -20992,7 +20992,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "farm-at-varrea-townhomes",
@@ -21037,7 +21037,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "fish-lake-cove",
@@ -21197,7 +21197,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "fletcher-trace",
@@ -21780,7 +21780,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "fox-branch",
@@ -22506,7 +22506,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "lennar-tampa-manatee-riverview-gladesong",
@@ -23750,7 +23750,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "hammock-at-two-rivers",
@@ -24273,7 +24273,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "harmony-at-lake-eloise",
@@ -24654,7 +24654,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "harmony-west",
@@ -25349,7 +25349,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "hawthorne-ranch",
@@ -26302,7 +26302,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "hawthorne-ranch-townhomes",
@@ -26507,7 +26507,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "lennar-ocala-ocala-heath-preserve-heath-preserve-the-enclave",
@@ -26734,7 +26734,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "lennar-orlando-groveland-hidden-ridge-estate-collection",
@@ -27169,7 +27169,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "lennar-jacksonville-st-augustine-green-cove-springs-holstein-crossing-holstein-crossing-50s",
@@ -27740,7 +27740,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "kindred",
@@ -28639,7 +28639,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "lennar-orlando-kissimmee-knightsbridge",
@@ -28938,7 +28938,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "lakes-of-mount-dora",
@@ -29511,7 +29511,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "lecanto-preserve",
@@ -29800,7 +29800,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "lennar-orlando-kissimmee-lennar-at-esplanade-single-family-collection",
@@ -30086,7 +30086,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "lennar-tampa-manatee-new-port-richey-longleaf-the-havens",
@@ -30682,7 +30682,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "marion-oaks-spot-lots",
@@ -30901,7 +30901,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:43:43.780Z"
+      "checkedAt": "2026-12-25T19:30:20.920Z"
     },
     {
       "slug": "lennar-ocala-ocala-marion-oaks",
@@ -31715,7 +31715,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:43:43.780Z"
+      "checkedAt": "2026-12-25T19:30:20.920Z"
     },
     {
       "slug": "lennar-orlando-groveland-meadow-pointe-classic-collection",
@@ -32303,7 +32303,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "lennar-tampa-manatee-san-antonio-mirada-active-adult-active-adult-lagoon-villas",
@@ -32616,7 +32616,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "mockingbird-reserve-at-winding-oaks",
@@ -33176,7 +33176,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:43:43.780Z"
+      "checkedAt": "2026-12-25T19:30:20.920Z"
     },
     {
       "slug": "lennar-tampa-manatee-new-port-richey-new-port-corners-classic-collection",
@@ -34788,7 +34788,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "northridge",
@@ -35018,7 +35018,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "two-rivers",
@@ -35286,7 +35286,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "lennar-jacksonville-st-augustine-jacksonville-oak-hill-village-townhomes",
@@ -35996,7 +35996,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "ocala-crossings-south",
@@ -36380,7 +36380,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:43:43.780Z"
+      "checkedAt": "2026-12-25T19:30:20.920Z"
     },
     {
       "slug": "ocala-preserve",
@@ -37015,7 +37015,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:43:43.780Z"
+      "checkedAt": "2026-12-25T19:30:20.920Z"
     },
     {
       "slug": "orange-bend-ranch",
@@ -37084,7 +37084,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "lennar-tampa-manatee-plant-city-park-east-the-manors",
@@ -37665,7 +37665,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "lennar-orlando-eustis-pine-meadows-estate-key-collection",
@@ -38867,7 +38867,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "preston-cove",
@@ -39500,7 +39500,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "lennar-tampa-manatee-parrish-prosperity-lakes-classic-collection",
@@ -42446,7 +42446,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:43:43.780Z"
+      "checkedAt": "2026-12-25T19:30:20.920Z"
     },
     {
       "slug": "riverside-terrace",
@@ -42704,7 +42704,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "ruskin-preserve",
@@ -42860,7 +42860,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "ruskin-preserve-townhomes",
@@ -43130,7 +43130,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "lennar-jacksonville-st-augustine-jacksonville-saddle-oaks-saddle-oaks-40s",
@@ -44488,7 +44488,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "sanctuary-at-citrus-park",
@@ -44822,7 +44822,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "lennar-orlando-clermont-sanctuary-at-wellness-ridge2-classic-collection",
@@ -45534,7 +45534,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "sandhill",
@@ -46123,7 +46123,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "lennar-tampa-manatee-dade-city-sandhill-the-estates-key",
@@ -49324,7 +49324,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "somerset-bay",
@@ -49589,7 +49589,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "lennar-tampa-manatee-riverview-south-creek-ascent-collection",
@@ -51715,7 +51715,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "sunset-hills",
@@ -51723,7 +51723,7 @@
       "address": "9806 SE 161st Lane Road, Summerfield, FL 34491",
       "availableCount": 6,
       "lowestPrice": 267990,
-      "highestPrice": 347070,
+      "highestPrice": 562060,
       "beds": [
         3,
         4,
@@ -51770,8 +51770,8 @@
           "lot": "124",
           "address": "10161 SE 159th Place",
           "plan": "",
-          "price": 285070,
-          "priceLabel": "$285,070",
+          "price": 562060,
+          "priceLabel": "$562,060",
           "beds": 4,
           "homeSlug": "10161-se-159th-place",
           "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/summerfield/sunset-hills/qmis/10161-se-159th-place",
@@ -52093,7 +52093,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "lennar-ocala-alachua-tara-baywood",
@@ -52267,7 +52267,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "lennar-ocala-alachua-tara-forest-east-tara-forest-east-50s",
@@ -52735,7 +52735,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "tara-vista",
@@ -53015,7 +53015,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "tartan-farms-at-winding-oaks",
@@ -53715,7 +53715,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:43:43.780Z"
+      "checkedAt": "2026-12-25T19:30:20.920Z"
     },
     {
       "slug": "lennar-orlando-saint-cloud-the-glades-at-crossprairie-arbor-alley-collection",
@@ -54599,7 +54599,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:43:43.780Z"
+      "checkedAt": "2026-12-25T19:30:20.920Z"
     },
     {
       "slug": "lennar-ocala-williston-townes-of-williston",
@@ -55091,7 +55091,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "towns-at-waterside",
@@ -55211,7 +55211,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "towns-at-woodsdale",
@@ -55676,7 +55676,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "towns-at-woodsdale-villas",
@@ -55731,7 +55731,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "lennar-ocala-alachua-trailhead-landing-trailhead-landing-50s",
@@ -56263,7 +56263,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "lennar-jacksonville-st-augustine-yulee-tributary-lakeview-at-tributary-50s",
@@ -57036,7 +57036,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "lennar-tampa-manatee-wesley-chapel-twinflowers-the-estates",
@@ -58927,7 +58927,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "lennar-tampa-manatee-zephyrhills-two-rivers-the-estates",
@@ -60056,7 +60056,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "vineland-reserve",
@@ -60226,7 +60226,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "lennar-tampa-manatee-dade-city-vista-walk-majors-collection",
@@ -60871,7 +60871,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "waterleigh",
@@ -61541,7 +61541,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "lennar-orlando-saint-cloud-waterlin-classic-collection",
@@ -62064,7 +62064,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "lennar-orlando-groveland-waterstone-cottage-collection",
@@ -64008,7 +64008,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "lennar-ocala-ocala-whisper-woods",
@@ -64375,7 +64375,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "woodcreek",
@@ -65093,7 +65093,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "woodcreek-townhomes",
@@ -65388,7 +65388,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:49:48.152Z"
+      "checkedAt": "2026-12-25T19:36:57.010Z"
     },
     {
       "slug": "lennar-orlando-dundee-woodland-ranch-estates-majors-collection",
@@ -65620,52 +65620,14 @@
           "priceLabel": "$406,490",
           "beds": 5,
           "homeSlug": "4751-rolling-lake-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/wynnstone/qmis/4751-rolling-lake-lane",
+          "sourceUrl": "",
           "baths": "3",
           "sqft": "2,447",
           "story": "2",
           "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/robie_g.jpg?as=1&w=1280&rev=bcd74b20761e41b79047dd0f519b2b5b&hash=0E0E3AD23EA07CEA64A24AF5EAB6DDC6",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/robie_g_cropped_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=33781448d11740b5830e1e8d01efa603&hash=CF778F5E70D5771E0A505F49CD24144D",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/robie_g.jpg?as=1&w=1280&rev=bcd74b20761e41b79047dd0f519b2b5b&hash=0E0E3AD23EA07CEA64A24AF5EAB6DDC6",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/1_entrance.jpg?as=1&w=1280&rev=84bb9cea22b34646906a86fc5f54cd2d&hash=1B18DB78A0527B32DB80F16B49FCFE0B",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/2_living_room.jpg?as=1&w=1280&rev=67c575d944b64c30a8ee413cfcf48957&hash=22FEEA61971ACA9117E9D43A10413344",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/3_living_room.jpg?as=1&w=1280&rev=bd2e3aa2caa34a8b8d8f674ea3daf6aa&hash=E9111997A1B811DB892C88D498A20D4F",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/4_living_room.jpg?as=1&w=1280&rev=56200dce03c94e9e8df078147bbcf9be&hash=03A8C0C87AB6657696083550E97E76BC",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/5_living_room.jpg?as=1&w=1280&rev=2fd5b16b112348f387fa90da00b4f73f&hash=1CE3C7BF548C1ECDABB29C2B69650EF8",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/6_dining_room.jpg?as=1&w=1280&rev=1689bd0bc8fe4fc59f38a3d1190101f8&hash=9EB8FF72195B3F0413B2051121E138BA",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/7_dining_room.jpg?as=1&w=1280&rev=c500fa152894464894395880896ff7b4&hash=6D85EDC41FA61555064CEF9D29465D0E",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/8_kitchen.jpg?as=1&w=1280&rev=94e1344c949b4c889508bea5243cc7c3&hash=64F410BE38F7BF8A835F8A2E51487EDF",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/9_kitchen.jpg?as=1&w=1280&rev=9a6ca3a885c64e339fe8c74ff428e004&hash=C16AB1530619F977792A02997AAEEF40",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/10_kitchen.jpg?as=1&w=1280&rev=c6f9a852dd18454195ccfd12aa9a8f82&hash=ED9DBD926D60F6A1C967610B283B9A0B",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/11_kitchen.jpg?as=1&w=1280&rev=61aadf8ec63044fc846e3550acf24df1&hash=F2CD95E38825E3971E1822F4289A99B3",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/12_kitchen.jpg?as=1&w=1280&rev=be507cc2791c4fa2a78e08dab2c98461&hash=39152875705916E528DBBA5FC9C70A30",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/13_kitchen.jpg?as=1&w=1280&rev=9d8bffd1bfc64d41b6a01412642030ff&hash=8991F1710C908D6CA8CC76FB227DF2F5",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/14_office.jpg?as=1&w=1280&rev=568eaa21b48442e2963e679f993127e7&hash=9EB75CF80A5095D2455F45978D17C68C",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/15_guest.jpg?as=1&w=1280&rev=088bbcee11b34d6786b127c9a823c6e1&hash=EEFDF49B848778D95D5B9A8EE7114425",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/16_loft.jpg?as=1&w=1280&rev=3d695037ec594acab6ee455095413ec0&hash=D4BA23CF21C5A61CCE626F26F82E471B",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/17_loft.jpg?as=1&w=1280&rev=e4646feb9b264079b385603503f481b1&hash=34CE060D195E7861B80171FD91B7755D",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/18_loft.jpg?as=1&w=1280&rev=1906b3362e1541c9846718eaaa7c8578&hash=C6A0914B641F1AE077A22D2F32DBB046",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/19_primary.jpg?as=1&w=1280&rev=57eb72d909564c4091cdceff98ff5cbd&hash=2FE10BC3A6F4B06869BEC58F30B51442",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/20_primary.jpg?as=1&w=1280&rev=36b49f78129a4de29f2e407fa97a137d&hash=B2519E01490A7AB4FDC975E68E4C1D47",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/21_primary.jpg?as=1&w=1280&rev=c43ac73438a14fa3bd83ed5406cec2e0&hash=4C598752EB580C3FD3F023D26E5F6520",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/22_primary.jpg?as=1&w=1280&rev=06669144a67f49f8b6eaa6b8821620a2&hash=5EF28D3C061A450E335A61D7CEFA0B96",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/23_nursery.jpg?as=1&w=1280&rev=3aa318195a4c4924bdf05a92712f8cf3&hash=A70F5ED83C6CCC89AB9149BDF8F266ED",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/24_nursey.jpg?as=1&w=1280&rev=44dbd0bd163b4b6381576c957a2a965e&hash=004A614E770F5A826823E9F3E542BFB0",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/25_guest_room.jpg?as=1&w=1280&rev=feed2bf032544bdbbaa7ea44f4e07c5e&hash=2D465A52E8632C49EE93B25B34B4D16E",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/26_guest_room.jpg?as=1&w=1280&rev=70116934be5b4011bff388c7ea11e86a&hash=C2A33FCEBFF885737467B3DF0EF8FF52",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/27_guest_room.jpg?as=1&w=1280&rev=af869270207f4ad492c6fb0ab2ee54aa&hash=7A6CE88E3AF65C1AACD54C3EBB26F70C",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/28_kids_room.jpg?as=1&w=1280&rev=9cb46cd60c8d4ce29e6fd52b82cc4f87&hash=5E801320CDA959C0F8C713710ECDFA69",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/29_kids_room.jpg?as=1&w=1280&rev=44f47d022a7045fa9aec33c314d19a59&hash=912C75DB3429143A48AA41253CEA9E6D",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/30_kids_room.jpg?as=1&w=1280&rev=e94a6fa74e454c53ba43f9c6842a7b3c&hash=67C522FD01B572754CC78B0578AD2CC1",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/31_primary_bathroom.jpg?as=1&w=1280&rev=a64f75a5553542f787c946c893775400&hash=139D1F8532E2A8979B02568D057C3A32",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/32_primary_bathroom.jpg?as=1&w=1280&rev=ad91df8d6b5c45f098717f2457b6103e&hash=4430FC7FED0BBB0C73EE7F2CDC9A29DC",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/33_primary_bathroom.jpg?as=1&w=1280&rev=2d5a7f0031f0486dab4aedb0ee256c39&hash=D3BECCFC70AA3AFB9CCCC80E612E1F2E",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/34_primary_bathroom.jpg?as=1&w=1280&rev=19445f011a7044d6bdf166625fe079c9&hash=299433C3221C0A9F5BF276C0C4993ACA",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/35_primary_bathroom.jpg?as=1&w=1280&rev=d4aad5ab2c6e45efa92f841b56d34994&hash=D657F93F5E9CEB186589D7C278D41855",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/36_laundry.jpg?as=1&w=1280&rev=985392f6512c4eb2a803b6f06d098a17&hash=909454C141E64C3B2B2035C39C7480B3",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/_0003_robie_ele_g_cs_c1_with_stone.jpg?as=1&w=1280&rev=c67a5bc081794ca89551c504fea7e81b&hash=D766B2FFD677CEA55287EE187FCA12C5",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/robie_gh_optliving_unbranded.jpg?as=1&w=1280&rev=617c4eb231464a4e88ad3719c268239a&hash=BC5DB9C5DABA122B57C82F25BF0F7EBD"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/robie_g_cropped_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=33781448d11740b5830e1e8d01efa603&hash=CF778F5E70D5771E0A505F49CD24144D"
           ]
         },
         {
@@ -66040,7 +66002,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     },
     {
       "slug": "wynwood",
@@ -66365,7 +66327,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-24T19:47:39.673Z"
+      "checkedAt": "2026-12-25T19:34:39.265Z"
     }
   ]
 }
