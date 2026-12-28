@@ -10,7 +10,7 @@ const sitemapUrl = 'https://www.lennar.com/api/images/sitemapfe.xml';
 let previous;
 try { previous = JSON.parse(await readFile(output, 'utf8')); } catch { previous = {communities: []}; }
 async function fetchText(url) {
-  const {stdout} = await exec('curl', ['--fail', '--silent', '--show-error', '--location', '--max-time','40','--retry','2',url], {maxBuffer: 16*1024*1024});
+  const {stdout} = await exec('curl', ['--fail', '--silent', '--show-error', '--location', '--max-time','40','--retry','4','--retry-delay','8','--retry-all-errors',url], {maxBuffer: 16*1024*1024});
   return stdout;
 }
 async function fetchPage(url) {
