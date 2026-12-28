@@ -7,8 +7,9 @@ JSON: `map-inventory.json` — the live map reads this URL.
 ## Lennar — added 2026-10-26
 
 `scripts/new-homes/sync-lennar.mjs` reads public Lennar page data in Orlando,
-Tampa/Manatee, Ocala and Jacksonville/St. Augustine. It discovers active communities
-from each market page and reads their plans and advertised homes. Collections remain
+Tampa/Manatee, Ocala and Jacksonville/St. Augustine. It discovers community listing
+pages from Lennar's public sitemap (market pages no longer embed ACTIVE community
+URLs) and reads their plans and advertised homes. Collections remain
 separate, builder-prefixed communities so their lot numbers and maps cannot collide
 with Horton. Published home coordinates are used directly; no community centroid is
 substituted for a missing home location and no plat is fabricated.
