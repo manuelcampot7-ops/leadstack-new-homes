@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-29T21:00:27.006Z",
+  "updatedAt": "2026-12-30T23:50:19.264Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-29T21:00:27.006Z",
-  "photoCount": 90,
+  "publicUpdatedAt": "2026-12-30T23:50:19.264Z",
+  "photoCount": 89,
   "communities": [
     {
       "slug": "autumn-glen",
@@ -1524,7 +1524,7 @@
       "slug": "ocala-crossings-south",
       "name": "Ocala Crossings South",
       "address": "8717 SW 46th Terrace, Ocala, FL 34476",
-      "availableCount": 5,
+      "availableCount": 4,
       "lowestPrice": 305990,
       "highestPrice": 345070,
       "beds": [
@@ -1532,24 +1532,6 @@
         5
       ],
       "lots": [
-        {
-          "lot": "8",
-          "address": "4580 SW 89Th Lane",
-          "plan": "",
-          "price": 308990,
-          "priceLabel": "$308,990",
-          "beds": 4,
-          "homeSlug": "4580-sw-89th-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-crossings-south/qmis/4580-sw-89th-lane",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/974410000-ocala-crossings-50-exp/4ebb/0236-4580-sw-89th-lane/cali-d-siding-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=002df88dcbc546f8ba58d3eb979a768e&hash=85DAF4BC48230F39B3275E52E5FC881F",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/974410000-ocala-crossings-50-exp/4ebb/0236-4580-sw-89th-lane/cali-d-siding-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=002df88dcbc546f8ba58d3eb979a768e&hash=85DAF4BC48230F39B3275E52E5FC881F"
-          ]
-        },
         {
           "lot": "6",
           "address": "4596 SW 89Th Lane",

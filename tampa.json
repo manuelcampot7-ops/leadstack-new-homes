@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-29T21:06:45.866Z",
+  "updatedAt": "2026-12-30T23:56:28.597Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-29T21:06:45.866Z",
-  "photoCount": 233,
+  "publicUpdatedAt": "2026-12-30T23:56:28.597Z",
+  "photoCount": 232,
   "communities": [
     {
       "slug": "abbott-park-aa",
@@ -3646,10 +3646,11 @@
       "slug": "holloway-landing",
       "name": "Holloway Landing",
       "address": "1151 Wild Clover Way, Plant City, FL 33566",
-      "availableCount": 3,
+      "availableCount": 4,
       "lowestPrice": 310000,
       "highestPrice": 350000,
       "beds": [
+        3,
         4
       ],
       "lots": [
@@ -3669,6 +3670,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39388-holloway-landing/393880000-holloway-landing-60s-exp/e407/0036-1117-arrowhead-vine-ct/freepoart_b_no_stone_8_0_no_cl.jpg?iar=1&sc=1&thn=1&w=425&rev=17daf55d5f5d4c48b3b0606bed71def2&hash=2A39790155C02E2F538683621ED44514",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39388-holloway-landing/393880000-holloway-landing-60s-exp/e407/0036-1117-arrowhead-vine-ct/freepoart_b_no_stone_8_0_no_cl.jpg?iar=1&sc=1&thn=1&w=425&rev=17daf55d5f5d4c48b3b0606bed71def2&hash=2A39790155C02E2F538683621ED44514"
+          ]
+        },
+        {
+          "lot": "42",
+          "address": "1153 Wild Clover Way",
+          "plan": "",
+          "price": 339262,
+          "priceLabel": "$339,262",
+          "beds": 3,
+          "homeSlug": "1153-wild-clover-way",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/holloway-landing/qmis/1153-wild-clover-way",
+          "baths": "2",
+          "sqft": "1,328",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39388-holloway-landing/393880000-holloway-landing-60s-exp/e406/0042-1153-wild-clover-way/archer_ele_b_cs_6_without_stone_8-0.jpg?iar=1&sc=1&thn=1&w=425&rev=88d4cb27da464e49b81173a3521ea165&hash=32557374962AEBF6AD724B9CE9054CCE",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39388-holloway-landing/393880000-holloway-landing-60s-exp/e406/0042-1153-wild-clover-way/archer_ele_b_cs_6_without_stone_8-0.jpg?iar=1&sc=1&thn=1&w=425&rev=88d4cb27da464e49b81173a3521ea165&hash=32557374962AEBF6AD724B9CE9054CCE"
           ]
         },
         {
@@ -4668,49 +4687,13 @@
       "slug": "ruskin-preserve-townhomes",
       "name": "Ruskin Preserve Townhomes",
       "address": "421 Warm Heron Pl, Ruskin, FL 33570",
-      "availableCount": 9,
-      "lowestPrice": 245000,
+      "availableCount": 7,
+      "lowestPrice": 263990,
       "highestPrice": 276990,
       "beds": [
         3
       ],
       "lots": [
-        {
-          "lot": "130",
-          "address": "1039 Spotted Egret Loop",
-          "plan": "",
-          "price": 245000,
-          "priceLabel": "$245,000",
-          "beds": 3,
-          "homeSlug": "1039-spotted-egret-loop",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/ruskin/ruskin-preserve-townhomes/qmis/1039-spotted-egret-loop",
-          "baths": "2.5",
-          "sqft": "1,464",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39459-ruskin-preserve/394590000-ruskin-preserve-south-th/t20b/0086-1039-spotted-egret-loop/pearson_ele_d_all_2_car_wide_driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=f146cf492566445a8c1d1628df35c7a6&hash=531A45AB513A05F1BB0ADCE1BE4E3647",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39459-ruskin-preserve/394590000-ruskin-preserve-south-th/t20b/0086-1039-spotted-egret-loop/pearson_ele_d_all_2_car_wide_driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=f146cf492566445a8c1d1628df35c7a6&hash=531A45AB513A05F1BB0ADCE1BE4E3647"
-          ]
-        },
-        {
-          "lot": "131",
-          "address": "1041 Spotted Egret Loop",
-          "plan": "",
-          "price": 247010,
-          "priceLabel": "$247,010",
-          "beds": 3,
-          "homeSlug": "1041-spotted-egret-loop",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/ruskin/ruskin-preserve-townhomes/qmis/1041-spotted-egret-loop",
-          "baths": "2.5",
-          "sqft": "1,464",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39459-ruskin-preserve/394590000-ruskin-preserve-south-th/t20b/0087-1041-spotted-egret-loop/pearson_ele_d_all_2_car_wide_driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=1bb7f62daf5c49a9a99c37e1cdfc1eeb&hash=AB8886D0753A4FCF674B2AFD5E057667",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39459-ruskin-preserve/394590000-ruskin-preserve-south-th/t20b/0087-1041-spotted-egret-loop/pearson_ele_d_all_2_car_wide_driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=1bb7f62daf5c49a9a99c37e1cdfc1eeb&hash=AB8886D0753A4FCF674B2AFD5E057667"
-          ]
-        },
         {
           "lot": "134",
           "address": "1047 Spotted Egret Loop",
