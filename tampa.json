@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-30T23:56:28.597Z",
+  "updatedAt": "2026-12-31T20:51:17.037Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-30T23:56:28.597Z",
-  "photoCount": 232,
+  "publicUpdatedAt": "2026-12-31T20:51:17.037Z",
+  "photoCount": 231,
   "communities": [
     {
       "slug": "abbott-park-aa",
@@ -191,8 +191,8 @@
       "slug": "angeline",
       "name": "Angeline",
       "address": "17430 Pleasantview Blvd, Land O Lakes, FL 34638",
-      "availableCount": 4,
-      "lowestPrice": 290000,
+      "availableCount": 3,
+      "lowestPrice": 310000,
       "highestPrice": 400000,
       "beds": [
         3,
@@ -251,24 +251,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0132-9849-brave-buck-avenue/fl_tampanorth_drhorton_allexii_d_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=d21c7929c1bd47ec92cf4f6bb7a1fe63&hash=8843EE087C4BCBE45E70C6E30EAAF986",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0132-9849-brave-buck-avenue/fl_tampanorth_drhorton_allexii_d_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=d21c7929c1bd47ec92cf4f6bb7a1fe63&hash=8843EE087C4BCBE45E70C6E30EAAF986"
-          ]
-        },
-        {
-          "lot": "758",
-          "address": "9854 Brave Buck Ave",
-          "plan": "",
-          "price": 290000,
-          "priceLabel": "$290,000",
-          "beds": 3,
-          "homeSlug": "9854-brave-buck-avenue",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/land-o-lakes/angeline/qmis/9854-brave-buck-avenue",
-          "baths": "2",
-          "sqft": "1,560",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/allex_ii_c_angeline_stone_garage_hardware.jpg?iar=1&sc=1&thn=1&w=425&rev=7b4d8df0231342188e226b3af6651e00&hash=CED18E9065135D54877480A2D4FE6BA4",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/allex_ii_c_angeline_stone_garage_hardware.jpg?iar=1&sc=1&thn=1&w=425&rev=7b4d8df0231342188e226b3af6651e00&hash=CED18E9065135D54877480A2D4FE6BA4"
           ]
         }
       ],
@@ -4660,7 +4642,13 @@
         {
           "slug": "e303",
           "name": "Elston II",
+          "startingLabel": "Starting in the $400s",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/ruskin/ruskin-preserve/floor-plans/e303",
+          "beds": 4,
+          "baths": "2.5",
+          "sqft": "2,305",
+          "story": "2",
+          "garage": "2",
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39419-ruskin-preserve/394190000-ruskin-preserve-40s-exp/e303/fl_tampanorth_drhorton_elstonii_g_nocl.jpg?as=1&w=425&rev=bc5093a1d63046edb5f9d4a00c7c3408&hash=0AFDBA9ABAEC97313A2757AF70040A3F",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39419-ruskin-preserve/394190000-ruskin-preserve-40s-exp/e303/fl_tampanorth_drhorton_elstonii_g_nocl.jpg?as=1&w=425&rev=bc5093a1d63046edb5f9d4a00c7c3408&hash=0AFDBA9ABAEC97313A2757AF70040A3F"

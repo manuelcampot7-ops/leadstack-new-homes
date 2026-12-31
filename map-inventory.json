@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:56:29.732Z",
+  "updatedAt": "2026-12-31T20:51:17.490Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
@@ -8,40 +8,40 @@
     "drhorton": [
       {
         "source": "drhorton-public",
-        "checkedAt": "2026-12-30T23:54:20.104Z"
+        "checkedAt": "2026-12-31T20:49:00.306Z"
       },
       {
         "source": "drhorton-public",
-        "checkedAt": "2026-12-30T23:56:28.597Z"
+        "checkedAt": "2026-12-31T20:51:17.037Z"
       },
       {
         "source": "drhorton-public",
-        "checkedAt": "2026-12-30T23:50:19.264Z"
+        "checkedAt": "2026-12-31T20:44:48.970Z"
       }
     ],
     "lennar": {
       "source": "lennar-public",
       "markets": {
         "orlando": {
-          "checkedAt": "2026-12-30T23:56:28.667Z",
+          "checkedAt": "2026-12-31T20:51:17.105Z",
           "status": "failed-retained",
           "error": "No active community URLs",
           "retainedCommunities": 51
         },
         "tampa": {
-          "checkedAt": "2026-12-30T23:56:28.667Z",
+          "checkedAt": "2026-12-31T20:51:17.105Z",
           "status": "failed-retained",
           "error": "No active community URLs",
           "retainedCommunities": 86
         },
         "ocala": {
-          "checkedAt": "2026-12-30T23:56:28.667Z",
+          "checkedAt": "2026-12-31T20:51:17.105Z",
           "status": "failed-retained",
           "error": "No active community URLs",
           "retainedCommunities": 21
         },
         "jacksonville": {
-          "checkedAt": "2026-12-30T23:56:28.667Z",
+          "checkedAt": "2026-12-31T20:51:17.105Z",
           "status": "failed-retained",
           "error": "No active community URLs",
           "retainedCommunities": 27
@@ -307,7 +307,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "lennar-tampa-manatee-dade-city-acacia-fields-classic-collection",
@@ -991,8 +991,8 @@
       "slug": "angeline",
       "name": "Angeline",
       "address": "17430 Pleasantview Blvd, Land O Lakes, FL 34638",
-      "availableCount": 4,
-      "lowestPrice": 290000,
+      "availableCount": 3,
+      "lowestPrice": 310000,
       "highestPrice": 400000,
       "beds": [
         3,
@@ -1051,55 +1051,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0132-9849-brave-buck-avenue/fl_tampanorth_drhorton_allexii_d_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=d21c7929c1bd47ec92cf4f6bb7a1fe63&hash=8843EE087C4BCBE45E70C6E30EAAF986",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0132-9849-brave-buck-avenue/fl_tampanorth_drhorton_allexii_d_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=d21c7929c1bd47ec92cf4f6bb7a1fe63&hash=8843EE087C4BCBE45E70C6E30EAAF986"
-          ]
-        },
-        {
-          "lot": "758",
-          "address": "9854 Brave Buck Ave",
-          "plan": "",
-          "price": 290000,
-          "priceLabel": "$290,000",
-          "beds": 3,
-          "homeSlug": "9854-brave-buck-avenue",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/land-o-lakes/angeline/qmis/9854-brave-buck-avenue",
-          "baths": "2",
-          "sqft": "1,560",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/allex_ii_c_angeline_stone_garage_hardware.jpg?as=1&w=1280&rev=7b4d8df0231342188e226b3af6651e00&hash=2C164E83B0DFD9A0425A47F2293D50A3",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/allex_ii_c_angeline_stone_garage_hardware.jpg?as=1&w=1280&rev=7b4d8df0231342188e226b3af6651e00&hash=2C164E83B0DFD9A0425A47F2293D50A3",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/7-custom-warm_heron_pl-s0603-007.jpg?as=1&w=1280&rev=ee38d010e10d404dbf1a0fb6fb8fcbbf&hash=7983BECFF4249FDF716F2869DD23E3D8",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/8-custom-warm_heron_pl-s0603-008.jpg?as=1&w=1280&rev=af513fd7f49c4d1b951e84ea6e5e0a3b&hash=8331B329EECA93E0C800401D5E609194",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/9-custom-warm_heron_pl-s0603-009.jpg?as=1&w=1280&rev=c3492bc40ee243d7b100289a8bc9446c&hash=C4653BD67043CCC9E6DCB6873509C591",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/10-custom-warm_heron_pl-s0603-010.jpg?as=1&w=1280&rev=bc84edeb90ec40fa82710fb6d7fa4297&hash=339EF26D6EC35B2E2D6AF0AD5340EE1F",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/11-custom-warm_heron_pl-s0603-011.jpg?as=1&w=1280&rev=560863d8f4ed494e810ef7a4bb8874a9&hash=5471A1E5D7298D7CFC7B7B1F7340F34F",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/12-custom-warm_heron_pl-s0603-012.jpg?as=1&w=1280&rev=9ad83da7a79a442aaae3dffbd1d84cf9&hash=F1B6C23EECAC42D22D7488717D73589C",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/13-custom-warm_heron_pl-s0603-013.jpg?as=1&w=1280&rev=15808a3a3975431dada9819db4bde633&hash=1D551DB40BF958C15AF641E50C4C50D7",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/14-custom-warm_heron_pl-s0603-014.jpg?as=1&w=1280&rev=1c074c44f5b3412c9aca5a02d4cceb5b&hash=51871000500DF2D1A61F26A0CC571E0D",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/15-custom-warm_heron_pl-s0603-015.jpg?as=1&w=1280&rev=b5973c56c4cc408c97cf484a028e6c9f&hash=B5EA0293CC3BD2ED2BDFCE32D0F9BA17",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/16-custom-warm_heron_pl-s0603-016.jpg?as=1&w=1280&rev=fb95bbf2ab0349c3b065993add7b5284&hash=8F7F62132541E057DEDD28082C8BEDD7",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/17-custom-warm_heron_pl-s0603-017.jpg?as=1&w=1280&rev=24ca3fc4af3e497c8aa983a939091282&hash=BC1ADE22D674ED875562C821351A4A44",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/18-custom-warm_heron_pl-s0603-018.jpg?as=1&w=1280&rev=e8ee7d51999541eb82a66fc9d507ec7e&hash=EED7642923C0810033DEC49C6FD6750D",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/19-custom-warm_heron_pl-s0603-019.jpg?as=1&w=1280&rev=c9e986953958490ea5d699e6854fac11&hash=3B036E1495817C558F6BD8245369B895",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/20-custom-warm_heron_pl-s0603-020.jpg?as=1&w=1280&rev=955506e90eed42dcbe66a96e533e0b7e&hash=BBE5035DA2AC64F2AD6B87AE27B2E6F7",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/21-custom-warm_heron_pl-s0603-021.jpg?as=1&w=1280&rev=f6bba3ac15d1406d98970ad949300009&hash=23C61426E4B2A6D48A87A1FB9FEAE213",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/22-custom-warm_heron_pl-s0603-022.jpg?as=1&w=1280&rev=d756e9ac934f420eba5e5f7f55541d29&hash=19B2168879A0DF3E1470285975502B94",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/23-custom-warm_heron_pl-s0603-023.jpg?as=1&w=1280&rev=ea26ca3f034f4745ae95551adb6c4f17&hash=7BC2DFD6FAA4AA78AFE265C18A57F8D6",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/24-custom-warm_heron_pl-s0603-024.jpg?as=1&w=1280&rev=e0c7bc6e06184863939e0c9b3bbe4cb6&hash=0C7C4F484331DABFE30749AF7770677F",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/25-custom-warm_heron_pl-s0603-025.jpg?as=1&w=1280&rev=4e1ecce28fe44355a6c593bf0f390ded&hash=42251C5C683FDFF299657BE9CDA63E4B",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/26-custom-warm_heron_pl-s0603-026.jpg?as=1&w=1280&rev=5d50e01949534d998e94bf41045175b3&hash=9F087B1FF53DB5E4C2DF1E1B21C32DFE",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/27-custom-warm_heron_pl-s0603-027.jpg?as=1&w=1280&rev=dcee8e19414e404c890fd8eaf26bcfc2&hash=2BBBFDB7674944DA5570563D0554F7E4",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/28-custom-warm_heron_pl-s0603-028.jpg?as=1&w=1280&rev=6a0e5b6329fb4ef4a97ec98781c0a86c&hash=EC81C61A19A03E5446CB2EAA97E450C1",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/29-custom-warm_heron_pl-s0603-029.jpg?as=1&w=1280&rev=5594221061d448faa80abb5aeb299a51&hash=60B30C9CE3D35128E9F9A554DC28C2A1",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/30-custom-warm_heron_pl-s0603-030.jpg?as=1&w=1280&rev=9194ca7fb70a480e8b61487572527762&hash=331E71EEE58B76EDF823368A9AD94938",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/31-custom-warm_heron_pl-s0603-031.jpg?as=1&w=1280&rev=72141f2da03749388b457b1fc17ab48b&hash=7A6E6C5B3949755892CE9463641868DB",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/32-custom-warm_heron_pl-s0603-032.jpg?as=1&w=1280&rev=3cea5609ed6d4f8eb3dc28b3f8297642&hash=D15FE105C68954467828C964ABD82D93",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/33-custom-warm_heron_pl-s0603-033.jpg?as=1&w=1280&rev=adb0883739d64aa2a3b3bb6bb5dc7513&hash=3574DF271972E5CA20EDB143E7100E35",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/34-custom-warm_heron_pl-s0603-034.jpg?as=1&w=1280&rev=9d57b0cad3b443aaa044672e246551af&hash=FFA1131EAAE09F44A85524FD3CD90017",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/35-custom-warm_heron_pl-s0603-035.jpg?as=1&w=1280&rev=dc63afc22b6c4195bfa90a848ea5361f&hash=8D366EB64644B293C8C579ECC57BE99D",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/0067-9854-brave-buck-avenue/36-custom-warm_heron_pl-s0603-036.jpg?as=1&w=1280&rev=a4fc8448c8c249fab8178393b7ac1918&hash=690917E5689F6D22176D8551617EFFFA",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/393810000-angeline-40s-exp/e302/fl_tampanorth_dr-horton_allex-ii-blacklines.jpg?as=1&w=1280&rev=503d62a0118446dab6cd4631bfd59d01&hash=6FF8A665DCB9AC17D962569676DD47E1"
           ]
         }
       ],
@@ -1393,7 +1344,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "lennar-tampa-manatee-land-o-lakes-angeline-the-estates",
@@ -3334,7 +3285,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "annabelle-estates",
@@ -3545,7 +3496,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "annabelle-estates-townhomes",
@@ -3665,7 +3616,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "two-rivers---archer",
@@ -4368,7 +4319,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "atria-at-ridgewood-lakes",
@@ -4504,7 +4455,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "autumn-glen",
@@ -4771,7 +4722,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:50:19.264Z"
+      "checkedAt": "2026-12-31T20:44:48.970Z"
     },
     {
       "slug": "avalon-park-tavares-50",
@@ -4940,7 +4891,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "avalon-woods",
@@ -5610,7 +5561,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "lennar-jacksonville-st-augustine-jacksonville-avalon-woods",
@@ -6382,7 +6333,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "lennar-tampa-manatee-wimauma-balm-grove-the-estates-east",
@@ -7588,7 +7539,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "boulevard-oaks",
@@ -7620,9 +7571,7 @@
             "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/78221-boulevard-oaks/782210000-boulevard-oaks/e406/5012-211-skyfield-court/archer_ii_a_boulevard_oaks_only.jpg?as=1&w=1280&rev=20517445a1ec419a86385c60a446796c&hash=284ECF7B43CC576DC37238B4F8480A7B",
             "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/78221-boulevard-oaks/782210000-boulevard-oaks/e406/_0001_archer_ii_-_modern_ele_a_cs1_revised.jpg?as=1&w=1280&rev=0d5db61bcfd142c7bfe877b6a013ce2d&hash=96DE3971014B55361C37D25CE20B9BF1",
             "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/78221-boulevard-oaks/782210000-boulevard-oaks/e406/archer_ii_floorplan.jpg?as=1&w=1280&rev=2c1c08cf317443f6b2aa735862147749&hash=8BEA3CDA308B38E19189C65F8C333D3B"
-          ],
-          "incentive": 13590,
-          "incentiveLabel": "(13,590)"
+          ]
         },
         {
           "lot": "121",
@@ -7844,7 +7793,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "bradbury-creek",
@@ -8222,7 +8171,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "brentwood-townhomes",
@@ -8235,26 +8184,6 @@
         3
       ],
       "lots": [
-        {
-          "lot": "34",
-          "address": "2638 Olympic Court",
-          "plan": "",
-          "price": 291465,
-          "priceLabel": "$291,465",
-          "beds": 3,
-          "homeSlug": "2638-olympic-court",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/brentwood-townhomes/qmis/2638-olympic-court",
-          "baths": "2.5",
-          "sqft": "1,673",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38919-brentwood/389190000-brentwood-th/1673/0354-2638-olympic-court/exterior_4.jpg?iar=1&sc=1&thn=1&w=425&rev=e6b1bd80e2154338bc587e64cc8a523e&hash=79F35001EDEB83429878D428F0DC76B7",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38919-brentwood/389190000-brentwood-th/1673/0354-2638-olympic-court/exterior_4.jpg?iar=1&sc=1&thn=1&w=425&rev=e6b1bd80e2154338bc587e64cc8a523e&hash=79F35001EDEB83429878D428F0DC76B7"
-          ],
-          "incentive": 6025,
-          "incentiveLabel": "(6,025)"
-        },
         {
           "lot": "32",
           "address": "1821 Wooden Street",
@@ -8343,6 +8272,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38919-brentwood/389190000-brentwood-th/1758/0275-1849-wooden-street/vale_exterior.jpg?iar=1&sc=1&thn=1&w=425&rev=05f2e8be524141c38cec20c11d8a4e03&hash=5BDFBA4AADA4B291475A463E22B790A2",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38919-brentwood/389190000-brentwood-th/1758/0275-1849-wooden-street/vale_exterior.jpg?iar=1&sc=1&thn=1&w=425&rev=05f2e8be524141c38cec20c11d8a4e03&hash=5BDFBA4AADA4B291475A463E22B790A2"
+          ]
+        },
+        {
+          "lot": "34",
+          "address": "2638 Olympic Court",
+          "plan": "",
+          "price": 291465,
+          "priceLabel": "$291,465",
+          "beds": 3,
+          "homeSlug": "2638-olympic-court",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/brentwood-townhomes/qmis/2638-olympic-court",
+          "baths": "2.5",
+          "sqft": "1,673",
+          "story": "2",
+          "garage": "1",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38919-brentwood/389190000-brentwood-th/1673/0354-2638-olympic-court/exterior_4.jpg?iar=1&sc=1&thn=1&w=425&rev=e6b1bd80e2154338bc587e64cc8a523e&hash=79F35001EDEB83429878D428F0DC76B7",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38919-brentwood/389190000-brentwood-th/1673/0354-2638-olympic-court/exterior_4.jpg?iar=1&sc=1&thn=1&w=425&rev=e6b1bd80e2154338bc587e64cc8a523e&hash=79F35001EDEB83429878D428F0DC76B7"
           ]
         }
       ],
@@ -8433,7 +8380,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "lennar-orlando-davenport-brentwood2-ascent-collection",
@@ -9092,7 +9039,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "lennar-orlando-saint-cloud-bridgewalk-estate-collection2",
@@ -9801,7 +9748,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "brookside",
@@ -10256,7 +10203,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "buchanan-trails",
@@ -10652,7 +10599,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "buena-lago",
@@ -11280,39 +11227,20 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "cascades",
       "name": "Cascades",
       "address": "1301 Cascades Avenue, Davenport, FL 33837",
-      "availableCount": 3,
+      "availableCount": 4,
       "lowestPrice": 390470,
       "highestPrice": 435990,
       "beds": [
+        4,
         5
       ],
       "lots": [
-        {
-          "lot": "6",
-          "address": "4214 Bixby Bridge Place",
-          "plan": "",
-          "price": 392460,
-          "priceLabel": "$392,460",
-          "beds": 5,
-          "homeSlug": "4214-bixby-bridge-place",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/cascades/qmis/4214-bixby-bridge-place",
-          "baths": "3",
-          "sqft": "2,447",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38932-cascades-sf/389180000-cascades-sf-40s/3efb/0260-4214-bixby-bridge-place/cropped_0000_robie_h_.jpg?iar=1&sc=1&thn=1&w=425&rev=748d0afc70564f4c84f285ec85a7ffe4&hash=ED1C4D35F1A55294BFA715E8C362D137",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38932-cascades-sf/389180000-cascades-sf-40s/3efb/0260-4214-bixby-bridge-place/cropped_0000_robie_h_.jpg?iar=1&sc=1&thn=1&w=425&rev=748d0afc70564f4c84f285ec85a7ffe4&hash=ED1C4D35F1A55294BFA715E8C362D137"
-          ],
-          "incentive": 11530,
-          "incentiveLabel": "(11,530)"
-        },
         {
           "lot": "4",
           "address": "3994 Limeklin Falls Loop",
@@ -11329,6 +11257,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38932-cascades-sf/389320000-cascades-sf-50s/4ehb/0149-3994-limeklin-falls-loop/hayden_h_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=5f7137e7b3864516a859b0641856e802&hash=6954F8BEE6C5FC397EB3FEB07F33C07E",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38932-cascades-sf/389320000-cascades-sf-50s/4ehb/0149-3994-limeklin-falls-loop/hayden_h_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=5f7137e7b3864516a859b0641856e802&hash=6954F8BEE6C5FC397EB3FEB07F33C07E"
+          ]
+        },
+        {
+          "lot": "6",
+          "address": "4214 Bixby Bridge Place",
+          "plan": "",
+          "price": 392460,
+          "priceLabel": "$392,460",
+          "beds": 5,
+          "homeSlug": "4214-bixby-bridge-place",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/cascades/qmis/4214-bixby-bridge-place",
+          "baths": "3",
+          "sqft": "2,447",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38932-cascades-sf/389180000-cascades-sf-40s/3efb/0260-4214-bixby-bridge-place/cropped_0000_robie_h_.jpg?iar=1&sc=1&thn=1&w=425&rev=748d0afc70564f4c84f285ec85a7ffe4&hash=ED1C4D35F1A55294BFA715E8C362D137",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38932-cascades-sf/389180000-cascades-sf-40s/3efb/0260-4214-bixby-bridge-place/cropped_0000_robie_h_.jpg?iar=1&sc=1&thn=1&w=425&rev=748d0afc70564f4c84f285ec85a7ffe4&hash=ED1C4D35F1A55294BFA715E8C362D137"
           ]
         },
         {
@@ -11385,6 +11331,24 @@
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38932-cascades-sf/389180000-cascades-sf-40s/3efb/0259-4218-bixby-bridge-place/36_laundry.jpg?as=1&w=1280&rev=a65218cd69c2448fb753e62570d9ebcb&hash=7FB6DFC8DAC1D87D97D5AB643E767DCF",
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38932-cascades-sf/389180000-cascades-sf-40s/3efb/robie_nwg_g.jpg?as=1&w=1280&rev=80f87c98e8104f07b7102753dd00e4e1&hash=FA25EF0C049C9477298DB13045143F8C",
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38932-cascades-sf/389180000-cascades-sf-40s/3efb/robie_gh_optliving_unbranded.jpg?as=1&w=1280&rev=b1c964607dea4ca49cbfb789672869d0&hash=071EB009E32DFD1628C7F000727CF500"
+          ]
+        },
+        {
+          "lot": "15",
+          "address": "4221 Bixby Bridge Place",
+          "plan": "",
+          "price": 391990,
+          "priceLabel": "$391,990",
+          "beds": 4,
+          "homeSlug": "4221-bixby-bridge-place",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/cascades/qmis/4221-bixby-bridge-place",
+          "baths": "2.5",
+          "sqft": "2,305",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38932-cascades-sf/389180000-cascades-sf-40s/e303/0251-4221-bixby-bridge-place/elston_h_cropped_mls.jpg?iar=1&sc=1&thn=1&w=425&rev=fe621e016b2a4e11bcdbb2ad899256f2&hash=8A7172EAA47DF6CAE1C1424D14466207",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38932-cascades-sf/389180000-cascades-sf-40s/e303/0251-4221-bixby-bridge-place/elston_h_cropped_mls.jpg?iar=1&sc=1&thn=1&w=425&rev=fe621e016b2a4e11bcdbb2ad899256f2&hash=8A7172EAA47DF6CAE1C1424D14466207"
           ]
         }
       ],
@@ -11796,7 +11760,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "citrus-springs",
@@ -12014,7 +11978,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:50:19.264Z"
+      "checkedAt": "2026-12-31T20:44:48.970Z"
     },
     {
       "slug": "citrus-ridge",
@@ -12123,7 +12087,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "lennar-ocala-dunnellon-citrus-springs",
@@ -12732,6 +12696,21 @@
           ]
         },
         {
+          "slug": "4ebb",
+          "name": "Cali",
+          "startingLabel": "Starting in the $462s",
+          "sourceUrl": "https://www.drhorton.com/florida/seminole-county/sanford/concorde/floor-plans/4ebb",
+          "beds": 4,
+          "baths": "2",
+          "sqft": "1,828",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/38433-concorde-45s/384340000-concorde-55s/4ebb/1-1-caliexterior-elevationc.jpg?as=1&w=425&rev=12a9ae652c2a4d82a05b90833429f07c&hash=9F023348749C04E82D5E66C5BF4E3485",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/38433-concorde-45s/384340000-concorde-55s/4ebb/1-1-caliexterior-elevationc.jpg?as=1&w=425&rev=12a9ae652c2a4d82a05b90833429f07c&hash=9F023348749C04E82D5E66C5BF4E3485"
+          ]
+        },
+        {
           "slug": "4egb",
           "name": "Galen",
           "startingLabel": "Starting in the $483s",
@@ -12867,7 +12846,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "lennar-tampa-manatee-land-o-lakes-connerton-the-estates",
@@ -14449,7 +14428,7 @@
       "name": "Crossroads at Kelly Park",
       "address": "5270 Marshelder Street, Apopka, FL 32712",
       "availableCount": 10,
-      "lowestPrice": 394997,
+      "lowestPrice": 412885,
       "highestPrice": 512990,
       "beds": [
         4,
@@ -14547,21 +14526,21 @@
           ]
         },
         {
-          "lot": "228",
-          "address": "5198 Blanket Flower Street",
+          "lot": "230",
+          "address": "5210 Blanket Flower Street",
           "plan": "",
-          "price": 394997,
-          "priceLabel": "$394,997",
+          "price": 412885,
+          "priceLabel": "$412,885",
           "beds": 4,
-          "homeSlug": "5198-blanket-flower-street",
-          "sourceUrl": "https://www.drhorton.com/florida/orange-county/apopka/crossroads-at-kelly-park/qmis/5198-blanket-flower-street",
+          "homeSlug": "5210-blanket-flower-street",
+          "sourceUrl": "https://www.drhorton.com/florida/orange-county/apopka/crossroads-at-kelly-park/qmis/5210-blanket-flower-street",
           "baths": "2",
           "sqft": "1,720",
           "story": "1",
           "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38468-crossroads-at-kelly-park/384690000-crossroads-at-kelly-park-42s/3rbb/0048-5198-blanket-flower-street/1_1_baldwinexterior_elevationa.jpg?iar=1&sc=1&thn=1&w=425&rev=ad6a811ee8e54d4280c2263d3e1aa215&hash=5B08C64643345C30D44840AADB4189DD",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38468-crossroads-at-kelly-park/384690000-crossroads-at-kelly-park-42s/3rbb/0050-5210-blanket-flower-street/1_1_baldwinexterior_elevationcstone.jpg?iar=1&sc=1&thn=1&w=425&rev=1b656f970d874d3896f56f3274417fbe&hash=3B0382ED2FA3CBA4693C1E9232D8C5FE",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38468-crossroads-at-kelly-park/384690000-crossroads-at-kelly-park-42s/3rbb/0048-5198-blanket-flower-street/1_1_baldwinexterior_elevationa.jpg?iar=1&sc=1&thn=1&w=425&rev=ad6a811ee8e54d4280c2263d3e1aa215&hash=5B08C64643345C30D44840AADB4189DD"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38468-crossroads-at-kelly-park/384690000-crossroads-at-kelly-park-42s/3rbb/0050-5210-blanket-flower-street/1_1_baldwinexterior_elevationcstone.jpg?iar=1&sc=1&thn=1&w=425&rev=1b656f970d874d3896f56f3274417fbe&hash=3B0382ED2FA3CBA4693C1E9232D8C5FE"
           ]
         },
         {
@@ -14871,7 +14850,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "crosswinds",
@@ -15410,7 +15389,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "lennar-orlando-haines-city-crosswinds-ascent-collection",
@@ -15776,8 +15755,8 @@
       "slug": "crosswinds-townhomes",
       "name": "Crosswinds Townhomes",
       "address": "2394 Aveeno Avenue, Haines City, FL 33844",
-      "availableCount": 7,
-      "lowestPrice": 257990,
+      "availableCount": 8,
+      "lowestPrice": 256990,
       "highestPrice": 264990,
       "beds": [
         3
@@ -15908,6 +15887,24 @@
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38934-crosswinds/389340000-crosswinds-th/t20a/0215-2330-aveeno-avenue/hawthorne_pearson.jpg?iar=1&sc=1&thn=1&w=425&rev=2d45f3eb55f845e2b95a4de47cf7ee64&hash=9A71AE80170D196C82F3F998E8686297"
           ]
+        },
+        {
+          "lot": "1001",
+          "address": "2342 Aveeno Avenue",
+          "plan": "",
+          "price": 256990,
+          "priceLabel": "$256,990",
+          "beds": 3,
+          "homeSlug": "2342-aveeno-avenue",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/haines-city/crosswinds-townhomes/qmis/2342-aveeno-avenue",
+          "baths": "2.5",
+          "sqft": "1,464",
+          "story": "2",
+          "garage": "1",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38934-crosswinds/389340000-crosswinds-th/t20b/0212-2342-aveeno-avenue/_0006_1-web-or-mls-orlando_-_crosswinds_-_2394_aveeno_avenue_haines_city_fl_33844-001.jpg?iar=1&sc=1&thn=1&w=425&rev=7f3474bf924046b5973f17079026bb42&hash=DB18B218B1E24BE5FDF38C06B960363F",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38934-crosswinds/389340000-crosswinds-th/t20b/0212-2342-aveeno-avenue/_0006_1-web-or-mls-orlando_-_crosswinds_-_2394_aveeno_avenue_haines_city_fl_33844-001.jpg?iar=1&sc=1&thn=1&w=425&rev=7f3474bf924046b5973f17079026bb42&hash=DB18B218B1E24BE5FDF38C06B960363F"
+          ]
         }
       ],
       "models": [
@@ -16002,7 +15999,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "lennar-tampa-manatee-palmetto-curiosity-creek-classic-collection",
@@ -17148,7 +17145,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "deltona-new-homes",
@@ -17521,7 +17518,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "derby-creek",
@@ -17738,7 +17735,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:50:19.264Z"
+      "checkedAt": "2026-12-31T20:44:48.970Z"
     },
     {
       "slug": "lennar-jacksonville-st-augustine-jacksonville-diamond-springs-diamond-springs-40s",
@@ -19438,7 +19435,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:50:19.264Z"
+      "checkedAt": "2026-12-31T20:44:48.970Z"
     },
     {
       "slug": "estates-at-northwoods",
@@ -19498,7 +19495,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "evergreen-park",
@@ -19812,7 +19809,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "farm-at-varrea",
@@ -20796,7 +20793,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "farm-at-varrea-townhomes",
@@ -20841,7 +20838,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "fish-lake-cove",
@@ -20986,7 +20983,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "fletcher-trace",
@@ -21605,7 +21602,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "fox-branch",
@@ -21619,57 +21616,6 @@
         4
       ],
       "lots": [
-        {
-          "lot": "16",
-          "address": "8595 Cape Fox Cove",
-          "plan": "",
-          "price": 344395,
-          "priceLabel": "$344,395",
-          "beds": 4,
-          "homeSlug": "8595-cape-fox-cove",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/fox-branch/qmis/8595-cape-fox-cove",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/cropped_0003_cali_1828_ele_o.jpg?as=1&w=1280&rev=1fb67c140fc1462f8881247764b8a62c&hash=0CFA2631795B0773A5A2AD6BD3534C7A",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/cropped_0003_cali_1828_ele_o.jpg?as=1&w=1280&rev=1fb67c140fc1462f8881247764b8a62c&hash=0CFA2631795B0773A5A2AD6BD3534C7A",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/1_entrance.jpg?as=1&w=1280&rev=c6a6606609d443db8838896761354287&hash=CE6C2537DA118719E835294D5E073B41",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/2_hallway.jpg?as=1&w=1280&rev=bed6e5ec56654b2f9a1051fb89f6765c&hash=8FB1F6208AE53D1E2648BEDEB5B95BB5",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/3_living_room.jpg?as=1&w=1280&rev=2910e15ffe484f0b83b55ea42850262a&hash=CC9378850B76EBF281B4289A08E68958",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/4_living_room.jpg?as=1&w=1280&rev=951c3f112986473eba04e92918fb43af&hash=081C2C463978AFB600A7723A740F1425",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/5_living_room.jpg?as=1&w=1280&rev=135f4b34ef6d4caca184909097ae52b6&hash=7707208A3D8F15FBD6E7ADD8439949D8",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/6_living_room.jpg?as=1&w=1280&rev=b521d3216c804a6cba438fcc1b8fb2be&hash=658B4E42DCFD4B3722A888DFB60B67A8",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/7_dining_area.jpg?as=1&w=1280&rev=c668283cb01b4e0ebb77d673b8417a15&hash=1ACDB65751CC38713236A27B467B33D5",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/8_dining_area.jpg?as=1&w=1280&rev=a0375c252bb64c95abdefd57f5c38a4a&hash=C03BADDFD7715E03E76DBCBE98DDC5FD",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/9_dining_area.jpg?as=1&w=1280&rev=73ad6da64ab247efaae32211f49316fd&hash=A50AE1636D55471D1EF3B087787A2DA4",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/10_kitchen.jpg?as=1&w=1280&rev=4cc964d12de94391890a87eea892be78&hash=ECD5A27AA939E1397E0263657A3E2E16",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/11_kitchen.jpg?as=1&w=1280&rev=466c5e41326a46298d186c8c06fc8217&hash=EE1F51065B4270A4D8F6B42F84AFCB78",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/12_kitchen.jpg?as=1&w=1280&rev=09210554d6f44e19952cbee41ace5575&hash=B1B32175104F83377B8CF0AED1CDB103",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/13_kitchen.jpg?as=1&w=1280&rev=cf38dc5fb6334e6682eb55e0d50f163d&hash=AD9B81116611F10DC66C445A4F065BB7",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/14_kitchen.jpg?as=1&w=1280&rev=10124f6f43954c479b2ef7e99ead3131&hash=66624AE625E5326D16A1B86EC2B9E518",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/15_kitchen.jpg?as=1&w=1280&rev=4deb7a58ba614310b48f80477035d27a&hash=23D383303094D94EC8FAA2DA86238EEF",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/16_primary_bedroom.jpg?as=1&w=1280&rev=0878854af9244bcb8953ca9571704a00&hash=40EBF5A7F22708EA29C979140B089BEA",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/17_primary_bedroom.jpg?as=1&w=1280&rev=8158cc7d77054c7e8d7176e7d895de4a&hash=C47CB0CBFCEF3D87C1431EF7907685BE",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/18_primary_bedroom.jpg?as=1&w=1280&rev=93ee498ce71d4e2aa9e8cb08dafdf4d0&hash=F3A5131F03F25BCFB7A21B1D27750008",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/19_guest_bedroom.jpg?as=1&w=1280&rev=898630fc2da341b8b9f32c9038e548c7&hash=804541DC339B58E5C26240A3939F8806",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/20_guest_bedroom.jpg?as=1&w=1280&rev=4a1b06a1253a44d5b5e05e6a6ec0bfd6&hash=A55D3EF7C2CB825F2647952CE89FDAB2",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/21_guest_bedroom.jpg?as=1&w=1280&rev=f51bb8dbca5a4bd198a41906be5ef918&hash=D90DF25273BE4CBAC256A703E4A6A5CA",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/22_hallway.jpg?as=1&w=1280&rev=5721dc1bbbba45f5bcc495beba4cff7a&hash=CAF0024E07BD91276EA390C9D254163F",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/23_primary_bathroom.jpg?as=1&w=1280&rev=fca5244bcb0640caaa1dfc6f37108ef6&hash=015490BBE1882A80737BE2CBAAA0184E",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/24_bathroom.jpg?as=1&w=1280&rev=96a0fce200484a0084263b6d44c96d50&hash=5BBAA6444523F853E4BD225FEAC8C0F0",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/25_laundry_room.jpg?as=1&w=1280&rev=e2ded6bb09fc498c96f14a7a34cc20dc&hash=E2B083A3A02A2EDD3E38F0376AE43FA5",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/26_office_space.jpg?as=1&w=1280&rev=0b3fd4ecf06b43edaaef2b0f0b5a438f&hash=9BC3E467F409B6AE10BBF6A5AF95C29A",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/27_office.jpg?as=1&w=1280&rev=1ce787ebf35b44d099e0e3fe94238fac&hash=40B7B6D0FDC2BF697C1E86BD2B63A423",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/28_office.jpg?as=1&w=1280&rev=aa9110de4eff4d63ae93b043bdf90f28&hash=5752AB094F032D0A5F2E7D2758FBCC95",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/cali_1828_ele_o.jpg?as=1&w=1280&rev=acb84e6de481471e88dfdb0f89b42394&hash=36B66F0FF2C7C629B511B16CD4F8C2B7",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/cropped_0004_cali_floorplan_only.jpg?as=1&w=1280&rev=7d1e541b2d784920800d148cb14c1fc9&hash=6414F64D313291AF36E74DB493638C9D",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/cropped_0005_cali_3d_staged_floorplan.jpg?as=1&w=1280&rev=c3cb60f2c45a4eee90252f373becd9a9&hash=A67BD4BB41B6BAA6877D7AFAF3CC3F24"
-          ],
-          "incentive": 10095,
-          "incentiveLabel": "(10,095)"
-        },
         {
           "lot": "58",
           "address": "4411 Lake Fox Drive",
@@ -21962,6 +21908,55 @@
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0151-8482-fox-den-cove/cali_o.jpg?iar=1&sc=1&thn=1&w=425&rev=e53836ae556847f4a0b492ddaed04938&hash=0DA90F112495732077232CB2E0689925"
           ]
+        },
+        {
+          "lot": "16",
+          "address": "8595 Cape Fox Cove",
+          "plan": "",
+          "price": 344395,
+          "priceLabel": "$344,395",
+          "beds": 4,
+          "homeSlug": "8595-cape-fox-cove",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/fox-branch/qmis/8595-cape-fox-cove",
+          "baths": "2",
+          "sqft": "1,828",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/cropped_0003_cali_1828_ele_o.jpg?as=1&w=1280&rev=1fb67c140fc1462f8881247764b8a62c&hash=0CFA2631795B0773A5A2AD6BD3534C7A",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/cropped_0003_cali_1828_ele_o.jpg?as=1&w=1280&rev=1fb67c140fc1462f8881247764b8a62c&hash=0CFA2631795B0773A5A2AD6BD3534C7A",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/1_entrance.jpg?as=1&w=1280&rev=c6a6606609d443db8838896761354287&hash=CE6C2537DA118719E835294D5E073B41",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/2_hallway.jpg?as=1&w=1280&rev=bed6e5ec56654b2f9a1051fb89f6765c&hash=8FB1F6208AE53D1E2648BEDEB5B95BB5",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/3_living_room.jpg?as=1&w=1280&rev=2910e15ffe484f0b83b55ea42850262a&hash=CC9378850B76EBF281B4289A08E68958",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/4_living_room.jpg?as=1&w=1280&rev=951c3f112986473eba04e92918fb43af&hash=081C2C463978AFB600A7723A740F1425",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/5_living_room.jpg?as=1&w=1280&rev=135f4b34ef6d4caca184909097ae52b6&hash=7707208A3D8F15FBD6E7ADD8439949D8",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/6_living_room.jpg?as=1&w=1280&rev=b521d3216c804a6cba438fcc1b8fb2be&hash=658B4E42DCFD4B3722A888DFB60B67A8",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/7_dining_area.jpg?as=1&w=1280&rev=c668283cb01b4e0ebb77d673b8417a15&hash=1ACDB65751CC38713236A27B467B33D5",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/8_dining_area.jpg?as=1&w=1280&rev=a0375c252bb64c95abdefd57f5c38a4a&hash=C03BADDFD7715E03E76DBCBE98DDC5FD",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/9_dining_area.jpg?as=1&w=1280&rev=73ad6da64ab247efaae32211f49316fd&hash=A50AE1636D55471D1EF3B087787A2DA4",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/10_kitchen.jpg?as=1&w=1280&rev=4cc964d12de94391890a87eea892be78&hash=ECD5A27AA939E1397E0263657A3E2E16",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/11_kitchen.jpg?as=1&w=1280&rev=466c5e41326a46298d186c8c06fc8217&hash=EE1F51065B4270A4D8F6B42F84AFCB78",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/12_kitchen.jpg?as=1&w=1280&rev=09210554d6f44e19952cbee41ace5575&hash=B1B32175104F83377B8CF0AED1CDB103",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/13_kitchen.jpg?as=1&w=1280&rev=cf38dc5fb6334e6682eb55e0d50f163d&hash=AD9B81116611F10DC66C445A4F065BB7",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/14_kitchen.jpg?as=1&w=1280&rev=10124f6f43954c479b2ef7e99ead3131&hash=66624AE625E5326D16A1B86EC2B9E518",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/15_kitchen.jpg?as=1&w=1280&rev=4deb7a58ba614310b48f80477035d27a&hash=23D383303094D94EC8FAA2DA86238EEF",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/16_primary_bedroom.jpg?as=1&w=1280&rev=0878854af9244bcb8953ca9571704a00&hash=40EBF5A7F22708EA29C979140B089BEA",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/17_primary_bedroom.jpg?as=1&w=1280&rev=8158cc7d77054c7e8d7176e7d895de4a&hash=C47CB0CBFCEF3D87C1431EF7907685BE",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/18_primary_bedroom.jpg?as=1&w=1280&rev=93ee498ce71d4e2aa9e8cb08dafdf4d0&hash=F3A5131F03F25BCFB7A21B1D27750008",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/19_guest_bedroom.jpg?as=1&w=1280&rev=898630fc2da341b8b9f32c9038e548c7&hash=804541DC339B58E5C26240A3939F8806",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/20_guest_bedroom.jpg?as=1&w=1280&rev=4a1b06a1253a44d5b5e05e6a6ec0bfd6&hash=A55D3EF7C2CB825F2647952CE89FDAB2",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/21_guest_bedroom.jpg?as=1&w=1280&rev=f51bb8dbca5a4bd198a41906be5ef918&hash=D90DF25273BE4CBAC256A703E4A6A5CA",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/22_hallway.jpg?as=1&w=1280&rev=5721dc1bbbba45f5bcc495beba4cff7a&hash=CAF0024E07BD91276EA390C9D254163F",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/23_primary_bathroom.jpg?as=1&w=1280&rev=fca5244bcb0640caaa1dfc6f37108ef6&hash=015490BBE1882A80737BE2CBAAA0184E",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/24_bathroom.jpg?as=1&w=1280&rev=96a0fce200484a0084263b6d44c96d50&hash=5BBAA6444523F853E4BD225FEAC8C0F0",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/25_laundry_room.jpg?as=1&w=1280&rev=e2ded6bb09fc498c96f14a7a34cc20dc&hash=E2B083A3A02A2EDD3E38F0376AE43FA5",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/26_office_space.jpg?as=1&w=1280&rev=0b3fd4ecf06b43edaaef2b0f0b5a438f&hash=9BC3E467F409B6AE10BBF6A5AF95C29A",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/27_office.jpg?as=1&w=1280&rev=1ce787ebf35b44d099e0e3fe94238fac&hash=40B7B6D0FDC2BF697C1E86BD2B63A423",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/28_office.jpg?as=1&w=1280&rev=aa9110de4eff4d63ae93b043bdf90f28&hash=5752AB094F032D0A5F2E7D2758FBCC95",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/cali_1828_ele_o.jpg?as=1&w=1280&rev=acb84e6de481471e88dfdb0f89b42394&hash=36B66F0FF2C7C629B511B16CD4F8C2B7",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/cropped_0004_cali_floorplan_only.jpg?as=1&w=1280&rev=7d1e541b2d784920800d148cb14c1fc9&hash=6414F64D313291AF36E74DB493638C9D",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/cropped_0005_cali_3d_staged_floorplan.jpg?as=1&w=1280&rev=c3cb60f2c45a4eee90252f373becd9a9&hash=A67BD4BB41B6BAA6877D7AFAF3CC3F24"
+          ]
         }
       ],
       "models": [
@@ -22109,7 +22104,13 @@
         {
           "slug": "e315",
           "name": "Crestview",
+          "startingLabel": "Starting in the $321s",
           "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/fox-branch/floor-plans/e315",
+          "beds": 4,
+          "baths": "2.5",
+          "sqft": "1,866",
+          "story": "2",
+          "garage": "2",
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362200000-fox-branch-ranch-ph1--2-40s/e315/crestview_a_stone.jpg?as=1&w=425&rev=9ddc4433cde5433db9c0541c3a477139&hash=5C1BB768DCC8C342380CB39D5F58EB88",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362200000-fox-branch-ranch-ph1--2-40s/e315/crestview_a_stone.jpg?as=1&w=425&rev=9ddc4433cde5433db9c0541c3a477139&hash=5C1BB768DCC8C342380CB39D5F58EB88"
@@ -22331,7 +22332,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "lennar-tampa-manatee-riverview-gladesong",
@@ -23122,13 +23123,12 @@
       "slug": "hamilton-bluff",
       "name": "Hamilton Bluff",
       "address": "1607 Plateau Crossing, Haines City, FL 33844",
-      "availableCount": 5,
+      "availableCount": 4,
       "lowestPrice": 305490,
-      "highestPrice": 363489,
+      "highestPrice": 328490,
       "beds": [
         3,
-        4,
-        5
+        4
       ],
       "lots": [
         {
@@ -23149,24 +23149,6 @@
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38981-hamilton-bluff/389810000-hamilton-bluff-40s/e315/0016-1248-cumberland-trail-drive/_0002_1866_e315_crestview_ele_c_8-8_inch_cs_c5.jpg?as=1&w=1280&rev=85ce3d6c5a5c458b90f5415aa33834c8&hash=9DBEB655E07BCBB735A3453B7C843A7A",
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38981-hamilton-bluff/389810000-hamilton-bluff-40s/e315/crestview_ele_b_cs_c9.jpg?as=1&w=1280&rev=fe6c5e82d5714eb0a83cefd5808b551a&hash=32842917B9BA51AF9C03B7A4B00C85F0",
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38981-hamilton-bluff/389810000-hamilton-bluff-40s/e315/crestview_floorplan_cropped_mls.jpg?as=1&w=1280&rev=2329d342ebad46f5b09e74092e5e7362&hash=61CF601E5CBF5C6753CF2799EC769E92"
-          ]
-        },
-        {
-          "lot": "17",
-          "address": "1783 Grandiose Drive",
-          "plan": "",
-          "price": 363489,
-          "priceLabel": "$363,489",
-          "beds": 5,
-          "homeSlug": "1783-grandiose-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/haines-city/hamilton-bluff/qmis/1783-grandiose-drive",
-          "baths": "3",
-          "sqft": "2,077",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38981-hamilton-bluff/389820000-hamilton-bluff-50s/e402/0017-1783-grandiose-drive/lakeside_g_.jpg?iar=1&sc=1&thn=1&w=425&rev=ce934307e8f44d3bb4386f908b598bd5&hash=E672986EF230D7B652403370572133E3",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38981-hamilton-bluff/389820000-hamilton-bluff-50s/e402/0017-1783-grandiose-drive/lakeside_g_.jpg?iar=1&sc=1&thn=1&w=425&rev=ce934307e8f44d3bb4386f908b598bd5&hash=E672986EF230D7B652403370572133E3"
           ]
         },
         {
@@ -23575,7 +23557,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "hammock-at-two-rivers",
@@ -24096,7 +24078,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "harmony-at-lake-eloise",
@@ -24126,9 +24108,7 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38967-harmony-on-lake-eloise/362170000-harmony-lake-eloise-ph4-50s-rl/3rcb/0003-1734-hummingbird-road/_0000_2282_-_campbell_ele_a.jpg?iar=1&sc=1&thn=1&w=425&rev=2198aa0c5a0143d784c8db7fde37c2eb&hash=6CC5B437B47E8A8F147314993EAD76E4",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38967-harmony-on-lake-eloise/362170000-harmony-lake-eloise-ph4-50s-rl/3rcb/0003-1734-hummingbird-road/_0000_2282_-_campbell_ele_a.jpg?iar=1&sc=1&thn=1&w=425&rev=2198aa0c5a0143d784c8db7fde37c2eb&hash=6CC5B437B47E8A8F147314993EAD76E4"
-          ],
-          "incentive": 12270,
-          "incentiveLabel": "(12,270)"
+          ]
         },
         {
           "lot": "48",
@@ -24495,13 +24475,13 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "harmony-west",
       "name": "Harmony West",
       "address": "6748 Alder Road, Saint Cloud, FL 34773",
-      "availableCount": 15,
+      "availableCount": 18,
       "lowestPrice": 359990,
       "highestPrice": 439990,
       "beds": [
@@ -24544,6 +24524,60 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/384200000-harmony-west---60s/e502/0206-2831-elio-hammock-drive/1_2_covingtonexteriorg.jpg?iar=1&sc=1&thn=1&w=425&rev=0c301a4aaebf402c8f714b17cde67578&hash=9F38B6248FD0E27B6BDB29B768DB6652",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/384200000-harmony-west---60s/e502/0206-2831-elio-hammock-drive/1_2_covingtonexteriorg.jpg?iar=1&sc=1&thn=1&w=425&rev=0c301a4aaebf402c8f714b17cde67578&hash=9F38B6248FD0E27B6BDB29B768DB6652"
+          ]
+        },
+        {
+          "lot": "31",
+          "address": "2888 Barred Owl Lane",
+          "plan": "",
+          "price": 390930,
+          "priceLabel": "$390,930",
+          "beds": 4,
+          "homeSlug": "2888-barred-owl-lane",
+          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/saint-cloud/harmony-west/qmis/2888-barred-owl-lane",
+          "baths": "2.5",
+          "sqft": "2,000",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/385670000-harmony-west-40s-rl/r006/0031-2888-barred-owl-lane/delaney_elevation_a_web.jpg?iar=1&sc=1&thn=1&w=425&rev=da6f312d3cec472abda41787464c831a&hash=28DD39552B8DE2F23495EA5FEE4AD4FE",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/385670000-harmony-west-40s-rl/r006/0031-2888-barred-owl-lane/delaney_elevation_a_web.jpg?iar=1&sc=1&thn=1&w=425&rev=da6f312d3cec472abda41787464c831a&hash=28DD39552B8DE2F23495EA5FEE4AD4FE"
+          ]
+        },
+        {
+          "lot": "24",
+          "address": "2895 Barred Owl Lane",
+          "plan": "",
+          "price": 394930,
+          "priceLabel": "$394,930",
+          "beds": 4,
+          "homeSlug": "2895-barred-owl-lane",
+          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/saint-cloud/harmony-west/qmis/2895-barred-owl-lane",
+          "baths": "2.5",
+          "sqft": "2,000",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/385670000-harmony-west-40s-rl/r006/0024-2895-barred-owl-lane/delaney_elevation_b_web.jpg?iar=1&sc=1&thn=1&w=425&rev=04b5e50adc204bffb2bf01fc414ef118&hash=14BE35617496876B308364F07C1E0346",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/385670000-harmony-west-40s-rl/r006/0024-2895-barred-owl-lane/delaney_elevation_b_web.jpg?iar=1&sc=1&thn=1&w=425&rev=04b5e50adc204bffb2bf01fc414ef118&hash=14BE35617496876B308364F07C1E0346"
+          ]
+        },
+        {
+          "lot": "26",
+          "address": "2907 Barred Owl Lane",
+          "plan": "",
+          "price": 409130,
+          "priceLabel": "$409,130",
+          "beds": 5,
+          "homeSlug": "2907-barred-owl-lane",
+          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/saint-cloud/harmony-west/qmis/2907-barred-owl-lane",
+          "baths": "3",
+          "sqft": "2,449",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/385670000-harmony-west-40s-rl/r005/0026-2907-barred-owl-lane/emery_elevation_a_web.jpg?iar=1&sc=1&thn=1&w=425&rev=b8c3bd482c4243339485390b8efd0f30&hash=0C00E1DFD270F66BC3D2E20AD51CA4E1",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/385670000-harmony-west-40s-rl/r005/0026-2907-barred-owl-lane/emery_elevation_a_web.jpg?iar=1&sc=1&thn=1&w=425&rev=b8c3bd482c4243339485390b8efd0f30&hash=0C00E1DFD270F66BC3D2E20AD51CA4E1"
           ]
         },
         {
@@ -25030,6 +25064,21 @@
           ]
         },
         {
+          "slug": "r006",
+          "name": "Delaney",
+          "startingLabel": "Starting in the $382s",
+          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/saint-cloud/harmony-west/floor-plans/r006",
+          "beds": 4,
+          "baths": "2.5",
+          "sqft": "2,000",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/385670000-harmony-west-40s-rl/r006/delaney_elevation_a_web.jpg?as=1&w=425&rev=2b5013f60e284dc48a84aebbd2d59ae2&hash=DD5466D7E068EE3BD36AE3F7179A7225",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/385670000-harmony-west-40s-rl/r006/delaney_elevation_a_web.jpg?as=1&w=425&rev=2b5013f60e284dc48a84aebbd2d59ae2&hash=DD5466D7E068EE3BD36AE3F7179A7225"
+          ]
+        },
+        {
           "slug": "e501",
           "name": "Denham",
           "startingLabel": "Starting in the $435s",
@@ -25052,6 +25101,21 @@
             "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/384200000-harmony-west---60s/e501/office_denham.jpg?as=1&w=494&rev=a06b2085f8a6411eaf8a62d279377ab9&hash=F860D7B6D506E4C4A0A55F148930BC0E",
             "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/384200000-harmony-west---60s/e501/primary_bedroom_denham.jpg?as=1&w=494&rev=a2caa9276e534e9fb62c603fadf66e4a&hash=A93124AB6B5B41A6EB181B417E8957DA",
             "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/384200000-harmony-west---60s/e501/3_denham_primary_bathroom.jpg?as=1&w=494&rev=b7e0ea73f12d46b7a155d59a21893c1c&hash=CF90128F797850B8C696CEF97060D03E"
+          ]
+        },
+        {
+          "slug": "r005",
+          "name": "Emery",
+          "startingLabel": "Starting in the $400s",
+          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/saint-cloud/harmony-west/floor-plans/r005",
+          "beds": 5,
+          "baths": "3",
+          "sqft": "2,449",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/385670000-harmony-west-40s-rl/r005/emery_elevation_a_web.jpg?as=1&w=425&rev=2940b98f59d4491ea726be5ed1bc8112&hash=F9102C0C400AF7BC0B79F8F8DEA9A8E2",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/385670000-harmony-west-40s-rl/r005/emery_elevation_a_web.jpg?as=1&w=425&rev=2940b98f59d4491ea726be5ed1bc8112&hash=F9102C0C400AF7BC0B79F8F8DEA9A8E2"
           ]
         },
         {
@@ -25242,7 +25306,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "hawks-ridge",
@@ -25284,71 +25348,20 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "hawthorne-ranch",
       "name": "Hawthorne Ranch",
       "address": "6008 Gaura Way, Lakeland, FL 33811",
-      "availableCount": 14,
-      "lowestPrice": 310990,
+      "availableCount": 12,
+      "lowestPrice": 328990,
       "highestPrice": 438400,
       "beds": [
-        3,
         4,
         5
       ],
       "lots": [
-        {
-          "lot": "530",
-          "address": "5231 Ligonberry Street",
-          "plan": "",
-          "price": 425990,
-          "priceLabel": "$425,990",
-          "beds": 4,
-          "homeSlug": "5231-ligonberry-street",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/hawthorne-ranch/qmis/5231-ligonberry-street",
-          "baths": "3",
-          "sqft": "2,336",
-          "story": "1",
-          "garage": "3",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/hawthorne_0000_denham_ele_l_cs_8.jpg?as=1&w=1280&rev=3301d322a91a48cfa73066e0e4e72f01&hash=74CA178460F76808A90ABDE195F9B9F2",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/hawthorne_0000_denham_ele_l_cs_8.jpg?as=1&w=1280&rev=3301d322a91a48cfa73066e0e4e72f01&hash=74CA178460F76808A90ABDE195F9B9F2",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/1_living_room.jpg?as=1&w=1280&rev=b34294b992494ff59a87c338783ae20e&hash=C26316BA38EBE251BEAA24913DB48D2C",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/2_living_room.jpg?as=1&w=1280&rev=55edaa4ddd2b4038ac2cd257722740be&hash=DF5B36CF5228EA5F7EF3B99B658F88D0",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/3_living_room.jpg?as=1&w=1280&rev=f37e98c34dda4fc790e2cc18a0e7e840&hash=CEFDFE361A527C5C11A9C7C38C9400FF",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/4_living_room.jpg?as=1&w=1280&rev=d14b30e914004ed6b08548cb8e9a667c&hash=617220A0A180B4EE38C354AF8D981A8F",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/5_kitchen.jpg?as=1&w=1280&rev=0202ab0d58944c2d8c559444aec4bdd0&hash=8561D2A431BE44A34F6C1CAB9D3354B1",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/6_kitchen.jpg?as=1&w=1280&rev=e8105e23d1cb48e9bec1d38ff4e9c859&hash=7BF4EF9D652ADA50EB458A2C5CC75014",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/7_kitchen.jpg?as=1&w=1280&rev=c2a404fbbbf24d66a15e3b70c62b9a01&hash=48C7FCC3FB700625C7B253F7FCEF09F3",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/8_kitchen.jpg?as=1&w=1280&rev=12fceab00eb04ba6abf5e447409a87df&hash=9E2435448731FC93F6A5926AE517D50D",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/9_kitchen.jpg?as=1&w=1280&rev=6c5ba362786f41789b45773e03f1e999&hash=19D1DD60FAE054027CCE0338CCD2E5A2",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/10_dining_area.jpg?as=1&w=1280&rev=2e02caf7d223465d867075771d1886ba&hash=3849E25F8D0FBD160CF46B0795E3AFA2",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/11_dining_area.jpg?as=1&w=1280&rev=8cd33b5d78fd40e9bab4292886b16e68&hash=F0A5E8EB2CB21A6A5B8FE388661FECBC",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/12_primary_bedroom.jpg?as=1&w=1280&rev=0179313010984e24a008e631eff1f085&hash=F08EE868E8AE82401BAEED3848B4F4E3",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/13_primary_bedroom.jpg?as=1&w=1280&rev=48a27d89071a44eba47bd96b115ad11f&hash=19FBD583CE131534BE66490F4B533CA9",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/14_primary_bedroom.jpg?as=1&w=1280&rev=853f16050bb04a1391c4b1f3b3971fed&hash=0BA0B38A226007D62A117BDC39444A0D",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/15_primary_bedroom.jpg?as=1&w=1280&rev=26095d0553ea471fa29b18e70c15f340&hash=C7C36941C98D6A55D33B1DC5130B5F5B",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/16_primary_bathroom.jpg?as=1&w=1280&rev=c58221e3a0cb4868bd8cf332796f9a57&hash=A9956FC148992A70DAD04BF1C3C255F4",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/17_primary_bathroom.jpg?as=1&w=1280&rev=1ed8bd8fb5f843e3be024fd64b61f422&hash=1A690FF1560D434B6464B076A5791C78",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/18_primary_bedroom.jpg?as=1&w=1280&rev=2b19e07be117400f892248f2f4a69a85&hash=D32AF7CF432A461B210C9D438C4D9FF8",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/19_primary_bedroom.jpg?as=1&w=1280&rev=ebe1c4f98c5d417394095e9596abb515&hash=9374A2A3AEC4EF915F21BBA6AB9FF5B6",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/20_guest_bedroom.jpg?as=1&w=1280&rev=9e6c534359c04d1cb5c6a76297391568&hash=FE1878FC37C756BC3662A3EA82411C65",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/21_guest_bedroom.jpg?as=1&w=1280&rev=1633bdd5c3ce44d9a6c6f40df295f03a&hash=6C6666E52F52FDEDF611A0F7E05583B7",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/22_guest_bathroom.jpg?as=1&w=1280&rev=fad3db361c724a7ca65f7d1706e94ff6&hash=893744BB5AB1693C5FA0C2502AECF0D1",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/23_second_bedroom.jpg?as=1&w=1280&rev=0f2c1c93a63246e9b41a5e8c13dde69c&hash=7E7320CC776D180970148CCE9D647760",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/24_second_bedroom.jpg?as=1&w=1280&rev=068340f4dc0b4148a59b16ae6b5c4dde&hash=955EE30F8E829E74DEC831626489DB52",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/25_third_bedroom.jpg?as=1&w=1280&rev=8daa4b508b91415dac16faa108a47569&hash=C468CDE08B3DD8B62F4A6ADEE765A5A5",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/26_third_guest_bedroom.jpg?as=1&w=1280&rev=769a77eceafb47adbe4a27c8d53bed72&hash=8C683A7624E8F554623A04B416834AA8",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/27_second_guest_bathroom.jpg?as=1&w=1280&rev=225fc57f56cb47df9a2ee68de0c307a8&hash=1C699EBAB01D84CFF7D754B169663734",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/28_laundry_room.jpg?as=1&w=1280&rev=a720670590f240719a602b435d899042&hash=125A32FD068CC4A46C322843F0ABAAA5",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne--ph3-60s/e501/hawthorne_0000_denham_ele_l_cs_8.jpg?as=1&w=1280&rev=213fdf4187764fa9adba97b4c96b44a3&hash=EEAAC7C19998706FED7C92B6723F0AF8",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne--ph3-60s/e501/hawthorne_0004_denham_floorplan_3_car_garage_.jpg?as=1&w=1280&rev=7627efddca6c41d285b0ea731f5eba77&hash=CBFA7432F581B177F37E31340BC7CAE9"
-          ],
-          "incentive": 6000,
-          "incentiveLabel": "(6,000)"
-        },
         {
           "lot": "410",
           "address": "4561 Barberry Avenue",
@@ -25365,24 +25378,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362000000-hawthorne-ph-3-40s/3emb/0021-4561-barberry-avenue/harper_g.jpg?iar=1&sc=1&thn=1&w=425&rev=47c09506cb974592a325bdc0b9c9d2b5&hash=4010E1A367B5CE1E4255AB4F4F72013D",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362000000-hawthorne-ph-3-40s/3emb/0021-4561-barberry-avenue/harper_g.jpg?iar=1&sc=1&thn=1&w=425&rev=47c09506cb974592a325bdc0b9c9d2b5&hash=4010E1A367B5CE1E4255AB4F4F72013D"
-          ]
-        },
-        {
-          "lot": "409",
-          "address": "4565 Barberry Avenue",
-          "plan": "",
-          "price": 349490,
-          "priceLabel": "$349,490",
-          "beds": 4,
-          "homeSlug": "4565-barberry-avenue",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/hawthorne-ranch/qmis/4565-barberry-avenue",
-          "baths": "2.5",
-          "sqft": "1,866",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362000000-hawthorne-ph-3-40s/e315/0020-4565-barberry-avenue/crestview_b_stone.jpg?iar=1&sc=1&thn=1&w=425&rev=e59d39cef37a42a182e47092917c2682&hash=FE7F664ABF6A37EA16AF4A34E43CB03C",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362000000-hawthorne-ph-3-40s/e315/0020-4565-barberry-avenue/crestview_b_stone.jpg?iar=1&sc=1&thn=1&w=425&rev=e59d39cef37a42a182e47092917c2682&hash=FE7F664ABF6A37EA16AF4A34E43CB03C"
           ]
         },
         {
@@ -25435,21 +25430,51 @@
           ]
         },
         {
-          "lot": "459",
-          "address": "5327 Cloudberry Avenue",
+          "lot": "530",
+          "address": "5231 Ligonberry Street",
           "plan": "",
-          "price": 310990,
-          "priceLabel": "$310,990",
-          "beds": 3,
-          "homeSlug": "5327-cloudberry-avenue",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/hawthorne-ranch/qmis/5327-cloudberry-avenue",
-          "baths": "2",
-          "sqft": "1,504",
+          "price": 425990,
+          "priceLabel": "$425,990",
+          "beds": 4,
+          "homeSlug": "5231-ligonberry-street",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/hawthorne-ranch/qmis/5231-ligonberry-street",
+          "baths": "3",
+          "sqft": "2,336",
           "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362000000-hawthorne-ph-3-40s/3eab/0034-5327-cloudberry-avenue/allex_d_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=f7a88e3dfdb4432bbba68c8065ed15ba&hash=FC3CC8E1C0D0ADDB2CD08230E500E63B",
+          "garage": "3",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/hawthorne_0000_denham_ele_l_cs_8.jpg?as=1&w=1280&rev=3301d322a91a48cfa73066e0e4e72f01&hash=74CA178460F76808A90ABDE195F9B9F2",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362000000-hawthorne-ph-3-40s/3eab/0034-5327-cloudberry-avenue/allex_d_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=f7a88e3dfdb4432bbba68c8065ed15ba&hash=FC3CC8E1C0D0ADDB2CD08230E500E63B"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/hawthorne_0000_denham_ele_l_cs_8.jpg?as=1&w=1280&rev=3301d322a91a48cfa73066e0e4e72f01&hash=74CA178460F76808A90ABDE195F9B9F2",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/1_living_room.jpg?as=1&w=1280&rev=b34294b992494ff59a87c338783ae20e&hash=C26316BA38EBE251BEAA24913DB48D2C",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/2_living_room.jpg?as=1&w=1280&rev=55edaa4ddd2b4038ac2cd257722740be&hash=DF5B36CF5228EA5F7EF3B99B658F88D0",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/3_living_room.jpg?as=1&w=1280&rev=f37e98c34dda4fc790e2cc18a0e7e840&hash=CEFDFE361A527C5C11A9C7C38C9400FF",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/4_living_room.jpg?as=1&w=1280&rev=d14b30e914004ed6b08548cb8e9a667c&hash=617220A0A180B4EE38C354AF8D981A8F",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/5_kitchen.jpg?as=1&w=1280&rev=0202ab0d58944c2d8c559444aec4bdd0&hash=8561D2A431BE44A34F6C1CAB9D3354B1",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/6_kitchen.jpg?as=1&w=1280&rev=e8105e23d1cb48e9bec1d38ff4e9c859&hash=7BF4EF9D652ADA50EB458A2C5CC75014",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/7_kitchen.jpg?as=1&w=1280&rev=c2a404fbbbf24d66a15e3b70c62b9a01&hash=48C7FCC3FB700625C7B253F7FCEF09F3",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/8_kitchen.jpg?as=1&w=1280&rev=12fceab00eb04ba6abf5e447409a87df&hash=9E2435448731FC93F6A5926AE517D50D",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/9_kitchen.jpg?as=1&w=1280&rev=6c5ba362786f41789b45773e03f1e999&hash=19D1DD60FAE054027CCE0338CCD2E5A2",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/10_dining_area.jpg?as=1&w=1280&rev=2e02caf7d223465d867075771d1886ba&hash=3849E25F8D0FBD160CF46B0795E3AFA2",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/11_dining_area.jpg?as=1&w=1280&rev=8cd33b5d78fd40e9bab4292886b16e68&hash=F0A5E8EB2CB21A6A5B8FE388661FECBC",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/12_primary_bedroom.jpg?as=1&w=1280&rev=0179313010984e24a008e631eff1f085&hash=F08EE868E8AE82401BAEED3848B4F4E3",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/13_primary_bedroom.jpg?as=1&w=1280&rev=48a27d89071a44eba47bd96b115ad11f&hash=19FBD583CE131534BE66490F4B533CA9",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/14_primary_bedroom.jpg?as=1&w=1280&rev=853f16050bb04a1391c4b1f3b3971fed&hash=0BA0B38A226007D62A117BDC39444A0D",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/15_primary_bedroom.jpg?as=1&w=1280&rev=26095d0553ea471fa29b18e70c15f340&hash=C7C36941C98D6A55D33B1DC5130B5F5B",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/16_primary_bathroom.jpg?as=1&w=1280&rev=c58221e3a0cb4868bd8cf332796f9a57&hash=A9956FC148992A70DAD04BF1C3C255F4",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/17_primary_bathroom.jpg?as=1&w=1280&rev=1ed8bd8fb5f843e3be024fd64b61f422&hash=1A690FF1560D434B6464B076A5791C78",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/18_primary_bedroom.jpg?as=1&w=1280&rev=2b19e07be117400f892248f2f4a69a85&hash=D32AF7CF432A461B210C9D438C4D9FF8",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/19_primary_bedroom.jpg?as=1&w=1280&rev=ebe1c4f98c5d417394095e9596abb515&hash=9374A2A3AEC4EF915F21BBA6AB9FF5B6",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/20_guest_bedroom.jpg?as=1&w=1280&rev=9e6c534359c04d1cb5c6a76297391568&hash=FE1878FC37C756BC3662A3EA82411C65",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/21_guest_bedroom.jpg?as=1&w=1280&rev=1633bdd5c3ce44d9a6c6f40df295f03a&hash=6C6666E52F52FDEDF611A0F7E05583B7",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/22_guest_bathroom.jpg?as=1&w=1280&rev=fad3db361c724a7ca65f7d1706e94ff6&hash=893744BB5AB1693C5FA0C2502AECF0D1",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/23_second_bedroom.jpg?as=1&w=1280&rev=0f2c1c93a63246e9b41a5e8c13dde69c&hash=7E7320CC776D180970148CCE9D647760",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/24_second_bedroom.jpg?as=1&w=1280&rev=068340f4dc0b4148a59b16ae6b5c4dde&hash=955EE30F8E829E74DEC831626489DB52",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/25_third_bedroom.jpg?as=1&w=1280&rev=8daa4b508b91415dac16faa108a47569&hash=C468CDE08B3DD8B62F4A6ADEE765A5A5",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/26_third_guest_bedroom.jpg?as=1&w=1280&rev=769a77eceafb47adbe4a27c8d53bed72&hash=8C683A7624E8F554623A04B416834AA8",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/27_second_guest_bathroom.jpg?as=1&w=1280&rev=225fc57f56cb47df9a2ee68de0c307a8&hash=1C699EBAB01D84CFF7D754B169663734",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/28_laundry_room.jpg?as=1&w=1280&rev=a720670590f240719a602b435d899042&hash=125A32FD068CC4A46C322843F0ABAAA5",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne--ph3-60s/e501/hawthorne_0000_denham_ele_l_cs_8.jpg?as=1&w=1280&rev=213fdf4187764fa9adba97b4c96b44a3&hash=EEAAC7C19998706FED7C92B6723F0AF8",
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362020000-hawthorne--ph3-60s/e501/hawthorne_0004_denham_floorplan_3_car_garage_.jpg?as=1&w=1280&rev=7627efddca6c41d285b0ea731f5eba77&hash=CBFA7432F581B177F37E31340BC7CAE9"
           ]
         },
         {
@@ -26219,7 +26244,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "hawthorne-ranch-townhomes",
@@ -26232,6 +26257,42 @@
         3
       ],
       "lots": [
+        {
+          "lot": "675",
+          "address": "4268 Butterscotch Circle",
+          "plan": "",
+          "price": 262990,
+          "priceLabel": "$262,990",
+          "beds": 3,
+          "homeSlug": "4268-butterscotch-circle",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/hawthorne-ranch-townhomes/qmis/4268-butterscotch-circle",
+          "baths": "2.5",
+          "sqft": "1,464",
+          "story": "2",
+          "garage": "1",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/36203-hawthorne/362030000-hawthorne-ph3--ths/t20b/0135-4268-butterscotch-circle/hawthorne_pearson.jpg?iar=1&sc=1&thn=1&w=425&rev=060cc14704db4d2aaec0a4453a0fee72&hash=BE2080822C053EC5F89594C2475A98AE",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/36203-hawthorne/362030000-hawthorne-ph3--ths/t20b/0135-4268-butterscotch-circle/hawthorne_pearson.jpg?iar=1&sc=1&thn=1&w=425&rev=060cc14704db4d2aaec0a4453a0fee72&hash=BE2080822C053EC5F89594C2475A98AE"
+          ]
+        },
+        {
+          "lot": "674",
+          "address": "4270 Butterscotch Circle",
+          "plan": "",
+          "price": 262990,
+          "priceLabel": "$262,990",
+          "beds": 3,
+          "homeSlug": "4270-butterscotch-circle",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/hawthorne-ranch-townhomes/qmis/4270-butterscotch-circle",
+          "baths": "2.5",
+          "sqft": "1,464",
+          "story": "2",
+          "garage": "1",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/36203-hawthorne/362030000-hawthorne-ph3--ths/t20b/0134-4270-butterscotch-circle/hawthorne_pearson.jpg?iar=1&sc=1&thn=1&w=425&rev=e59e10a00b344970960e894aca44f705&hash=932C72F665CDABF33D4D49A25FA3A1C6",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/36203-hawthorne/362030000-hawthorne-ph3--ths/t20b/0134-4270-butterscotch-circle/hawthorne_pearson.jpg?iar=1&sc=1&thn=1&w=425&rev=e59e10a00b344970960e894aca44f705&hash=932C72F665CDABF33D4D49A25FA3A1C6"
+          ]
+        },
         {
           "lot": "669",
           "address": "4280 Butterscotch Circle",
@@ -26280,44 +26341,6 @@
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362030000-hawthorne-ph3--ths/t20a/cropped_0000_pearson_a_and_b.jpg?as=1&w=1280&rev=12710298eab84818b4ee4868d2aba211&hash=192FD0A77DEF454DEACBC621BCBFFD75",
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362030000-hawthorne-ph3--ths/t20a/_0000_pearson_floorplan_unbranded.jpg?as=1&w=1280&rev=13dd9a2159344e7cb5b087319d2688d9&hash=FD25EC031798CC8005E6D20A6015A87D",
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362030000-hawthorne-ph3--ths/t20a/_0001_3d_pearson_floorplan.jpg?as=1&w=1280&rev=148b41b2702a432d9ee47d7fbaa6b06a&hash=87F9913FAC4D44C70B69DCB6A45A2470"
-          ],
-          "incentive": 3000,
-          "incentiveLabel": "(3,000)"
-        },
-        {
-          "lot": "675",
-          "address": "4268 Butterscotch Circle",
-          "plan": "",
-          "price": 262990,
-          "priceLabel": "$262,990",
-          "beds": 3,
-          "homeSlug": "4268-butterscotch-circle",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/hawthorne-ranch-townhomes/qmis/4268-butterscotch-circle",
-          "baths": "2.5",
-          "sqft": "1,464",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/36203-hawthorne/362030000-hawthorne-ph3--ths/t20b/0135-4268-butterscotch-circle/hawthorne_pearson.jpg?iar=1&sc=1&thn=1&w=425&rev=060cc14704db4d2aaec0a4453a0fee72&hash=BE2080822C053EC5F89594C2475A98AE",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/36203-hawthorne/362030000-hawthorne-ph3--ths/t20b/0135-4268-butterscotch-circle/hawthorne_pearson.jpg?iar=1&sc=1&thn=1&w=425&rev=060cc14704db4d2aaec0a4453a0fee72&hash=BE2080822C053EC5F89594C2475A98AE"
-          ]
-        },
-        {
-          "lot": "674",
-          "address": "4270 Butterscotch Circle",
-          "plan": "",
-          "price": 262990,
-          "priceLabel": "$262,990",
-          "beds": 3,
-          "homeSlug": "4270-butterscotch-circle",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/hawthorne-ranch-townhomes/qmis/4270-butterscotch-circle",
-          "baths": "2.5",
-          "sqft": "1,464",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/36203-hawthorne/362030000-hawthorne-ph3--ths/t20b/0134-4270-butterscotch-circle/hawthorne_pearson.jpg?iar=1&sc=1&thn=1&w=425&rev=e59e10a00b344970960e894aca44f705&hash=932C72F665CDABF33D4D49A25FA3A1C6",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/36203-hawthorne/362030000-hawthorne-ph3--ths/t20b/0134-4270-butterscotch-circle/hawthorne_pearson.jpg?iar=1&sc=1&thn=1&w=425&rev=e59e10a00b344970960e894aca44f705&hash=932C72F665CDABF33D4D49A25FA3A1C6"
           ]
         },
         {
@@ -26478,7 +26501,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "lennar-ocala-ocala-heath-preserve-heath-preserve-the-enclave",
@@ -26703,7 +26726,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "lennar-orlando-groveland-hidden-ridge-estate-collection",
@@ -27122,7 +27145,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "lennar-jacksonville-st-augustine-green-cove-springs-holstein-crossing-holstein-crossing-50s",
@@ -27693,7 +27716,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "kindred",
@@ -28710,7 +28733,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "lennar-orlando-kissimmee-knightsbridge",
@@ -29009,7 +29032,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "lakes-of-mount-dora",
@@ -29023,24 +29046,6 @@
         4
       ],
       "lots": [
-        {
-          "lot": "938",
-          "address": "3963 Kennebunk Loop",
-          "plan": "",
-          "price": 387990,
-          "priceLabel": "$387,990",
-          "beds": 3,
-          "homeSlug": "3963-kennebunk-loop",
-          "sourceUrl": "https://www.drhorton.com/florida/lake-county/mount-dora/lakes-of-mount-dora/qmis/3963-kennebunk-loop",
-          "baths": "2",
-          "sqft": "1,732",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/78210-lakes-of-mount-dora/782100000-lakes-of-mount-dora-40/a3db/0014-3963-kennebunk-loop/cropped_0000_desmond_ele_b_cs6.jpg?iar=1&sc=1&thn=1&w=425&rev=86bbf38f02654e65bf8dc9fcc2f16842&hash=B826D1F515BCEE8A15633C05B441ADF4",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/78210-lakes-of-mount-dora/782100000-lakes-of-mount-dora-40/a3db/0014-3963-kennebunk-loop/cropped_0000_desmond_ele_b_cs6.jpg?iar=1&sc=1&thn=1&w=425&rev=86bbf38f02654e65bf8dc9fcc2f16842&hash=B826D1F515BCEE8A15633C05B441ADF4"
-          ]
-        },
         {
           "lot": "947",
           "address": "3945 Kennebunk Loop",
@@ -29152,6 +29157,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/78210-lakes-of-mount-dora/782100000-lakes-of-mount-dora-40/f301/0016-3959-kennebunk-loop/milton_ele_b_without_stone_cs3_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=3c4a9446db274b04a33dc1664233868c&hash=C109979BFB57A56721A6746D4B86B583",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/78210-lakes-of-mount-dora/782100000-lakes-of-mount-dora-40/f301/0016-3959-kennebunk-loop/milton_ele_b_without_stone_cs3_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=3c4a9446db274b04a33dc1664233868c&hash=C109979BFB57A56721A6746D4B86B583"
+          ]
+        },
+        {
+          "lot": "938",
+          "address": "3963 Kennebunk Loop",
+          "plan": "",
+          "price": 387990,
+          "priceLabel": "$387,990",
+          "beds": 3,
+          "homeSlug": "3963-kennebunk-loop",
+          "sourceUrl": "https://www.drhorton.com/florida/lake-county/mount-dora/lakes-of-mount-dora/qmis/3963-kennebunk-loop",
+          "baths": "2",
+          "sqft": "1,732",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/78210-lakes-of-mount-dora/782100000-lakes-of-mount-dora-40/a3db/0014-3963-kennebunk-loop/cropped_0000_desmond_ele_b_cs6.jpg?iar=1&sc=1&thn=1&w=425&rev=86bbf38f02654e65bf8dc9fcc2f16842&hash=B826D1F515BCEE8A15633C05B441ADF4",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/78210-lakes-of-mount-dora/782100000-lakes-of-mount-dora-40/a3db/0014-3963-kennebunk-loop/cropped_0000_desmond_ele_b_cs6.jpg?iar=1&sc=1&thn=1&w=425&rev=86bbf38f02654e65bf8dc9fcc2f16842&hash=B826D1F515BCEE8A15633C05B441ADF4"
           ]
         },
         {
@@ -29582,7 +29605,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "lecanto-preserve",
@@ -29869,7 +29892,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "lennar-orlando-kissimmee-lennar-at-esplanade-single-family-collection",
@@ -30154,7 +30177,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "lennar-tampa-manatee-new-port-richey-longleaf-the-havens",
@@ -30750,7 +30773,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "marion-oaks-spot-lots",
@@ -31005,7 +31028,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:50:19.264Z"
+      "checkedAt": "2026-12-31T20:44:48.970Z"
     },
     {
       "slug": "lennar-ocala-ocala-marion-oaks",
@@ -31801,7 +31824,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:50:19.264Z"
+      "checkedAt": "2026-12-31T20:44:48.970Z"
     },
     {
       "slug": "lennar-orlando-groveland-meadow-pointe-classic-collection",
@@ -32141,9 +32164,7 @@
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38971-millstone/389710000-millstone/3emb/0147-1514-las-palmas-street/32_nursery.jpg?as=1&w=1280&rev=8f5dfa6a21c949d4ae7649e38c114490&hash=9F167D7E016E5A9D1B07529D19B86C3E",
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38971-millstone/389710000-millstone/3emb/harper_ele_c_cs1_revised.jpg?as=1&w=1280&rev=c7d295ec18924f77b960f8cbd428693c&hash=E4AED0B574258E863A69593664E3A2B6",
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-orlando-west-city/38971-millstone/389710000-millstone/3emb/harper_cg_drh_west_page_2.png?as=1&w=1280&rev=b09918af893c411aa0aeab25d17dde24&hash=1B4C45DAF83C5BEEAB958002D2F6DDF6"
-          ],
-          "incentive": 2000,
-          "incentiveLabel": "(2,000)"
+          ]
         },
         {
           "lot": "141",
@@ -32408,7 +32429,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "lennar-tampa-manatee-san-antonio-mirada-active-adult-active-adult-lagoon-villas",
@@ -32721,7 +32742,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "mockingbird-reserve-at-winding-oaks",
@@ -33281,7 +33302,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:50:19.264Z"
+      "checkedAt": "2026-12-31T20:44:48.970Z"
     },
     {
       "slug": "lennar-tampa-manatee-new-port-richey-new-port-corners-classic-collection",
@@ -34873,7 +34894,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "northridge",
@@ -35103,7 +35124,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "two-rivers",
@@ -35371,7 +35392,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "lennar-jacksonville-st-augustine-jacksonville-oak-hill-village-townhomes",
@@ -35536,7 +35557,7 @@
       "slug": "oaks-preserve",
       "name": "Oaks Preserve",
       "address": "5131 SW 51st Road, Gainesville, FL 32608",
-      "availableCount": 4,
+      "availableCount": 3,
       "lowestPrice": 375990,
       "highestPrice": 419990,
       "beds": [
@@ -35609,24 +35630,6 @@
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34783-oaks-preserve/974710000-oaks-preserve-50s-exp/4ehb/0057-5354-sw-52nd-court/11_hayden_bedroom5.png?as=1&w=1280&rev=d37be8d63e9f46499dcb7302be376cec&hash=3F1D2D87D75FF31C99DB31A52CC7208B",
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34783-oaks-preserve/974710000-oaks-preserve-50s-exp/4ehb/0057-5354-sw-52nd-court/12_hayden_bathroom3.png?as=1&w=1280&rev=b6d7614506144797be6dc86894d078e0&hash=E575788C612334437AF81D96D4E1F280",
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34783-oaks-preserve/974710000-oaks-preserve-50s-exp/4ehb/0057-5354-sw-52nd-court/13_hayden_bedroom3.png?as=1&w=1280&rev=ae8458846c1048659a386a69a486941d&hash=44D0E9EB8F90FD8028A58920114059D6"
-          ]
-        },
-        {
-          "lot": "248",
-          "address": "5428 SW 55th Terrace",
-          "plan": "",
-          "price": 414890,
-          "priceLabel": "$414,890",
-          "beds": 4,
-          "homeSlug": "5428-sw-55th-terrace",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/gainesville/oaks-preserve/qmis/5428-sw-55th-terrace",
-          "baths": "3",
-          "sqft": "1,956",
-          "story": "1",
-          "garage": "3",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34783-oaks-preserve/975120000-oaks-preserve-60s-exp/5emb/0011-5428-sw-55th-terrace/madison-js-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=8ae12787b95e4b0b9382651361dd1d44&hash=E275FB073ABA7F60D042F9409799CA3D",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34783-oaks-preserve/975120000-oaks-preserve-60s-exp/5emb/0011-5428-sw-55th-terrace/madison-js-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=8ae12787b95e4b0b9382651361dd1d44&hash=E275FB073ABA7F60D042F9409799CA3D"
           ]
         },
         {
@@ -36081,38 +36084,20 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "ocala-crossings-south",
       "name": "Ocala Crossings South",
       "address": "8717 SW 46th Terrace, Ocala, FL 34476",
-      "availableCount": 4,
+      "availableCount": 2,
       "lowestPrice": 305990,
-      "highestPrice": 345070,
+      "highestPrice": 330070,
       "beds": [
         4,
         5
       ],
       "lots": [
-        {
-          "lot": "6",
-          "address": "4596 SW 89Th Lane",
-          "plan": "",
-          "price": 345070,
-          "priceLabel": "$345,070",
-          "beds": 5,
-          "homeSlug": "4596-sw-89th-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-crossings-south/qmis/4596-sw-89th-lane",
-          "baths": "3",
-          "sqft": "2,605",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/974410000-ocala-crossings-50-exp/4ehb/0234-4596-sw-89th-lane/hayden-k-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=14ba1a2780524d52a81d36dcd0422a9d&hash=8E00DEAC8305240970A61DA20F1FA4CC",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/974410000-ocala-crossings-50-exp/4ehb/0234-4596-sw-89th-lane/hayden-k-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=14ba1a2780524d52a81d36dcd0422a9d&hash=8E00DEAC8305240970A61DA20F1FA4CC"
-          ]
-        },
         {
           "lot": "14",
           "address": "9062 SW 47th Ct",
@@ -36152,24 +36137,6 @@
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/347360000-ocala-crossings-40-exp---bfs/3eeb/0196-9062-sw-47th-ct/24_elston_bedroom4.jpg?as=1&w=1280&rev=674e6df642464ab9a0a2c4e5035547fd&hash=E4FA4A6D820CEECFC5C5D3E757CFD450",
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/347360000-ocala-crossings-40-exp---bfs/3eeb/0196-9062-sw-47th-ct/25_elston_laundry_room.jpg?as=1&w=1280&rev=30b635586bc54873bf64f6599c27de70&hash=F6DC3ADA3FDE29AA0335C00FD019A337",
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/347360000-ocala-crossings-40-exp---bfs/3eeb/0196-9062-sw-47th-ct/26_elston_patio.jpg?as=1&w=1280&rev=df430fafb63b4f9bad3a76e2d2351e62&hash=91C19EB858C9E1A4CAE0ED543B482B0F"
-          ]
-        },
-        {
-          "lot": "6",
-          "address": "9081 SW 47th Ct",
-          "plan": "",
-          "price": 330070,
-          "priceLabel": "$330,070",
-          "beds": 5,
-          "homeSlug": "9081-sw-47th-ct",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/ocala-crossings-south/qmis/9081-sw-47th-ct",
-          "baths": "3",
-          "sqft": "2,447",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/347360000-ocala-crossings-40-exp---bfs/3efb/0203-9081-sw-47th-ct/robie-h-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=2701490ac4bf4506b04e0b2f5a8d861c&hash=38AC16549DF8FD7B205D74623196117F",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34736-ocala-crossings-south/347360000-ocala-crossings-40-exp---bfs/3efb/0203-9081-sw-47th-ct/robie-h-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=2701490ac4bf4506b04e0b2f5a8d861c&hash=38AC16549DF8FD7B205D74623196117F"
           ]
         },
         {
@@ -36446,7 +36413,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:50:19.264Z"
+      "checkedAt": "2026-12-31T20:44:48.970Z"
     },
     {
       "slug": "ocala-preserve",
@@ -37099,7 +37066,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:50:19.264Z"
+      "checkedAt": "2026-12-31T20:44:48.970Z"
     },
     {
       "slug": "orange-bend-ranch",
@@ -37168,7 +37135,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "lennar-tampa-manatee-plant-city-park-east-the-manors",
@@ -37747,7 +37714,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "lennar-orlando-eustis-pine-meadows-estate-key-collection",
@@ -38947,7 +38914,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "preston-cove",
@@ -39650,7 +39617,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "lennar-tampa-manatee-parrish-prosperity-lakes-classic-collection",
@@ -42614,7 +42581,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:50:19.264Z"
+      "checkedAt": "2026-12-31T20:44:48.970Z"
     },
     {
       "slug": "riverside-terrace",
@@ -42870,7 +42837,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "ruskin-preserve",
@@ -42970,7 +42937,13 @@
         {
           "slug": "e303",
           "name": "Elston II",
+          "startingLabel": "Starting in the $400s",
           "sourceUrl": "https://www.drhorton.com/florida/tampa/ruskin/ruskin-preserve/floor-plans/e303",
+          "beds": 4,
+          "baths": "2.5",
+          "sqft": "2,305",
+          "story": "2",
+          "garage": "2",
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39419-ruskin-preserve/394190000-ruskin-preserve-40s-exp/e303/fl_tampanorth_drhorton_elstonii_g_nocl.jpg?as=1&w=425&rev=bc5093a1d63046edb5f9d4a00c7c3408&hash=0AFDBA9ABAEC97313A2757AF70040A3F",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39419-ruskin-preserve/394190000-ruskin-preserve-40s-exp/e303/fl_tampanorth_drhorton_elstonii_g_nocl.jpg?as=1&w=425&rev=bc5093a1d63046edb5f9d4a00c7c3408&hash=0AFDBA9ABAEC97313A2757AF70040A3F"
@@ -43024,7 +42997,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "ruskin-preserve-townhomes",
@@ -43238,7 +43211,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "lennar-jacksonville-st-augustine-jacksonville-saddle-oaks-saddle-oaks-40s",
@@ -44614,7 +44587,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "sanctuary-at-citrus-park",
@@ -44948,7 +44921,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "lennar-orlando-clermont-sanctuary-at-wellness-ridge2-classic-collection",
@@ -45658,7 +45631,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "sandhill",
@@ -46245,7 +46218,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "lennar-tampa-manatee-dade-city-sandhill-the-estates-key",
@@ -49534,7 +49507,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "somerset-bay",
@@ -49797,7 +49770,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "lennar-tampa-manatee-riverview-south-creek-ascent-collection",
@@ -51921,7 +51894,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "sunset-hills",
@@ -52317,7 +52290,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "lennar-ocala-alachua-tara-baywood",
@@ -52510,7 +52483,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "lennar-ocala-alachua-tara-forest-east-tara-forest-east-50s",
@@ -53122,13 +53095,13 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "tara-vista",
       "name": "Tara Vista",
       "address": "4746 SW 69th Street, Gainesville, FL 32608",
-      "availableCount": 5,
+      "availableCount": 4,
       "lowestPrice": 249990,
       "highestPrice": 265990,
       "beds": [
@@ -53174,44 +53147,6 @@
           ],
           "incentive": 15080,
           "incentiveLabel": "(15,080)"
-        },
-        {
-          "lot": "208",
-          "address": "4803 SW 69th STREET",
-          "plan": "",
-          "price": 265990,
-          "priceLabel": "$265,990",
-          "beds": 3,
-          "homeSlug": "4803-sw-69th-street",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/gainesville/tara-vista/qmis/4803-sw-69th-street",
-          "baths": "2.5",
-          "sqft": "1,458",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97474-tara-vista/974740000-tara-vista/t20a/0208-4803-sw-69th-street/pearson-6_unit-th-modern1-gen3-elev_day.jpg?as=1&w=1280&rev=d9d280392ef3436a85e4267b8636df81&hash=76530F397CE03B0EF1A55CC5D40B3FDE",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97474-tara-vista/974740000-tara-vista/t20a/0208-4803-sw-69th-street/pearson-6_unit-th-modern1-gen3-elev_day.jpg?as=1&w=1280&rev=d9d280392ef3436a85e4267b8636df81&hash=76530F397CE03B0EF1A55CC5D40B3FDE",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97474-tara-vista/974740000-tara-vista/t20a/0208-4803-sw-69th-street/1_pearson_entry.jpg?as=1&w=1280&rev=fa670944420248b1a3b793e6417e8725&hash=7B8550CA00BE246C51F19560F1A424D6",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97474-tara-vista/974740000-tara-vista/t20a/0208-4803-sw-69th-street/2_pearson_kitchen5.jpg?as=1&w=1280&rev=026a2fa18d48406380e23a743d9c43fe&hash=0D4B4993EF0B882646FAD3B27E2D5B9A",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97474-tara-vista/974740000-tara-vista/t20a/0208-4803-sw-69th-street/3_pearson_kitchen4.jpg?as=1&w=1280&rev=4e55c0368b234e05984ca5ed9a61b7c9&hash=F30842548A7238E5A4258791A6946499",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97474-tara-vista/974740000-tara-vista/t20a/0208-4803-sw-69th-street/4_pearson_kitchen.jpg?as=1&w=1280&rev=70a6f9371cb84df7b18dadc018f65a08&hash=5EA6B37FCB1B4D2255C3D6308A173583",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97474-tara-vista/974740000-tara-vista/t20a/0208-4803-sw-69th-street/5_pearson_kitchen3.jpg?as=1&w=1280&rev=77136ea2357248e2b5ec1bbc971ec687&hash=5B057AA6A98F9655195F58D2E06A35DD",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97474-tara-vista/974740000-tara-vista/t20a/0208-4803-sw-69th-street/6_pearson_kitchen2.jpg?as=1&w=1280&rev=3af33c6fb4794597ba02abf3d13b08a4&hash=FE324618508384263F83DA92464C1863",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97474-tara-vista/974740000-tara-vista/t20a/0208-4803-sw-69th-street/7_pearson_dining_room3.jpg?as=1&w=1280&rev=491494c9711d4a85baef22e6fd4e8d45&hash=4FAB88DAA651BE207E26685AAEFD1671",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97474-tara-vista/974740000-tara-vista/t20a/0208-4803-sw-69th-street/8_pearson_dining_room4.jpg?as=1&w=1280&rev=dd13d81c14b14b948c1869cd0c91cd4a&hash=A2647F86562519A9583B8B8C7EDA5F50",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97474-tara-vista/974740000-tara-vista/t20a/0208-4803-sw-69th-street/9_pearson_dining_room.jpg?as=1&w=1280&rev=d4d80d16cd1c421a935d5c503dab9e13&hash=21B30DB56FB733E928B4CA1976BCEBAC",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97474-tara-vista/974740000-tara-vista/t20a/0208-4803-sw-69th-street/10_pearson_living_room.png?as=1&w=1280&rev=064f997c4a7d4ed5b05d6aff9abf3d02&hash=6AC112656183544658E7BE658C4F63DD",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97474-tara-vista/974740000-tara-vista/t20a/0208-4803-sw-69th-street/11_pearson_living_room3.jpg?as=1&w=1280&rev=d6ccab54d9f548728c558d47490882d8&hash=3D5F6643654491719E004EEBD55B97BA",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97474-tara-vista/974740000-tara-vista/t20a/0208-4803-sw-69th-street/12pearson_living_room2.jpg?as=1&w=1280&rev=08a246aa1f234830ad7851a27cfffe2c&hash=ED75B20FCA0269800433A0E72C8CA37D",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97474-tara-vista/974740000-tara-vista/t20a/0208-4803-sw-69th-street/13_pearson_owners_suite.png?as=1&w=1280&rev=7e219691de084c419beb425f99e97857&hash=C6E3FA14C31A76220B2DA40BD22218C6",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97474-tara-vista/974740000-tara-vista/t20a/0208-4803-sw-69th-street/14_pearson_owners_suite2.jpg?as=1&w=1280&rev=e6989f188b10444cbb07709cd0ec6b56&hash=AAB8340ABC8CA44D195FF68A562139FD",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97474-tara-vista/974740000-tara-vista/t20a/0208-4803-sw-69th-street/15_pearson_owners_ensuite_bathroom.jpg?as=1&w=1280&rev=c0ed8798b06c444faec105262d1adb73&hash=D86ECF1ACBC986F7EA6859542AF16569",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97474-tara-vista/974740000-tara-vista/t20a/0208-4803-sw-69th-street/16_pearson_bedroom2.jpg?as=1&w=1280&rev=d06b6a7da6dc4c309baf0ea38fb08dc3&hash=D16A1C2B9DC6E33C5F106E52FF01DD37",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97474-tara-vista/974740000-tara-vista/t20a/0208-4803-sw-69th-street/17_pearson_bedroom3.jpg?as=1&w=1280&rev=ee1af5ca6cff41559d5c065be235f729&hash=B80E5D59BCACCD33F3C847F2B1C9BE19",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97474-tara-vista/974740000-tara-vista/t20a/0208-4803-sw-69th-street/18_pearson_bathroom2.jpg?as=1&w=1280&rev=5e8d2bc6d89345e7b69c7863b1ad4ad5&hash=393464C7B5109A27BD67B57BA5D3CEF0",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97474-tara-vista/974740000-tara-vista/t20a/0208-4803-sw-69th-street/19_pearson_laundry_room.jpg?as=1&w=1280&rev=8d2eb723a5f84cbf870ff8ef668d90b0&hash=88B566B0A9BED4581C25D4AB1AD54F29",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97474-tara-vista/974740000-tara-vista/t20a/0208-4803-sw-69th-street/20_pearson_patio.png?as=1&w=1280&rev=e9ce4eb2155042d4bdcb20911e84cd3a&hash=13728DD8B9CA09BD322864A06B3E64FE"
-          ]
         },
         {
           "lot": "207",
@@ -53402,7 +53337,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "tartan-farms-at-winding-oaks",
@@ -54100,7 +54035,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:50:19.264Z"
+      "checkedAt": "2026-12-31T20:44:48.970Z"
     },
     {
       "slug": "lennar-orlando-saint-cloud-the-glades-at-crossprairie-arbor-alley-collection",
@@ -55002,7 +54937,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:50:19.264Z"
+      "checkedAt": "2026-12-31T20:44:48.970Z"
     },
     {
       "slug": "lennar-ocala-williston-townes-of-williston",
@@ -55492,7 +55427,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "towns-at-waterside",
@@ -55612,7 +55547,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "towns-at-woodsdale",
@@ -56075,7 +56010,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "towns-at-woodsdale-villas",
@@ -56130,7 +56065,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "lennar-ocala-alachua-trailhead-landing-trailhead-landing-50s",
@@ -56642,7 +56577,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "lennar-jacksonville-st-augustine-yulee-tributary-lakeview-at-tributary-50s",
@@ -57413,7 +57348,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "lennar-tampa-manatee-wesley-chapel-twinflowers-the-estates",
@@ -57783,7 +57718,7 @@
       "slug": "twisted-oaks",
       "name": "Twisted Oaks",
       "address": "3181 Canopy Oak Blvd., Wildwood, FL 34785",
-      "availableCount": 26,
+      "availableCount": 23,
       "lowestPrice": 199990,
       "highestPrice": 407990,
       "beds": [
@@ -58056,24 +57991,6 @@
           ]
         },
         {
-          "lot": "280",
-          "address": "3022 Biltmore Lane",
-          "plan": "",
-          "price": 254990,
-          "priceLabel": "$254,990",
-          "beds": 3,
-          "homeSlug": "3022-biltmore-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/wildwood/twisted-oaks/qmis/3022-biltmore-lane",
-          "baths": "2",
-          "sqft": "1,504",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974480000-twisted-oaks---sumter-40s-exp/3eab/0063-3022-biltmore-lane/allex-c-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=a5dad2b95e7a4658a3acdaafe64f509c&hash=656B24619B700BCEF54B9B69933FAE56",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974480000-twisted-oaks---sumter-40s-exp/3eab/0063-3022-biltmore-lane/allex-c-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=a5dad2b95e7a4658a3acdaafe64f509c&hash=656B24619B700BCEF54B9B69933FAE56"
-          ]
-        },
-        {
           "lot": "229",
           "address": "8766 Pinecrest Trail",
           "plan": "",
@@ -58089,59 +58006,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3bb/0019-8766-pinecrest-trail/fl_west_florida_dr_horton_freedom_bowen_b_.jpg?iar=1&sc=1&thn=1&w=425&rev=f9ecbe4948cb449b96595786d4eee95f&hash=CBC8D3A9A6BF85C5EA80065C67385C8B",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3bb/0019-8766-pinecrest-trail/fl_west_florida_dr_horton_freedom_bowen_b_.jpg?iar=1&sc=1&thn=1&w=425&rev=f9ecbe4948cb449b96595786d4eee95f&hash=CBC8D3A9A6BF85C5EA80065C67385C8B"
-          ]
-        },
-        {
-          "lot": "281",
-          "address": "3018 Biltmore Lane",
-          "plan": "",
-          "price": 269990,
-          "priceLabel": "$269,990",
-          "beds": 4,
-          "homeSlug": "3018-biltmore-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/wildwood/twisted-oaks/qmis/3018-biltmore-lane",
-          "baths": "2",
-          "sqft": "1,665",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974480000-twisted-oaks---sumter-40s-exp/3emb/0064-3018-biltmore-lane/harper-c-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=b6ff84d253bd413db4f29305e60019da&hash=65C67ACF812164C76AE9E79006074B10",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974480000-twisted-oaks---sumter-40s-exp/3emb/0064-3018-biltmore-lane/harper-c-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=b6ff84d253bd413db4f29305e60019da&hash=65C67ACF812164C76AE9E79006074B10"
-          ]
-        },
-        {
-          "lot": "238",
-          "address": "8625 Pinecrest Trail",
-          "plan": "",
-          "price": 269990,
-          "priceLabel": "$269,990",
-          "beds": 2,
-          "homeSlug": "8625-pinecrest-trail",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/wildwood/twisted-oaks/qmis/8625-pinecrest-trail",
-          "baths": "2",
-          "sqft": "1,614",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3jb/0021-8625-pinecrest-trail/jennings-_d_no_hardware_.jpg?as=1&w=1280&rev=999f4bd7841542ed9f1dc93062cbae04&hash=8F346E32E4FB0376C11E0C4B92536380",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3jb/0021-8625-pinecrest-trail/jennings-_d_no_hardware_.jpg?as=1&w=1280&rev=999f4bd7841542ed9f1dc93062cbae04&hash=8F346E32E4FB0376C11E0C4B92536380",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3jb/0021-8625-pinecrest-trail/1_jennings_entry.jpg?as=1&w=1280&rev=3e87ae8dc0d742009480fdad8ac5a19e&hash=B23EE3AC24DBDD9EDF3102CA001A4B78",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3jb/0021-8625-pinecrest-trail/3_jennings_kitchen.jpg?as=1&w=1280&rev=14d15b2bf6dd4f3bb9b258b87fdf7c11&hash=C7615EE2503CAB9D299060DDC801F582",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3jb/0021-8625-pinecrest-trail/4_jennings_kitchen.jpg?as=1&w=1280&rev=4668ccdc07274f4f979694b468831e83&hash=0C92AEE19FF8221A59A7230BEB293B01",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3jb/0021-8625-pinecrest-trail/5_jennings_kitchen.jpg?as=1&w=1280&rev=18f119acc111440d8fe1f2ada5a592a3&hash=CE06C5B4C58A9A426C37BE8C5980FFF9",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3jb/0021-8625-pinecrest-trail/6_jennings_living_room.jpg?as=1&w=1280&rev=75274153d73f425dae5bd6fa85b8ed70&hash=9EFAC05B64D69A85B6A73435C6A426C1",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3jb/0021-8625-pinecrest-trail/8_jennings_dining_room.jpg?as=1&w=1280&rev=43bd1a81fe1642f484657032ba1edfd5&hash=6C1AF6D43EBCCC2265DDB20B1420081B",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3jb/0021-8625-pinecrest-trail/10_jennings_living_room.jpg?as=1&w=1280&rev=0951181052f345db9622c359c4d1a8d0&hash=2F85A499139F378F23C46728845E2C0A",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3jb/0021-8625-pinecrest-trail/11_jennings_living_room.jpg?as=1&w=1280&rev=93f28fa944fe4833971e6ec4bd6718b7&hash=BE6091D6DD3738AAEC98F3698A32910A",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3jb/0021-8625-pinecrest-trail/12_jennings_living_room.jpg?as=1&w=1280&rev=2a2f2a72bbc844b2a0dd81560e929217&hash=66F7E08F4000BED45D86C2B5491412C1",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3jb/0021-8625-pinecrest-trail/13_jennings_living_room.jpg?as=1&w=1280&rev=d45e25e098b247e5b7f4f736dc322a61&hash=356E87C668CAC67B2E3560260CB0D8A5",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3jb/0021-8625-pinecrest-trail/14_jennings_owners_suite.jpg?as=1&w=1280&rev=165a61124f1b466a9b83d3a3490812d6&hash=8F5499A32A0748294C7BBBC386983070",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3jb/0021-8625-pinecrest-trail/17_jennings_owners_ensuite_bathroom.jpg?as=1&w=1280&rev=3c4adac31243424e882dfb2a8b64cff7&hash=0AE9E16F6631CB62FB2D3201416E4AB2",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3jb/0021-8625-pinecrest-trail/18_jennings_flex_room.jpg?as=1&w=1280&rev=9766932b79b94d6bb2ff3ac38c2e8691&hash=45D4DDD304506BEBE3CCF75511788DD6",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3jb/0021-8625-pinecrest-trail/19_jennings_flex_room.jpg?as=1&w=1280&rev=6303b2e50c574e2391fff34fb07e683c&hash=A75D8309375C318065D56F867638443E",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3jb/0021-8625-pinecrest-trail/20_jennings_bedroom2.jpg?as=1&w=1280&rev=dfb7c2c1134d4b20be80f21bd76e5a21&hash=E13103FFF74C1F893841E4597B383838",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3jb/0021-8625-pinecrest-trail/21_jennings_bathroom2.jpg?as=1&w=1280&rev=f16f456ac4a64e44bb14caae133a25be&hash=526862A1B93EAB960FCC8BC8370B20C2",
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3jb/0021-8625-pinecrest-trail/22_jennings_lanai.jpg?as=1&w=1280&rev=ce6e945d6243444aaba85b7e1e682b27&hash=6EA9D376A62531EEF491238A7B28AAA2"
           ]
         },
         {
@@ -59276,7 +59140,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "lennar-tampa-manatee-zephyrhills-two-rivers-the-estates",
@@ -60241,9 +60105,7 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38888-villamar/389290000-villamar-40s-ph3-3-6/e302/0139-4129-giorgio-drive/allex_d_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=57450d14193f41328c6fdbf9dadcd5cd&hash=F703DBB24BF5E2EFBAA047FDC17C2241",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38888-villamar/389290000-villamar-40s-ph3-3-6/e302/0139-4129-giorgio-drive/allex_d_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=57450d14193f41328c6fdbf9dadcd5cd&hash=F703DBB24BF5E2EFBAA047FDC17C2241"
-          ],
-          "incentive": 10000,
-          "incentiveLabel": "(10,000)"
+          ]
         },
         {
           "lot": "284",
@@ -60532,7 +60394,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "vineland-reserve",
@@ -60718,7 +60580,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "lennar-tampa-manatee-dade-city-vista-walk-majors-collection",
@@ -61361,7 +61223,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "waterleigh",
@@ -62011,7 +61873,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "lennar-orlando-saint-cloud-waterlin-classic-collection",
@@ -62532,7 +62394,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "lennar-orlando-groveland-waterstone-cottage-collection",
@@ -64474,7 +64336,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "lennar-ocala-ocala-whisper-woods",
@@ -64574,7 +64436,7 @@
       "slug": "willowbrook-south",
       "name": "Willowbrook South",
       "address": "2815 Adeline Ave, Winter Haven, FL 33881",
-      "availableCount": 6,
+      "availableCount": 7,
       "lowestPrice": 272490,
       "highestPrice": 315990,
       "beds": [
@@ -64637,6 +64499,24 @@
           ]
         },
         {
+          "lot": "72",
+          "address": "2766 Adeline Ave",
+          "plan": "",
+          "price": 315990,
+          "priceLabel": "$315,990",
+          "beds": 4,
+          "homeSlug": "2766-adeline-ave",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/willowbrook-south/qmis/2766-adeline-ave",
+          "baths": "2",
+          "sqft": "1,828",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/36223-willowbrook-south/362230000-willowbrook-south/4ebb/0072-2766-adeline-ave/cali_g_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=b7b1fbef2df140fea7b749713a736291&hash=2339AE2924A5B296C0FE50E1A43BE4F5",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/36223-willowbrook-south/362230000-willowbrook-south/4ebb/0072-2766-adeline-ave/cali_g_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=b7b1fbef2df140fea7b749713a736291&hash=2339AE2924A5B296C0FE50E1A43BE4F5"
+          ]
+        },
+        {
           "lot": "14",
           "address": "2767 Adeline Ave",
           "plan": "",
@@ -64676,8 +64556,8 @@
           "lot": "59",
           "address": "3516 Henry Lane",
           "plan": "",
-          "price": 292140,
-          "priceLabel": "$292,140",
+          "price": 290490,
+          "priceLabel": "$290,490",
           "beds": 4,
           "homeSlug": "3516-henry-lane",
           "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/willowbrook-south/qmis/3516-henry-lane",
@@ -64841,7 +64721,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "woodcreek",
@@ -65557,7 +65437,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "woodcreek-townhomes",
@@ -65850,7 +65730,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:56:28.597Z"
+      "checkedAt": "2026-12-31T20:51:17.037Z"
     },
     {
       "slug": "lennar-orlando-dundee-woodland-ranch-estates-majors-collection",
@@ -66047,9 +65927,9 @@
       "slug": "wynnstone",
       "name": "Wynnstone",
       "address": "5787 Mountain Road, Davenport, FL 33837",
-      "availableCount": 3,
+      "availableCount": 6,
       "lowestPrice": 341990,
-      "highestPrice": 406490,
+      "highestPrice": 411490,
       "beds": [
         3,
         4,
@@ -66057,39 +65937,39 @@
       ],
       "lots": [
         {
-          "lot": "31",
-          "address": "4795 Rolling Lake Lane",
+          "lot": "41",
+          "address": "4755 Rolling Lake Lane",
           "plan": "",
-          "price": 378490,
-          "priceLabel": "$378,490",
+          "price": 380490,
+          "priceLabel": "$380,490",
           "beds": 4,
-          "homeSlug": "4795-rolling-lake-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/wynnstone/qmis/4795-rolling-lake-lane",
+          "homeSlug": "4755-rolling-lake-lane",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/wynnstone/qmis/4755-rolling-lake-lane",
           "baths": "2.5",
           "sqft": "1,866",
           "story": "2",
           "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/e315/0117-4795-rolling-lake-lane/1866_e315_crestview_ele_b_8-8_inch_without_stone_cs_c4_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=3847df286cc5433d84872016b22850a2&hash=581E30D9766E98528B669B95DE874D61",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/e315/0127-4755-rolling-lake-lane/crestview_c.jpg?iar=1&sc=1&thn=1&w=425&rev=0d894caeeb2e4b9da8bd14016240b8d7&hash=6872F2ED8627B6F6289A96EE385C158C",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/e315/0117-4795-rolling-lake-lane/1866_e315_crestview_ele_b_8-8_inch_without_stone_cs_c4_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=3847df286cc5433d84872016b22850a2&hash=581E30D9766E98528B669B95DE874D61"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/e315/0127-4755-rolling-lake-lane/crestview_c.jpg?iar=1&sc=1&thn=1&w=425&rev=0d894caeeb2e4b9da8bd14016240b8d7&hash=6872F2ED8627B6F6289A96EE385C158C"
           ]
         },
         {
-          "lot": "42",
-          "address": "4751 Rolling Lake Lane",
+          "lot": "39",
+          "address": "4763 Rolling Lake Lane",
           "plan": "",
-          "price": 406490,
-          "priceLabel": "$406,490",
-          "beds": 5,
-          "homeSlug": "4751-rolling-lake-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/wynnstone/qmis/4751-rolling-lake-lane",
-          "baths": "3",
-          "sqft": "2,447",
+          "price": 382490,
+          "priceLabel": "$382,490",
+          "beds": 4,
+          "homeSlug": "4763-rolling-lake-lane",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/wynnstone/qmis/4763-rolling-lake-lane",
+          "baths": "2.5",
+          "sqft": "1,866",
           "story": "2",
           "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/robie_g_cropped_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=33781448d11740b5830e1e8d01efa603&hash=CF778F5E70D5771E0A505F49CD24144D",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/e315/0125-4763-rolling-lake-lane/_0000_1866_e315_crestview_ele_f_8-8_inch_cs_c7.jpg?iar=1&sc=1&thn=1&w=425&rev=8fdaa73eb3044ec7885e062b55ea1a9c&hash=F0E4042DADF319626D031D3DACA31279",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/robie_g_cropped_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=33781448d11740b5830e1e8d01efa603&hash=CF778F5E70D5771E0A505F49CD24144D"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/e315/0125-4763-rolling-lake-lane/_0000_1866_e315_crestview_ele_f_8-8_inch_cs_c7.jpg?iar=1&sc=1&thn=1&w=425&rev=8fdaa73eb3044ec7885e062b55ea1a9c&hash=F0E4042DADF319626D031D3DACA31279"
           ]
         },
         {
@@ -66105,9 +65985,63 @@
           "sqft": "1,504",
           "story": "1",
           "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/3eab/0120-4783-rolling-lake-lane/allex_c.jpg?iar=1&sc=1&thn=1&w=425&rev=2fa1c3a0e4484c7d8f169328cc3f3716&hash=C710C0EBC4957C54FDB2DA9A35F30CD8",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/3eab/0120-4783-rolling-lake-lane/allex_c.jpg?iar=1&sc=1&thn=1&w=425&rev=61cf8c5e88d7466a8e75baaf6e5487be&hash=D562F62D722DC90108CEEB16DFFE5812",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/3eab/0120-4783-rolling-lake-lane/allex_c.jpg?iar=1&sc=1&thn=1&w=425&rev=2fa1c3a0e4484c7d8f169328cc3f3716&hash=C710C0EBC4957C54FDB2DA9A35F30CD8"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/3eab/0120-4783-rolling-lake-lane/allex_c.jpg?iar=1&sc=1&thn=1&w=425&rev=61cf8c5e88d7466a8e75baaf6e5487be&hash=D562F62D722DC90108CEEB16DFFE5812"
+          ]
+        },
+        {
+          "lot": "33",
+          "address": "4787 Rolling Lake Lane",
+          "plan": "",
+          "price": 411490,
+          "priceLabel": "$411,490",
+          "beds": 5,
+          "homeSlug": "4787-rolling-lake-lane",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/wynnstone/qmis/4787-rolling-lake-lane",
+          "baths": "3",
+          "sqft": "2,447",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/3efb/0119-4787-rolling-lake-lane/robie_g_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=85b1061684d04265ba056a4e00d117de&hash=9FD15CC5A91F8E46B892C311D77F44CE",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/3efb/0119-4787-rolling-lake-lane/robie_g_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=85b1061684d04265ba056a4e00d117de&hash=9FD15CC5A91F8E46B892C311D77F44CE"
+          ]
+        },
+        {
+          "lot": "31",
+          "address": "4795 Rolling Lake Lane",
+          "plan": "",
+          "price": 378490,
+          "priceLabel": "$378,490",
+          "beds": 4,
+          "homeSlug": "4795-rolling-lake-lane",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/wynnstone/qmis/4795-rolling-lake-lane",
+          "baths": "2.5",
+          "sqft": "1,866",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/e315/0117-4795-rolling-lake-lane/1866_e315_crestview_ele_b_8-8_inch_without_stone_cs_c4_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=d304a0dc62aa438982f8e468074563ab&hash=CDEAADA52DF00DB46FBF399B8BD88076",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/e315/0117-4795-rolling-lake-lane/1866_e315_crestview_ele_b_8-8_inch_without_stone_cs_c4_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=d304a0dc62aa438982f8e468074563ab&hash=CDEAADA52DF00DB46FBF399B8BD88076"
+          ]
+        },
+        {
+          "lot": "9",
+          "address": "5149 Native Mile Loop",
+          "plan": "",
+          "price": 409990,
+          "priceLabel": "$409,990",
+          "beds": 5,
+          "homeSlug": "5149-native-mile-loop",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/wynnstone/qmis/5149-native-mile-loop",
+          "baths": "3",
+          "sqft": "2,447",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0270-5149-native-mile-loop/robie_h_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=ac370e25aa4144a5b2b302b31995f319&hash=9D1B441C1909ACE01F776012C819557A",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0270-5149-native-mile-loop/robie_h_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=ac370e25aa4144a5b2b302b31995f319&hash=9D1B441C1909ACE01F776012C819557A"
           ]
         }
       ],
@@ -66464,7 +66398,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     },
     {
       "slug": "wynwood",
@@ -66789,7 +66723,7 @@
       ],
       "builder": "drhorton",
       "source": "drhorton-public",
-      "checkedAt": "2026-12-30T23:54:20.104Z"
+      "checkedAt": "2026-12-31T20:49:00.306Z"
     }
   ]
 }

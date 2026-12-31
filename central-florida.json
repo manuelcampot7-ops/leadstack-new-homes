@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-30T23:54:20.104Z",
+  "updatedAt": "2026-12-31T20:49:00.306Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-30T23:54:20.104Z",
-  "photoCount": 440,
+  "publicUpdatedAt": "2026-12-31T20:49:00.306Z",
+  "photoCount": 441,
   "communities": [
     {
       "slug": "annabelle-estates",
@@ -953,9 +953,7 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/78221-boulevard-oaks/782210000-boulevard-oaks/e406/5012-211-skyfield-court/archer_ii_a_boulevard_oaks_only.jpg?iar=1&sc=1&thn=1&w=425&rev=20517445a1ec419a86385c60a446796c&hash=F12AB1A7BADE829C5C36FA944DA04624",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/78221-boulevard-oaks/782210000-boulevard-oaks/e406/5012-211-skyfield-court/archer_ii_a_boulevard_oaks_only.jpg?iar=1&sc=1&thn=1&w=425&rev=20517445a1ec419a86385c60a446796c&hash=F12AB1A7BADE829C5C36FA944DA04624"
-          ],
-          "incentive": 13590,
-          "incentiveLabel": "(13,590)"
+          ]
         },
         {
           "lot": "121",
@@ -1276,26 +1274,6 @@
       ],
       "lots": [
         {
-          "lot": "34",
-          "address": "2638 Olympic Court",
-          "plan": "",
-          "price": 291465,
-          "priceLabel": "$291,465",
-          "beds": 3,
-          "homeSlug": "2638-olympic-court",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/brentwood-townhomes/qmis/2638-olympic-court",
-          "baths": "2.5",
-          "sqft": "1,673",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38919-brentwood/389190000-brentwood-th/1673/0354-2638-olympic-court/exterior_4.jpg?iar=1&sc=1&thn=1&w=425&rev=e6b1bd80e2154338bc587e64cc8a523e&hash=79F35001EDEB83429878D428F0DC76B7",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38919-brentwood/389190000-brentwood-th/1673/0354-2638-olympic-court/exterior_4.jpg?iar=1&sc=1&thn=1&w=425&rev=e6b1bd80e2154338bc587e64cc8a523e&hash=79F35001EDEB83429878D428F0DC76B7"
-          ],
-          "incentive": 6025,
-          "incentiveLabel": "(6,025)"
-        },
-        {
           "lot": "32",
           "address": "1821 Wooden Street",
           "plan": "",
@@ -1383,6 +1361,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38919-brentwood/389190000-brentwood-th/1758/0275-1849-wooden-street/vale_exterior.jpg?iar=1&sc=1&thn=1&w=425&rev=05f2e8be524141c38cec20c11d8a4e03&hash=5BDFBA4AADA4B291475A463E22B790A2",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38919-brentwood/389190000-brentwood-th/1758/0275-1849-wooden-street/vale_exterior.jpg?iar=1&sc=1&thn=1&w=425&rev=05f2e8be524141c38cec20c11d8a4e03&hash=5BDFBA4AADA4B291475A463E22B790A2"
+          ]
+        },
+        {
+          "lot": "34",
+          "address": "2638 Olympic Court",
+          "plan": "",
+          "price": 291465,
+          "priceLabel": "$291,465",
+          "beds": 3,
+          "homeSlug": "2638-olympic-court",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/brentwood-townhomes/qmis/2638-olympic-court",
+          "baths": "2.5",
+          "sqft": "1,673",
+          "story": "2",
+          "garage": "1",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38919-brentwood/389190000-brentwood-th/1673/0354-2638-olympic-court/exterior_4.jpg?iar=1&sc=1&thn=1&w=425&rev=e6b1bd80e2154338bc587e64cc8a523e&hash=79F35001EDEB83429878D428F0DC76B7",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38919-brentwood/389190000-brentwood-th/1673/0354-2638-olympic-court/exterior_4.jpg?iar=1&sc=1&thn=1&w=425&rev=e6b1bd80e2154338bc587e64cc8a523e&hash=79F35001EDEB83429878D428F0DC76B7"
           ]
         }
       ],
@@ -2278,33 +2274,14 @@
       "slug": "cascades",
       "name": "Cascades",
       "address": "1301 Cascades Avenue, Davenport, FL 33837",
-      "availableCount": 3,
+      "availableCount": 4,
       "lowestPrice": 390470,
       "highestPrice": 435990,
       "beds": [
+        4,
         5
       ],
       "lots": [
-        {
-          "lot": "6",
-          "address": "4214 Bixby Bridge Place",
-          "plan": "",
-          "price": 392460,
-          "priceLabel": "$392,460",
-          "beds": 5,
-          "homeSlug": "4214-bixby-bridge-place",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/cascades/qmis/4214-bixby-bridge-place",
-          "baths": "3",
-          "sqft": "2,447",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38932-cascades-sf/389180000-cascades-sf-40s/3efb/0260-4214-bixby-bridge-place/cropped_0000_robie_h_.jpg?iar=1&sc=1&thn=1&w=425&rev=748d0afc70564f4c84f285ec85a7ffe4&hash=ED1C4D35F1A55294BFA715E8C362D137",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38932-cascades-sf/389180000-cascades-sf-40s/3efb/0260-4214-bixby-bridge-place/cropped_0000_robie_h_.jpg?iar=1&sc=1&thn=1&w=425&rev=748d0afc70564f4c84f285ec85a7ffe4&hash=ED1C4D35F1A55294BFA715E8C362D137"
-          ],
-          "incentive": 11530,
-          "incentiveLabel": "(11,530)"
-        },
         {
           "lot": "4",
           "address": "3994 Limeklin Falls Loop",
@@ -2324,6 +2301,24 @@
           ]
         },
         {
+          "lot": "6",
+          "address": "4214 Bixby Bridge Place",
+          "plan": "",
+          "price": 392460,
+          "priceLabel": "$392,460",
+          "beds": 5,
+          "homeSlug": "4214-bixby-bridge-place",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/cascades/qmis/4214-bixby-bridge-place",
+          "baths": "3",
+          "sqft": "2,447",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38932-cascades-sf/389180000-cascades-sf-40s/3efb/0260-4214-bixby-bridge-place/cropped_0000_robie_h_.jpg?iar=1&sc=1&thn=1&w=425&rev=748d0afc70564f4c84f285ec85a7ffe4&hash=ED1C4D35F1A55294BFA715E8C362D137",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38932-cascades-sf/389180000-cascades-sf-40s/3efb/0260-4214-bixby-bridge-place/cropped_0000_robie_h_.jpg?iar=1&sc=1&thn=1&w=425&rev=748d0afc70564f4c84f285ec85a7ffe4&hash=ED1C4D35F1A55294BFA715E8C362D137"
+          ]
+        },
+        {
           "lot": "5",
           "address": "4218 Bixby Bridge Place",
           "plan": "",
@@ -2339,6 +2334,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38932-cascades-sf/389180000-cascades-sf-40s/3efb/0259-4218-bixby-bridge-place/cropped_0004_robie_g.jpg?iar=1&sc=1&thn=1&w=425&rev=a06ca966c42a4d72994f0bd5d2ae962c&hash=47B6FBEE79ADE9EF09947543D65676C2",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38932-cascades-sf/389180000-cascades-sf-40s/3efb/0259-4218-bixby-bridge-place/cropped_0004_robie_g.jpg?iar=1&sc=1&thn=1&w=425&rev=a06ca966c42a4d72994f0bd5d2ae962c&hash=47B6FBEE79ADE9EF09947543D65676C2"
+          ]
+        },
+        {
+          "lot": "15",
+          "address": "4221 Bixby Bridge Place",
+          "plan": "",
+          "price": 391990,
+          "priceLabel": "$391,990",
+          "beds": 4,
+          "homeSlug": "4221-bixby-bridge-place",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/cascades/qmis/4221-bixby-bridge-place",
+          "baths": "2.5",
+          "sqft": "2,305",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38932-cascades-sf/389180000-cascades-sf-40s/e303/0251-4221-bixby-bridge-place/elston_h_cropped_mls.jpg?iar=1&sc=1&thn=1&w=425&rev=fe621e016b2a4e11bcdbb2ad899256f2&hash=8A7172EAA47DF6CAE1C1424D14466207",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38932-cascades-sf/389180000-cascades-sf-40s/e303/0251-4221-bixby-bridge-place/elston_h_cropped_mls.jpg?iar=1&sc=1&thn=1&w=425&rev=fe621e016b2a4e11bcdbb2ad899256f2&hash=8A7172EAA47DF6CAE1C1424D14466207"
           ]
         }
       ],
@@ -2729,6 +2742,21 @@
           ]
         },
         {
+          "slug": "4ebb",
+          "name": "Cali",
+          "startingLabel": "Starting in the $462s",
+          "sourceUrl": "https://www.drhorton.com/florida/seminole-county/sanford/concorde/floor-plans/4ebb",
+          "beds": 4,
+          "baths": "2",
+          "sqft": "1,828",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/38433-concorde-45s/384340000-concorde-55s/4ebb/1-1-caliexterior-elevationc.jpg?as=1&w=425&rev=12a9ae652c2a4d82a05b90833429f07c&hash=9F023348749C04E82D5E66C5BF4E3485",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/346-orlando-north/38433-concorde-45s/384340000-concorde-55s/4ebb/1-1-caliexterior-elevationc.jpg?as=1&w=425&rev=12a9ae652c2a4d82a05b90833429f07c&hash=9F023348749C04E82D5E66C5BF4E3485"
+          ]
+        },
+        {
           "slug": "4egb",
           "name": "Galen",
           "startingLabel": "Starting in the $483s",
@@ -2810,7 +2838,7 @@
       "name": "Crossroads at Kelly Park",
       "address": "5270 Marshelder Street, Apopka, FL 32712",
       "availableCount": 10,
-      "lowestPrice": 394997,
+      "lowestPrice": 412885,
       "highestPrice": 512990,
       "beds": [
         4,
@@ -2908,21 +2936,21 @@
           ]
         },
         {
-          "lot": "228",
-          "address": "5198 Blanket Flower Street",
+          "lot": "230",
+          "address": "5210 Blanket Flower Street",
           "plan": "",
-          "price": 394997,
-          "priceLabel": "$394,997",
+          "price": 412885,
+          "priceLabel": "$412,885",
           "beds": 4,
-          "homeSlug": "5198-blanket-flower-street",
-          "sourceUrl": "https://www.drhorton.com/florida/orange-county/apopka/crossroads-at-kelly-park/qmis/5198-blanket-flower-street",
+          "homeSlug": "5210-blanket-flower-street",
+          "sourceUrl": "https://www.drhorton.com/florida/orange-county/apopka/crossroads-at-kelly-park/qmis/5210-blanket-flower-street",
           "baths": "2",
           "sqft": "1,720",
           "story": "1",
           "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38468-crossroads-at-kelly-park/384690000-crossroads-at-kelly-park-42s/3rbb/0048-5198-blanket-flower-street/1_1_baldwinexterior_elevationa.jpg?iar=1&sc=1&thn=1&w=425&rev=ad6a811ee8e54d4280c2263d3e1aa215&hash=5B08C64643345C30D44840AADB4189DD",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38468-crossroads-at-kelly-park/384690000-crossroads-at-kelly-park-42s/3rbb/0050-5210-blanket-flower-street/1_1_baldwinexterior_elevationcstone.jpg?iar=1&sc=1&thn=1&w=425&rev=1b656f970d874d3896f56f3274417fbe&hash=3B0382ED2FA3CBA4693C1E9232D8C5FE",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38468-crossroads-at-kelly-park/384690000-crossroads-at-kelly-park-42s/3rbb/0048-5198-blanket-flower-street/1_1_baldwinexterior_elevationa.jpg?iar=1&sc=1&thn=1&w=425&rev=ad6a811ee8e54d4280c2263d3e1aa215&hash=5B08C64643345C30D44840AADB4189DD"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38468-crossroads-at-kelly-park/384690000-crossroads-at-kelly-park-42s/3rbb/0050-5210-blanket-flower-street/1_1_baldwinexterior_elevationcstone.jpg?iar=1&sc=1&thn=1&w=425&rev=1b656f970d874d3896f56f3274417fbe&hash=3B0382ED2FA3CBA4693C1E9232D8C5FE"
           ]
         },
         {
@@ -3421,8 +3449,8 @@
       "slug": "crosswinds-townhomes",
       "name": "Crosswinds Townhomes",
       "address": "2394 Aveeno Avenue, Haines City, FL 33844",
-      "availableCount": 7,
-      "lowestPrice": 257990,
+      "availableCount": 8,
+      "lowestPrice": 256990,
       "highestPrice": 264990,
       "beds": [
         3
@@ -3552,6 +3580,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38934-crosswinds/389340000-crosswinds-th/t20a/0215-2330-aveeno-avenue/hawthorne_pearson.jpg?iar=1&sc=1&thn=1&w=425&rev=2d45f3eb55f845e2b95a4de47cf7ee64&hash=9A71AE80170D196C82F3F998E8686297",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38934-crosswinds/389340000-crosswinds-th/t20a/0215-2330-aveeno-avenue/hawthorne_pearson.jpg?iar=1&sc=1&thn=1&w=425&rev=2d45f3eb55f845e2b95a4de47cf7ee64&hash=9A71AE80170D196C82F3F998E8686297"
+          ]
+        },
+        {
+          "lot": "1001",
+          "address": "2342 Aveeno Avenue",
+          "plan": "",
+          "price": 256990,
+          "priceLabel": "$256,990",
+          "beds": 3,
+          "homeSlug": "2342-aveeno-avenue",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/haines-city/crosswinds-townhomes/qmis/2342-aveeno-avenue",
+          "baths": "2.5",
+          "sqft": "1,464",
+          "story": "2",
+          "garage": "1",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38934-crosswinds/389340000-crosswinds-th/t20b/0212-2342-aveeno-avenue/_0006_1-web-or-mls-orlando_-_crosswinds_-_2394_aveeno_avenue_haines_city_fl_33844-001.jpg?iar=1&sc=1&thn=1&w=425&rev=7f3474bf924046b5973f17079026bb42&hash=DB18B218B1E24BE5FDF38C06B960363F",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38934-crosswinds/389340000-crosswinds-th/t20b/0212-2342-aveeno-avenue/_0006_1-web-or-mls-orlando_-_crosswinds_-_2394_aveeno_avenue_haines_city_fl_33844-001.jpg?iar=1&sc=1&thn=1&w=425&rev=7f3474bf924046b5973f17079026bb42&hash=DB18B218B1E24BE5FDF38C06B960363F"
           ]
         }
       ],
@@ -5311,26 +5357,6 @@
       ],
       "lots": [
         {
-          "lot": "16",
-          "address": "8595 Cape Fox Cove",
-          "plan": "",
-          "price": 344395,
-          "priceLabel": "$344,395",
-          "beds": 4,
-          "homeSlug": "8595-cape-fox-cove",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/fox-branch/qmis/8595-cape-fox-cove",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/cali_o.jpg?iar=1&sc=1&thn=1&w=425&rev=44d3c43807f643d8ae5676d9ce344ce7&hash=8CC3A2CB2CC231EEA5DDA7240420608A",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/cali_o.jpg?iar=1&sc=1&thn=1&w=425&rev=44d3c43807f643d8ae5676d9ce344ce7&hash=8CC3A2CB2CC231EEA5DDA7240420608A"
-          ],
-          "incentive": 10095,
-          "incentiveLabel": "(10,095)"
-        },
-        {
           "lot": "58",
           "address": "4411 Lake Fox Drive",
           "plan": "",
@@ -5491,6 +5517,24 @@
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0151-8482-fox-den-cove/cali_o.jpg?iar=1&sc=1&thn=1&w=425&rev=e53836ae556847f4a0b492ddaed04938&hash=0DA90F112495732077232CB2E0689925"
           ]
+        },
+        {
+          "lot": "16",
+          "address": "8595 Cape Fox Cove",
+          "plan": "",
+          "price": 344395,
+          "priceLabel": "$344,395",
+          "beds": 4,
+          "homeSlug": "8595-cape-fox-cove",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/fox-branch/qmis/8595-cape-fox-cove",
+          "baths": "2",
+          "sqft": "1,828",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/cali_o.jpg?iar=1&sc=1&thn=1&w=425&rev=44d3c43807f643d8ae5676d9ce344ce7&hash=8CC3A2CB2CC231EEA5DDA7240420608A",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/36220-fox-branch-ranch-ph1--2/362210000-fox-branch-ranch-ph1--2-50s/4ebb/0009-8595-cape-fox-cove/cali_o.jpg?iar=1&sc=1&thn=1&w=425&rev=44d3c43807f643d8ae5676d9ce344ce7&hash=8CC3A2CB2CC231EEA5DDA7240420608A"
+          ]
         }
       ],
       "models": [
@@ -5542,7 +5586,13 @@
         {
           "slug": "e315",
           "name": "Crestview",
+          "startingLabel": "Starting in the $321s",
           "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/fox-branch/floor-plans/e315",
+          "beds": 4,
+          "baths": "2.5",
+          "sqft": "1,866",
+          "story": "2",
+          "garage": "2",
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362200000-fox-branch-ranch-ph1--2-40s/e315/crestview_a_stone.jpg?as=1&w=425&rev=9ddc4433cde5433db9c0541c3a477139&hash=5C1BB768DCC8C342380CB39D5F58EB88",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36220-fox-branch-ranch-ph1--2/362200000-fox-branch-ranch-ph1--2-40s/e315/crestview_a_stone.jpg?as=1&w=425&rev=9ddc4433cde5433db9c0541c3a477139&hash=5C1BB768DCC8C342380CB39D5F58EB88"
@@ -5644,13 +5694,12 @@
       "slug": "hamilton-bluff",
       "name": "Hamilton Bluff",
       "address": "1607 Plateau Crossing, Haines City, FL 33844",
-      "availableCount": 5,
+      "availableCount": 4,
       "lowestPrice": 305490,
-      "highestPrice": 363489,
+      "highestPrice": 328490,
       "beds": [
         3,
-        4,
-        5
+        4
       ],
       "lots": [
         {
@@ -5669,24 +5718,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38981-hamilton-bluff/389810000-hamilton-bluff-40s/e315/0016-1248-cumberland-trail-drive/_0002_1866_e315_crestview_ele_c_8-8_inch_cs_c5.jpg?iar=1&sc=1&thn=1&w=425&rev=85ce3d6c5a5c458b90f5415aa33834c8&hash=382FEFFB392DCDDC7D2F2FD374C2D015",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38981-hamilton-bluff/389810000-hamilton-bluff-40s/e315/0016-1248-cumberland-trail-drive/_0002_1866_e315_crestview_ele_c_8-8_inch_cs_c5.jpg?iar=1&sc=1&thn=1&w=425&rev=85ce3d6c5a5c458b90f5415aa33834c8&hash=382FEFFB392DCDDC7D2F2FD374C2D015"
-          ]
-        },
-        {
-          "lot": "17",
-          "address": "1783 Grandiose Drive",
-          "plan": "",
-          "price": 363489,
-          "priceLabel": "$363,489",
-          "beds": 5,
-          "homeSlug": "1783-grandiose-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/haines-city/hamilton-bluff/qmis/1783-grandiose-drive",
-          "baths": "3",
-          "sqft": "2,077",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38981-hamilton-bluff/389820000-hamilton-bluff-50s/e402/0017-1783-grandiose-drive/lakeside_g_.jpg?iar=1&sc=1&thn=1&w=425&rev=ce934307e8f44d3bb4386f908b598bd5&hash=E672986EF230D7B652403370572133E3",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38981-hamilton-bluff/389820000-hamilton-bluff-50s/e402/0017-1783-grandiose-drive/lakeside_g_.jpg?iar=1&sc=1&thn=1&w=425&rev=ce934307e8f44d3bb4386f908b598bd5&hash=E672986EF230D7B652403370572133E3"
           ]
         },
         {
@@ -5970,9 +6001,7 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38967-harmony-on-lake-eloise/362170000-harmony-lake-eloise-ph4-50s-rl/3rcb/0003-1734-hummingbird-road/_0000_2282_-_campbell_ele_a.jpg?iar=1&sc=1&thn=1&w=425&rev=2198aa0c5a0143d784c8db7fde37c2eb&hash=6CC5B437B47E8A8F147314993EAD76E4",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38967-harmony-on-lake-eloise/362170000-harmony-lake-eloise-ph4-50s-rl/3rcb/0003-1734-hummingbird-road/_0000_2282_-_campbell_ele_a.jpg?iar=1&sc=1&thn=1&w=425&rev=2198aa0c5a0143d784c8db7fde37c2eb&hash=6CC5B437B47E8A8F147314993EAD76E4"
-          ],
-          "incentive": 12270,
-          "incentiveLabel": "(12,270)"
+          ]
         },
         {
           "lot": "48",
@@ -6342,7 +6371,7 @@
       "slug": "harmony-west",
       "name": "Harmony West",
       "address": "6748 Alder Road, Saint Cloud, FL 34773",
-      "availableCount": 15,
+      "availableCount": 18,
       "lowestPrice": 359990,
       "highestPrice": 439990,
       "beds": [
@@ -6385,6 +6414,60 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/384200000-harmony-west---60s/e502/0206-2831-elio-hammock-drive/1_2_covingtonexteriorg.jpg?iar=1&sc=1&thn=1&w=425&rev=0c301a4aaebf402c8f714b17cde67578&hash=9F38B6248FD0E27B6BDB29B768DB6652",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/384200000-harmony-west---60s/e502/0206-2831-elio-hammock-drive/1_2_covingtonexteriorg.jpg?iar=1&sc=1&thn=1&w=425&rev=0c301a4aaebf402c8f714b17cde67578&hash=9F38B6248FD0E27B6BDB29B768DB6652"
+          ]
+        },
+        {
+          "lot": "31",
+          "address": "2888 Barred Owl Lane",
+          "plan": "",
+          "price": 390930,
+          "priceLabel": "$390,930",
+          "beds": 4,
+          "homeSlug": "2888-barred-owl-lane",
+          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/saint-cloud/harmony-west/qmis/2888-barred-owl-lane",
+          "baths": "2.5",
+          "sqft": "2,000",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/385670000-harmony-west-40s-rl/r006/0031-2888-barred-owl-lane/delaney_elevation_a_web.jpg?iar=1&sc=1&thn=1&w=425&rev=da6f312d3cec472abda41787464c831a&hash=28DD39552B8DE2F23495EA5FEE4AD4FE",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/385670000-harmony-west-40s-rl/r006/0031-2888-barred-owl-lane/delaney_elevation_a_web.jpg?iar=1&sc=1&thn=1&w=425&rev=da6f312d3cec472abda41787464c831a&hash=28DD39552B8DE2F23495EA5FEE4AD4FE"
+          ]
+        },
+        {
+          "lot": "24",
+          "address": "2895 Barred Owl Lane",
+          "plan": "",
+          "price": 394930,
+          "priceLabel": "$394,930",
+          "beds": 4,
+          "homeSlug": "2895-barred-owl-lane",
+          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/saint-cloud/harmony-west/qmis/2895-barred-owl-lane",
+          "baths": "2.5",
+          "sqft": "2,000",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/385670000-harmony-west-40s-rl/r006/0024-2895-barred-owl-lane/delaney_elevation_b_web.jpg?iar=1&sc=1&thn=1&w=425&rev=04b5e50adc204bffb2bf01fc414ef118&hash=14BE35617496876B308364F07C1E0346",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/385670000-harmony-west-40s-rl/r006/0024-2895-barred-owl-lane/delaney_elevation_b_web.jpg?iar=1&sc=1&thn=1&w=425&rev=04b5e50adc204bffb2bf01fc414ef118&hash=14BE35617496876B308364F07C1E0346"
+          ]
+        },
+        {
+          "lot": "26",
+          "address": "2907 Barred Owl Lane",
+          "plan": "",
+          "price": 409130,
+          "priceLabel": "$409,130",
+          "beds": 5,
+          "homeSlug": "2907-barred-owl-lane",
+          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/saint-cloud/harmony-west/qmis/2907-barred-owl-lane",
+          "baths": "3",
+          "sqft": "2,449",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/385670000-harmony-west-40s-rl/r005/0026-2907-barred-owl-lane/emery_elevation_a_web.jpg?iar=1&sc=1&thn=1&w=425&rev=b8c3bd482c4243339485390b8efd0f30&hash=0C00E1DFD270F66BC3D2E20AD51CA4E1",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/385670000-harmony-west-40s-rl/r005/0026-2907-barred-owl-lane/emery_elevation_a_web.jpg?iar=1&sc=1&thn=1&w=425&rev=b8c3bd482c4243339485390b8efd0f30&hash=0C00E1DFD270F66BC3D2E20AD51CA4E1"
           ]
         },
         {
@@ -6714,6 +6797,21 @@
           ]
         },
         {
+          "slug": "r006",
+          "name": "Delaney",
+          "startingLabel": "Starting in the $382s",
+          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/saint-cloud/harmony-west/floor-plans/r006",
+          "beds": 4,
+          "baths": "2.5",
+          "sqft": "2,000",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/385670000-harmony-west-40s-rl/r006/delaney_elevation_a_web.jpg?as=1&w=425&rev=2b5013f60e284dc48a84aebbd2d59ae2&hash=DD5466D7E068EE3BD36AE3F7179A7225",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/385670000-harmony-west-40s-rl/r006/delaney_elevation_a_web.jpg?as=1&w=425&rev=2b5013f60e284dc48a84aebbd2d59ae2&hash=DD5466D7E068EE3BD36AE3F7179A7225"
+          ]
+        },
+        {
           "slug": "e501",
           "name": "Denham",
           "startingLabel": "Starting in the $435s",
@@ -6726,6 +6824,21 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/384200000-harmony-west---60s/e501/1_1_denham_exterior_h.jpg?as=1&w=425&rev=4860b49ee1c04eebbe6ca14da57e1fce&hash=9BCF2E1FAB06ABDE4089CCF50915B92E",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/384200000-harmony-west---60s/e501/1_1_denham_exterior_h.jpg?as=1&w=425&rev=4860b49ee1c04eebbe6ca14da57e1fce&hash=9BCF2E1FAB06ABDE4089CCF50915B92E"
+          ]
+        },
+        {
+          "slug": "r005",
+          "name": "Emery",
+          "startingLabel": "Starting in the $400s",
+          "sourceUrl": "https://www.drhorton.com/florida/osceola-county/saint-cloud/harmony-west/floor-plans/r005",
+          "beds": 5,
+          "baths": "3",
+          "sqft": "2,449",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/385670000-harmony-west-40s-rl/r005/emery_elevation_a_web.jpg?as=1&w=425&rev=2940b98f59d4491ea726be5ed1bc8112&hash=F9102C0C400AF7BC0B79F8F8DEA9A8E2",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/380-orlando-south/38419-harmony-west/385670000-harmony-west-40s-rl/r005/emery_elevation_a_web.jpg?as=1&w=425&rev=2940b98f59d4491ea726be5ed1bc8112&hash=F9102C0C400AF7BC0B79F8F8DEA9A8E2"
           ]
         },
         {
@@ -6863,35 +6976,14 @@
       "slug": "hawthorne-ranch",
       "name": "Hawthorne Ranch",
       "address": "6008 Gaura Way, Lakeland, FL 33811",
-      "availableCount": 14,
-      "lowestPrice": 310990,
+      "availableCount": 12,
+      "lowestPrice": 328990,
       "highestPrice": 438400,
       "beds": [
-        3,
         4,
         5
       ],
       "lots": [
-        {
-          "lot": "530",
-          "address": "5231 Ligonberry Street",
-          "plan": "",
-          "price": 425990,
-          "priceLabel": "$425,990",
-          "beds": 4,
-          "homeSlug": "5231-ligonberry-street",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/hawthorne-ranch/qmis/5231-ligonberry-street",
-          "baths": "3",
-          "sqft": "2,336",
-          "story": "1",
-          "garage": "3",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/denham_l_mls_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=543c3a9f932e4b21b014b7cce0d0e5a7&hash=DC8026E755A2031C0508BD984915D32C",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/denham_l_mls_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=543c3a9f932e4b21b014b7cce0d0e5a7&hash=DC8026E755A2031C0508BD984915D32C"
-          ],
-          "incentive": 6000,
-          "incentiveLabel": "(6,000)"
-        },
         {
           "lot": "410",
           "address": "4561 Barberry Avenue",
@@ -6908,24 +7000,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362000000-hawthorne-ph-3-40s/3emb/0021-4561-barberry-avenue/harper_g.jpg?iar=1&sc=1&thn=1&w=425&rev=47c09506cb974592a325bdc0b9c9d2b5&hash=4010E1A367B5CE1E4255AB4F4F72013D",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362000000-hawthorne-ph-3-40s/3emb/0021-4561-barberry-avenue/harper_g.jpg?iar=1&sc=1&thn=1&w=425&rev=47c09506cb974592a325bdc0b9c9d2b5&hash=4010E1A367B5CE1E4255AB4F4F72013D"
-          ]
-        },
-        {
-          "lot": "409",
-          "address": "4565 Barberry Avenue",
-          "plan": "",
-          "price": 349490,
-          "priceLabel": "$349,490",
-          "beds": 4,
-          "homeSlug": "4565-barberry-avenue",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/hawthorne-ranch/qmis/4565-barberry-avenue",
-          "baths": "2.5",
-          "sqft": "1,866",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362000000-hawthorne-ph-3-40s/e315/0020-4565-barberry-avenue/crestview_b_stone.jpg?iar=1&sc=1&thn=1&w=425&rev=e59d39cef37a42a182e47092917c2682&hash=FE7F664ABF6A37EA16AF4A34E43CB03C",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362000000-hawthorne-ph-3-40s/e315/0020-4565-barberry-avenue/crestview_b_stone.jpg?iar=1&sc=1&thn=1&w=425&rev=e59d39cef37a42a182e47092917c2682&hash=FE7F664ABF6A37EA16AF4A34E43CB03C"
           ]
         },
         {
@@ -6947,21 +7021,21 @@
           ]
         },
         {
-          "lot": "459",
-          "address": "5327 Cloudberry Avenue",
+          "lot": "530",
+          "address": "5231 Ligonberry Street",
           "plan": "",
-          "price": 310990,
-          "priceLabel": "$310,990",
-          "beds": 3,
-          "homeSlug": "5327-cloudberry-avenue",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/hawthorne-ranch/qmis/5327-cloudberry-avenue",
-          "baths": "2",
-          "sqft": "1,504",
+          "price": 425990,
+          "priceLabel": "$425,990",
+          "beds": 4,
+          "homeSlug": "5231-ligonberry-street",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/hawthorne-ranch/qmis/5231-ligonberry-street",
+          "baths": "3",
+          "sqft": "2,336",
           "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362000000-hawthorne-ph-3-40s/3eab/0034-5327-cloudberry-avenue/allex_d_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=f7a88e3dfdb4432bbba68c8065ed15ba&hash=FC3CC8E1C0D0ADDB2CD08230E500E63B",
+          "garage": "3",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/denham_l_mls_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=543c3a9f932e4b21b014b7cce0d0e5a7&hash=DC8026E755A2031C0508BD984915D32C",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38968-hawthorne/362000000-hawthorne-ph-3-40s/3eab/0034-5327-cloudberry-avenue/allex_d_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=f7a88e3dfdb4432bbba68c8065ed15ba&hash=FC3CC8E1C0D0ADDB2CD08230E500E63B"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38968-hawthorne/362020000-hawthorne-ph3-60s/e501/0022-5231-ligonberry-street/denham_l_mls_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=543c3a9f932e4b21b014b7cce0d0e5a7&hash=DC8026E755A2031C0508BD984915D32C"
           ]
         },
         {
@@ -7397,26 +7471,6 @@
       ],
       "lots": [
         {
-          "lot": "669",
-          "address": "4280 Butterscotch Circle",
-          "plan": "",
-          "price": 267990,
-          "priceLabel": "$267,990",
-          "beds": 3,
-          "homeSlug": "4280-butterscotch-circle",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/hawthorne-ranch-townhomes/qmis/4280-butterscotch-circle",
-          "baths": "2.5",
-          "sqft": "1,463",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36203-hawthorne/362030000-hawthorne-ph3--ths/t20a/0129-4280-butterscotch-circle/hawthorne_pearson.jpg?iar=1&sc=1&thn=1&w=425&rev=dd54e5a3458645acba1f37ce73b639b2&hash=29DC96A3CD56CCCFC078AEE1A2A384EF",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36203-hawthorne/362030000-hawthorne-ph3--ths/t20a/0129-4280-butterscotch-circle/hawthorne_pearson.jpg?iar=1&sc=1&thn=1&w=425&rev=dd54e5a3458645acba1f37ce73b639b2&hash=29DC96A3CD56CCCFC078AEE1A2A384EF"
-          ],
-          "incentive": 3000,
-          "incentiveLabel": "(3,000)"
-        },
-        {
           "lot": "675",
           "address": "4268 Butterscotch Circle",
           "plan": "",
@@ -7450,6 +7504,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/36203-hawthorne/362030000-hawthorne-ph3--ths/t20b/0134-4270-butterscotch-circle/hawthorne_pearson.jpg?iar=1&sc=1&thn=1&w=425&rev=e59e10a00b344970960e894aca44f705&hash=932C72F665CDABF33D4D49A25FA3A1C6",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/36203-hawthorne/362030000-hawthorne-ph3--ths/t20b/0134-4270-butterscotch-circle/hawthorne_pearson.jpg?iar=1&sc=1&thn=1&w=425&rev=e59e10a00b344970960e894aca44f705&hash=932C72F665CDABF33D4D49A25FA3A1C6"
+          ]
+        },
+        {
+          "lot": "669",
+          "address": "4280 Butterscotch Circle",
+          "plan": "",
+          "price": 267990,
+          "priceLabel": "$267,990",
+          "beds": 3,
+          "homeSlug": "4280-butterscotch-circle",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/lakeland/hawthorne-ranch-townhomes/qmis/4280-butterscotch-circle",
+          "baths": "2.5",
+          "sqft": "1,463",
+          "story": "2",
+          "garage": "1",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36203-hawthorne/362030000-hawthorne-ph3--ths/t20a/0129-4280-butterscotch-circle/hawthorne_pearson.jpg?iar=1&sc=1&thn=1&w=425&rev=dd54e5a3458645acba1f37ce73b639b2&hash=29DC96A3CD56CCCFC078AEE1A2A384EF",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/36203-hawthorne/362030000-hawthorne-ph3--ths/t20a/0129-4280-butterscotch-circle/hawthorne_pearson.jpg?iar=1&sc=1&thn=1&w=425&rev=dd54e5a3458645acba1f37ce73b639b2&hash=29DC96A3CD56CCCFC078AEE1A2A384EF"
           ]
         },
         {
@@ -8652,24 +8724,6 @@
       ],
       "lots": [
         {
-          "lot": "938",
-          "address": "3963 Kennebunk Loop",
-          "plan": "",
-          "price": 387990,
-          "priceLabel": "$387,990",
-          "beds": 3,
-          "homeSlug": "3963-kennebunk-loop",
-          "sourceUrl": "https://www.drhorton.com/florida/lake-county/mount-dora/lakes-of-mount-dora/qmis/3963-kennebunk-loop",
-          "baths": "2",
-          "sqft": "1,732",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/78210-lakes-of-mount-dora/782100000-lakes-of-mount-dora-40/a3db/0014-3963-kennebunk-loop/cropped_0000_desmond_ele_b_cs6.jpg?iar=1&sc=1&thn=1&w=425&rev=86bbf38f02654e65bf8dc9fcc2f16842&hash=B826D1F515BCEE8A15633C05B441ADF4",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/78210-lakes-of-mount-dora/782100000-lakes-of-mount-dora-40/a3db/0014-3963-kennebunk-loop/cropped_0000_desmond_ele_b_cs6.jpg?iar=1&sc=1&thn=1&w=425&rev=86bbf38f02654e65bf8dc9fcc2f16842&hash=B826D1F515BCEE8A15633C05B441ADF4"
-          ]
-        },
-        {
           "lot": "947",
           "address": "3945 Kennebunk Loop",
           "plan": "",
@@ -8739,6 +8793,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/78210-lakes-of-mount-dora/782100000-lakes-of-mount-dora-40/f301/0016-3959-kennebunk-loop/milton_ele_b_without_stone_cs3_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=3c4a9446db274b04a33dc1664233868c&hash=C109979BFB57A56721A6746D4B86B583",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/78210-lakes-of-mount-dora/782100000-lakes-of-mount-dora-40/f301/0016-3959-kennebunk-loop/milton_ele_b_without_stone_cs3_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=3c4a9446db274b04a33dc1664233868c&hash=C109979BFB57A56721A6746D4B86B583"
+          ]
+        },
+        {
+          "lot": "938",
+          "address": "3963 Kennebunk Loop",
+          "plan": "",
+          "price": 387990,
+          "priceLabel": "$387,990",
+          "beds": 3,
+          "homeSlug": "3963-kennebunk-loop",
+          "sourceUrl": "https://www.drhorton.com/florida/lake-county/mount-dora/lakes-of-mount-dora/qmis/3963-kennebunk-loop",
+          "baths": "2",
+          "sqft": "1,732",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/78210-lakes-of-mount-dora/782100000-lakes-of-mount-dora-40/a3db/0014-3963-kennebunk-loop/cropped_0000_desmond_ele_b_cs6.jpg?iar=1&sc=1&thn=1&w=425&rev=86bbf38f02654e65bf8dc9fcc2f16842&hash=B826D1F515BCEE8A15633C05B441ADF4",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/782-lake/78210-lakes-of-mount-dora/782100000-lakes-of-mount-dora-40/a3db/0014-3963-kennebunk-loop/cropped_0000_desmond_ele_b_cs6.jpg?iar=1&sc=1&thn=1&w=425&rev=86bbf38f02654e65bf8dc9fcc2f16842&hash=B826D1F515BCEE8A15633C05B441ADF4"
           ]
         },
         {
@@ -9598,9 +9670,7 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38971-millstone/389710000-millstone/3emb/0147-1514-las-palmas-street/harper_c.jpg?iar=1&sc=1&thn=1&w=425&rev=48b9bb1473a5458da5cfe4eec3355b63&hash=C8C5072D005F8CD9F2FE0A083E081D07",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38971-millstone/389710000-millstone/3emb/0147-1514-las-palmas-street/harper_c.jpg?iar=1&sc=1&thn=1&w=425&rev=48b9bb1473a5458da5cfe4eec3355b63&hash=C8C5072D005F8CD9F2FE0A083E081D07"
-          ],
-          "incentive": 2000,
-          "incentiveLabel": "(2,000)"
+          ]
         },
         {
           "lot": "141",
@@ -10000,7 +10070,7 @@
       "slug": "oaks-preserve",
       "name": "Oaks Preserve",
       "address": "5131 SW 51st Road, Gainesville, FL 32608",
-      "availableCount": 4,
+      "availableCount": 3,
       "lowestPrice": 375990,
       "highestPrice": 419990,
       "beds": [
@@ -10045,24 +10115,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34783-oaks-preserve/974710000-oaks-preserve-50s-exp/4ehb/0057-5354-sw-52nd-court/2fl_west-florida_dr-horton_express_hayden-ks.jpg?iar=1&sc=1&thn=1&w=425&rev=712a07eb56d34e049c13e0e712b66ae8&hash=7852C0EA516AD90923E1275B6AF639A6",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34783-oaks-preserve/974710000-oaks-preserve-50s-exp/4ehb/0057-5354-sw-52nd-court/2fl_west-florida_dr-horton_express_hayden-ks.jpg?iar=1&sc=1&thn=1&w=425&rev=712a07eb56d34e049c13e0e712b66ae8&hash=7852C0EA516AD90923E1275B6AF639A6"
-          ]
-        },
-        {
-          "lot": "248",
-          "address": "5428 SW 55th Terrace",
-          "plan": "",
-          "price": 414890,
-          "priceLabel": "$414,890",
-          "beds": 4,
-          "homeSlug": "5428-sw-55th-terrace",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/gainesville/oaks-preserve/qmis/5428-sw-55th-terrace",
-          "baths": "3",
-          "sqft": "1,956",
-          "story": "1",
-          "garage": "3",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34783-oaks-preserve/975120000-oaks-preserve-60s-exp/5emb/0011-5428-sw-55th-terrace/madison-js-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=8ae12787b95e4b0b9382651361dd1d44&hash=E275FB073ABA7F60D042F9409799CA3D",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34783-oaks-preserve/975120000-oaks-preserve-60s-exp/5emb/0011-5428-sw-55th-terrace/madison-js-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=8ae12787b95e4b0b9382651361dd1d44&hash=E275FB073ABA7F60D042F9409799CA3D"
           ]
         },
         {
@@ -12167,7 +12219,7 @@
       "slug": "tara-vista",
       "name": "Tara Vista",
       "address": "4746 SW 69th Street, Gainesville, FL 32608",
-      "availableCount": 5,
+      "availableCount": 4,
       "lowestPrice": 249990,
       "highestPrice": 265990,
       "beds": [
@@ -12193,24 +12245,6 @@
           ],
           "incentive": 15080,
           "incentiveLabel": "(15,080)"
-        },
-        {
-          "lot": "208",
-          "address": "4803 SW 69th STREET",
-          "plan": "",
-          "price": 265990,
-          "priceLabel": "$265,990",
-          "beds": 3,
-          "homeSlug": "4803-sw-69th-street",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/gainesville/tara-vista/qmis/4803-sw-69th-street",
-          "baths": "2.5",
-          "sqft": "1,458",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97474-tara-vista/974740000-tara-vista/t20a/0208-4803-sw-69th-street/pearson-6_unit-th-modern1-gen3-elev_day.jpg?iar=1&sc=1&thn=1&w=425&rev=d9d280392ef3436a85e4267b8636df81&hash=D8AE60D08826BB267B6D247556003CA6",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97474-tara-vista/974740000-tara-vista/t20a/0208-4803-sw-69th-street/pearson-6_unit-th-modern1-gen3-elev_day.jpg?iar=1&sc=1&thn=1&w=425&rev=d9d280392ef3436a85e4267b8636df81&hash=D8AE60D08826BB267B6D247556003CA6"
-          ]
         },
         {
           "lot": "207",
@@ -12910,7 +12944,7 @@
       "slug": "twisted-oaks",
       "name": "Twisted Oaks",
       "address": "3181 Canopy Oak Blvd., Wildwood, FL 34785",
-      "availableCount": 26,
+      "availableCount": 23,
       "lowestPrice": 199990,
       "highestPrice": 407990,
       "beds": [
@@ -13083,24 +13117,6 @@
           ]
         },
         {
-          "lot": "280",
-          "address": "3022 Biltmore Lane",
-          "plan": "",
-          "price": 254990,
-          "priceLabel": "$254,990",
-          "beds": 3,
-          "homeSlug": "3022-biltmore-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/wildwood/twisted-oaks/qmis/3022-biltmore-lane",
-          "baths": "2",
-          "sqft": "1,504",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974480000-twisted-oaks---sumter-40s-exp/3eab/0063-3022-biltmore-lane/allex-c-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=a5dad2b95e7a4658a3acdaafe64f509c&hash=656B24619B700BCEF54B9B69933FAE56",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974480000-twisted-oaks---sumter-40s-exp/3eab/0063-3022-biltmore-lane/allex-c-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=a5dad2b95e7a4658a3acdaafe64f509c&hash=656B24619B700BCEF54B9B69933FAE56"
-          ]
-        },
-        {
           "lot": "229",
           "address": "8766 Pinecrest Trail",
           "plan": "",
@@ -13116,42 +13132,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3bb/0019-8766-pinecrest-trail/fl_west_florida_dr_horton_freedom_bowen_b_.jpg?iar=1&sc=1&thn=1&w=425&rev=f9ecbe4948cb449b96595786d4eee95f&hash=CBC8D3A9A6BF85C5EA80065C67385C8B",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3bb/0019-8766-pinecrest-trail/fl_west_florida_dr_horton_freedom_bowen_b_.jpg?iar=1&sc=1&thn=1&w=425&rev=f9ecbe4948cb449b96595786d4eee95f&hash=CBC8D3A9A6BF85C5EA80065C67385C8B"
-          ]
-        },
-        {
-          "lot": "281",
-          "address": "3018 Biltmore Lane",
-          "plan": "",
-          "price": 269990,
-          "priceLabel": "$269,990",
-          "beds": 4,
-          "homeSlug": "3018-biltmore-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/wildwood/twisted-oaks/qmis/3018-biltmore-lane",
-          "baths": "2",
-          "sqft": "1,665",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974480000-twisted-oaks---sumter-40s-exp/3emb/0064-3018-biltmore-lane/harper-c-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=b6ff84d253bd413db4f29305e60019da&hash=65C67ACF812164C76AE9E79006074B10",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974480000-twisted-oaks---sumter-40s-exp/3emb/0064-3018-biltmore-lane/harper-c-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=b6ff84d253bd413db4f29305e60019da&hash=65C67ACF812164C76AE9E79006074B10"
-          ]
-        },
-        {
-          "lot": "238",
-          "address": "8625 Pinecrest Trail",
-          "plan": "",
-          "price": 269990,
-          "priceLabel": "$269,990",
-          "beds": 2,
-          "homeSlug": "8625-pinecrest-trail",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/wildwood/twisted-oaks/qmis/8625-pinecrest-trail",
-          "baths": "2",
-          "sqft": "1,614",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3jb/0021-8625-pinecrest-trail/jennings-_d_no_hardware_.jpg?iar=1&sc=1&thn=1&w=425&rev=999f4bd7841542ed9f1dc93062cbae04&hash=1CC28E072E00B66265AC60F1F6E67B51",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97448-twisted-oaks---sumter/974570000-twisted-oaks-sumter-40s-fre/a3jb/0021-8625-pinecrest-trail/jennings-_d_no_hardware_.jpg?iar=1&sc=1&thn=1&w=425&rev=999f4bd7841542ed9f1dc93062cbae04&hash=1CC28E072E00B66265AC60F1F6E67B51"
           ]
         },
         {
@@ -13735,9 +13715,7 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38888-villamar/389290000-villamar-40s-ph3-3-6/e302/0139-4129-giorgio-drive/allex_d_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=57450d14193f41328c6fdbf9dadcd5cd&hash=F703DBB24BF5E2EFBAA047FDC17C2241",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38888-villamar/389290000-villamar-40s-ph3-3-6/e302/0139-4129-giorgio-drive/allex_d_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=57450d14193f41328c6fdbf9dadcd5cd&hash=F703DBB24BF5E2EFBAA047FDC17C2241"
-          ],
-          "incentive": 10000,
-          "incentiveLabel": "(10,000)"
+          ]
         },
         {
           "lot": "284",
@@ -14658,7 +14636,7 @@
       "slug": "willowbrook-south",
       "name": "Willowbrook South",
       "address": "2815 Adeline Ave, Winter Haven, FL 33881",
-      "availableCount": 6,
+      "availableCount": 7,
       "lowestPrice": 272490,
       "highestPrice": 315990,
       "beds": [
@@ -14721,6 +14699,24 @@
           ]
         },
         {
+          "lot": "72",
+          "address": "2766 Adeline Ave",
+          "plan": "",
+          "price": 315990,
+          "priceLabel": "$315,990",
+          "beds": 4,
+          "homeSlug": "2766-adeline-ave",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/willowbrook-south/qmis/2766-adeline-ave",
+          "baths": "2",
+          "sqft": "1,828",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/36223-willowbrook-south/362230000-willowbrook-south/4ebb/0072-2766-adeline-ave/cali_g_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=b7b1fbef2df140fea7b749713a736291&hash=2339AE2924A5B296C0FE50E1A43BE4F5",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/36223-willowbrook-south/362230000-willowbrook-south/4ebb/0072-2766-adeline-ave/cali_g_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=b7b1fbef2df140fea7b749713a736291&hash=2339AE2924A5B296C0FE50E1A43BE4F5"
+          ]
+        },
+        {
           "lot": "14",
           "address": "2767 Adeline Ave",
           "plan": "",
@@ -14760,8 +14756,8 @@
           "lot": "59",
           "address": "3516 Henry Lane",
           "plan": "",
-          "price": 292140,
-          "priceLabel": "$292,140",
+          "price": 290490,
+          "priceLabel": "$290,490",
           "beds": 4,
           "homeSlug": "3516-henry-lane",
           "sourceUrl": "https://www.drhorton.com/florida/polk-county/winter-haven/willowbrook-south/qmis/3516-henry-lane",
@@ -14872,9 +14868,9 @@
       "slug": "wynnstone",
       "name": "Wynnstone",
       "address": "5787 Mountain Road, Davenport, FL 33837",
-      "availableCount": 3,
+      "availableCount": 6,
       "lowestPrice": 341990,
-      "highestPrice": 406490,
+      "highestPrice": 411490,
       "beds": [
         3,
         4,
@@ -14882,39 +14878,39 @@
       ],
       "lots": [
         {
-          "lot": "31",
-          "address": "4795 Rolling Lake Lane",
+          "lot": "41",
+          "address": "4755 Rolling Lake Lane",
           "plan": "",
-          "price": 378490,
-          "priceLabel": "$378,490",
+          "price": 380490,
+          "priceLabel": "$380,490",
           "beds": 4,
-          "homeSlug": "4795-rolling-lake-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/wynnstone/qmis/4795-rolling-lake-lane",
+          "homeSlug": "4755-rolling-lake-lane",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/wynnstone/qmis/4755-rolling-lake-lane",
           "baths": "2.5",
           "sqft": "1,866",
           "story": "2",
           "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/e315/0117-4795-rolling-lake-lane/1866_e315_crestview_ele_b_8-8_inch_without_stone_cs_c4_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=3847df286cc5433d84872016b22850a2&hash=581E30D9766E98528B669B95DE874D61",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/e315/0127-4755-rolling-lake-lane/crestview_c.jpg?iar=1&sc=1&thn=1&w=425&rev=0d894caeeb2e4b9da8bd14016240b8d7&hash=6872F2ED8627B6F6289A96EE385C158C",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/e315/0117-4795-rolling-lake-lane/1866_e315_crestview_ele_b_8-8_inch_without_stone_cs_c4_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=3847df286cc5433d84872016b22850a2&hash=581E30D9766E98528B669B95DE874D61"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/e315/0127-4755-rolling-lake-lane/crestview_c.jpg?iar=1&sc=1&thn=1&w=425&rev=0d894caeeb2e4b9da8bd14016240b8d7&hash=6872F2ED8627B6F6289A96EE385C158C"
           ]
         },
         {
-          "lot": "42",
-          "address": "4751 Rolling Lake Lane",
+          "lot": "39",
+          "address": "4763 Rolling Lake Lane",
           "plan": "",
-          "price": 406490,
-          "priceLabel": "$406,490",
-          "beds": 5,
-          "homeSlug": "4751-rolling-lake-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/wynnstone/qmis/4751-rolling-lake-lane",
-          "baths": "3",
-          "sqft": "2,447",
+          "price": 382490,
+          "priceLabel": "$382,490",
+          "beds": 4,
+          "homeSlug": "4763-rolling-lake-lane",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/wynnstone/qmis/4763-rolling-lake-lane",
+          "baths": "2.5",
+          "sqft": "1,866",
           "story": "2",
           "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/robie_g_cropped_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=33781448d11740b5830e1e8d01efa603&hash=CF778F5E70D5771E0A505F49CD24144D",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/e315/0125-4763-rolling-lake-lane/_0000_1866_e315_crestview_ele_f_8-8_inch_cs_c7.jpg?iar=1&sc=1&thn=1&w=425&rev=8fdaa73eb3044ec7885e062b55ea1a9c&hash=F0E4042DADF319626D031D3DACA31279",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0128-4751-rolling-lake-lane/robie_g_cropped_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=33781448d11740b5830e1e8d01efa603&hash=CF778F5E70D5771E0A505F49CD24144D"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/e315/0125-4763-rolling-lake-lane/_0000_1866_e315_crestview_ele_f_8-8_inch_cs_c7.jpg?iar=1&sc=1&thn=1&w=425&rev=8fdaa73eb3044ec7885e062b55ea1a9c&hash=F0E4042DADF319626D031D3DACA31279"
           ]
         },
         {
@@ -14930,9 +14926,63 @@
           "sqft": "1,504",
           "story": "1",
           "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/3eab/0120-4783-rolling-lake-lane/allex_c.jpg?iar=1&sc=1&thn=1&w=425&rev=2fa1c3a0e4484c7d8f169328cc3f3716&hash=C710C0EBC4957C54FDB2DA9A35F30CD8",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/3eab/0120-4783-rolling-lake-lane/allex_c.jpg?iar=1&sc=1&thn=1&w=425&rev=61cf8c5e88d7466a8e75baaf6e5487be&hash=D562F62D722DC90108CEEB16DFFE5812",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/3eab/0120-4783-rolling-lake-lane/allex_c.jpg?iar=1&sc=1&thn=1&w=425&rev=2fa1c3a0e4484c7d8f169328cc3f3716&hash=C710C0EBC4957C54FDB2DA9A35F30CD8"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/3eab/0120-4783-rolling-lake-lane/allex_c.jpg?iar=1&sc=1&thn=1&w=425&rev=61cf8c5e88d7466a8e75baaf6e5487be&hash=D562F62D722DC90108CEEB16DFFE5812"
+          ]
+        },
+        {
+          "lot": "33",
+          "address": "4787 Rolling Lake Lane",
+          "plan": "",
+          "price": 411490,
+          "priceLabel": "$411,490",
+          "beds": 5,
+          "homeSlug": "4787-rolling-lake-lane",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/wynnstone/qmis/4787-rolling-lake-lane",
+          "baths": "3",
+          "sqft": "2,447",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/3efb/0119-4787-rolling-lake-lane/robie_g_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=85b1061684d04265ba056a4e00d117de&hash=9FD15CC5A91F8E46B892C311D77F44CE",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/3efb/0119-4787-rolling-lake-lane/robie_g_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=85b1061684d04265ba056a4e00d117de&hash=9FD15CC5A91F8E46B892C311D77F44CE"
+          ]
+        },
+        {
+          "lot": "31",
+          "address": "4795 Rolling Lake Lane",
+          "plan": "",
+          "price": 378490,
+          "priceLabel": "$378,490",
+          "beds": 4,
+          "homeSlug": "4795-rolling-lake-lane",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/wynnstone/qmis/4795-rolling-lake-lane",
+          "baths": "2.5",
+          "sqft": "1,866",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/e315/0117-4795-rolling-lake-lane/1866_e315_crestview_ele_b_8-8_inch_without_stone_cs_c4_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=d304a0dc62aa438982f8e468074563ab&hash=CDEAADA52DF00DB46FBF399B8BD88076",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-lakeland/38918-cascades-sf/362060000-wynnstone-40s/e315/0117-4795-rolling-lake-lane/1866_e315_crestview_ele_b_8-8_inch_without_stone_cs_c4_revised.jpg?iar=1&sc=1&thn=1&w=425&rev=d304a0dc62aa438982f8e468074563ab&hash=CDEAADA52DF00DB46FBF399B8BD88076"
+          ]
+        },
+        {
+          "lot": "9",
+          "address": "5149 Native Mile Loop",
+          "plan": "",
+          "price": 409990,
+          "priceLabel": "$409,990",
+          "beds": 5,
+          "homeSlug": "5149-native-mile-loop",
+          "sourceUrl": "https://www.drhorton.com/florida/polk-county/davenport/wynnstone/qmis/5149-native-mile-loop",
+          "baths": "3",
+          "sqft": "2,447",
+          "story": "2",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0270-5149-native-mile-loop/robie_h_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=ac370e25aa4144a5b2b302b31995f319&hash=9D1B441C1909ACE01F776012C819557A",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/388-polk/38918-cascades-sf/362060000-wynnstone-40s/3efb/0270-5149-native-mile-loop/robie_h_wynnstone.jpg?iar=1&sc=1&thn=1&w=425&rev=ac370e25aa4144a5b2b302b31995f319&hash=9D1B441C1909ACE01F776012C819557A"
           ]
         }
       ],
