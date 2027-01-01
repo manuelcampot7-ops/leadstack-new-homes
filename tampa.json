@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-31T20:51:17.037Z",
+  "updatedAt": "2027-01-01T21:10:29.566Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-31T20:51:17.037Z",
+  "publicUpdatedAt": "2027-01-01T21:10:29.566Z",
   "photoCount": 231,
   "communities": [
     {
@@ -4224,8 +4224,8 @@
           "price": 385000,
           "priceLabel": "$385,000",
           "beds": 4,
-          "homeSlug": "35302-homebound-gate-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/dade-city/pasadena-ridge/qmis/35302-homebound-gate-drive",
+          "homeSlug": "315",
+          "sourceUrl": "https://www.drhorton.com/global-shared-content/jde/qmis/315/25898/315-25898-258980000-0182",
           "baths": "2.5",
           "sqft": "2,045",
           "story": "1",
@@ -4690,7 +4690,7 @@
           "priceLabel": "$270,000",
           "beds": 3,
           "homeSlug": "1047-spotted-egret-loop",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/ruskin/ruskin-preserve-townhomes/qmis/1047-spotted-egret-loop",
+          "sourceUrl": "",
           "baths": "2.5",
           "sqft": "1,463",
           "story": "2",
